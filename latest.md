@@ -1,269 +1,215 @@
-# RSS digest 2026-12-19 (50 new)
+# RSS digest 2026-12-20 (40 new)
 
-Generated 2026-12-19 16:00 EST
+Generated 2026-12-20 16:00 EST
 
-## Alerts (1)
+## BleepingComputer (1)
 
-- CISA Adds 10 Known Exploited Vulnerabilities to Catalog
-  Published: 0026-12-18 12:00 UTC
-  Link: https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog
-  CISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-146857 Mitel MiCollab SQL Injection Vulnerability CVE-2026-146859 Mitel MiCollab OS Command Injection Vulnerability CVE-2026-146868 Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability CVE-2026-146879 Mitel MiCollab Use…
-
-## BleepingComputer (5)
-
-- Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware
-  Published: 2026-12-19 15:26 UTC
-  Link: https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/
-  Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]
-
-- GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware
-  Published: 2026-12-19 15:26 UTC
-  Link: https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/
-  Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]
-
-- Konami breach impacts up to 2.24 million accounts dating back to 2003
-  Published: 2026-12-19 15:17 UTC
-  Link: https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/
-  Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style. [...]
-
-- Quest Diagnostics breach exposes health data of 2.45 million patients
-  Published: 2026-12-18 22:41 UTC
-  Link: https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/
-  Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]
-
-- FreshBooks takes accounting platform offline after security threat
-  Published: 2026-12-18 21:11 UTC
-  Link: https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/
-  Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. [...]
+- Hacker sentenced for Russian-backed attacks on U.S. energy sector
+  Published: 2026-12-20 15:26 UTC
+  Link: https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/
+  A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]
 
 ## darkreading (1)
 
-- Hackers Hit 2 Polish Energy Companies, Cause Disruption
-  Published: 2026-12-18 21:36 UTC
-  Link: https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption
-  Governments are warning that major attacks on critical infrastructure targets like Poland's will grow more and more common in the AI era.
+- How CISOs Are Compressing Post-Quantum Migration Plans
+  Published: 2026-12-18 20:11 UTC
+  Link: https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans
+  Recent warnings about cryptographic weaknesses have security leaders accelerating their post-quantum cryptography migration plans, but moving faster without breaking things is hard.
 
-## Defense News (1)
+## Russia Invades Ukraine - Radio Free Europe / Radio Liberty (2)
 
-- L3Harris breaks ground on $1B rocket motor campus as defense bill stalls
-  Published: 2026-12-19 02:14 UTC
-  Link: https://www.defensenews.com/econ/2026/12/18/l3harris-breaks-ground-on-1b-rocket-motor-campus-as-defense-bill-stalls/
-  ORANGE COUNTY, Va. — L3Harris Technologies broke ground Friday on a more than $1 billion expansion of its solid rocket motor campus, a project the company says will triple manufacturing of critical defense munitions to meet the U.S. military’s growing needs. The company also announced the opening of its new Javelin propulsion facility that, once fully running in the first half of 2027, will be ab…
+- Crimea Bridge Hit Again As Russia Strikes Ukrainian Regions
+  Published: 2026-12-20 11:12 UTC
+  Link: https://www.rferl.org/a/ukraine-crimea-bridge-russia-strikes/33924407.html
+  Rail traffic was temporarily suspended following an overnight attack on the key bridge linking the occupied Crimean Peninsula to Russia as Ukrainian President Volodymyr Zelenskyy said Russian missile and drones strikes killed four people and injured 65 others in the past 24 hours.
 
-## Russia Invades Ukraine - Radio Free Europe / Radio Liberty (5)
+- US Intelligence Links Russia's GRU To Deadly Blasts At Serbian Arms Plant
+  Published: 2026-12-19 23:03 UTC
+  Link: https://www.rferl.org/a/serbia-explosives-russia-involvement-gru-intelligence/33924187.html
+  US intelligence believes Russia's military intelligence service, the GRU, was behind deadly explosions at a Serbian explosives factory, according to a New York Times report citing American and allied intelligence officials.
 
-- Russia Continues Strikes On Zaporizhzhya As Ukraine Claims Attack On Shahed Drone Base
-  Published: 2026-12-19 18:26 UTC
-  Link: https://www.rferl.org/a/ukraine-russia-shahed-zaporizhzhya-strikes/33924155.html
-  Ukrainian forces struck a Russian Shahed drone base and an oil refinery in Russia's Krasnodar region on December 19, Ukraine's General Staff reported, as continued Russian attacks on Zaporizhzhya injured six more people.
+## WVEC RSS Feed: crime (4)
 
-- Russian Families Say Police, Military Recruiters Abducting Men To Fight In Ukraine
-  Published: 2026-12-19 13:08 UTC
-  Link: https://www.rferl.org/a/russia-ukraine-war-military-recruitment-primorye-region/33920321.html
-  Families in Russia's Far Eastern Primorye region say police and military recruiters are abducting men, threatening them with criminal charges, and forcing them to sign military contracts. Some have serious medical conditions.
+- Woman found in car with life-threatening gunshot wound in Norfolk
+  Published: 2026-12-20 18:29 UTC
+  Link: https://www.13newsnow.com/article/news/crime/woman-found-in-car-with-life-threatening-gunshot-wound-in-norfolk/291-a0c159c5-15c5-47b0-82c9-75ae2e84b792
+  Police are investigating the shooting that happened on Whitaker Lane Sunday afternoon.
 
-- Ukrainian Security Service Charges 66-Year-Old In Deadly Kyiv Car Bombing
-  Published: 2026-12-19 11:30 UTC
-  Link: https://www.rferl.org/a/33924048.html
-  Ukraine's main security service, the SBU, has announced charges against a 66-year-old fugitive that it says was responsible for a car bomb attack that recently killed senior army officers in the country's capital.
+- 3 arrested after theft of trailer containing thousands of dollars' worth of tools
+  Published: 2026-12-20 12:49 UTC
+  Link: https://www.13newsnow.com/article/news/crime/3-arrested-theft-of-trailer-containing-thousands-of-dollars-worth-of-tools/291-fca346b3-38bd-4d15-8297-e0f9c617cee2
+  Three people were charged with theft and drug charges.
 
-- New US Bill Seeks To Rein In SpaceX Over Ukraine Satellite Restrictions
-  Published: 2026-12-19 06:59 UTC
-  Link: https://www.rferl.org/a/bill-targets-spacex-over-ukraine-satellite-disruptions/33923962.html
-  A group of Democratic lawmakers in the US Congress is seeking to curb SpaceX's access to federal funding and government contracts over restrictions on satellite communications used by Ukraine's military.
+- Norfolk police investigate after 16-year-old shot on Saturday
+  Published: 2026-12-20 04:25 UTC
+  Link: https://www.13newsnow.com/article/news/crime/norfolk-police-investigate-after-16-year-old-shot-on-saturday/291-06d8f036-b857-467a-af37-83cc88fa9e42
+  A teenager is expected to survive after Saturday evening's shooting. Police are still investigating.
 
-- Ukraine's Ambassador To UK And Ex-Military Chief Zaluzhniy Submits Resignation
-  Published: 2026-12-18 23:16 UTC
-  Link: https://www.rferl.org/a/ukraine-zaluzhniy-britain-ambassador-war-russia/33923749.html
-  Ukraine's ambassador to the United Kingdom and former military commander-in-chief, Valeriy Zaluzhniy, has submitted a resignation letter to President Volodymyr Zelenskyy, his media adviser told RFE/RL's Ukrainian Service.
+- Norfolk man sentenced to 20 years in prison for killing acquaintance in Ocean View apartment
+  Published: 2026-12-20 03:39 UTC
+  Link: https://www.13newsnow.com/article/news/local/mycity/norfolk/norfolk-man-sentenced-to-20-years-in-prison-for-killing-acquaintance-in-ocean-view-apartment/291-35d081cc-f3e0-45dd-8f88-885a1eb774fd
+  Steven Edward Williams Jr. received a 20-year prison sentence for the 2024 shooting of Norman Hollowell Jr. in Norfolk, amid a dispute over a TV.
 
-## WVEC RSS Feed: crime (2)
+## WVEC RSS Feed: local (11)
 
-- 'They're terrified.' 5 puppies rescued in Niagara Falls, plus one from the trash
-  Published: 2026-12-19 02:29 UTC
-  Link: https://www.13newsnow.com/article/news/nation-world/terrified-5-puppies-rescued-niagara-falls-trash/507-5889d85f-1153-4db6-8c0e-d3df48d8600f
-  Police said they are trying to figure out who left 5 puppies, plus another one left in a garbage can, in Niagara Falls State Park.
+- Homeowner displaced after fire in Chesapeake
+  Published: 2026-12-20 20:05 UTC
+  Link: https://www.13newsnow.com/article/news/local/mycity/chesapeake/homeowner-displaced-after-fire-in-chesapeake/291-8a0c19af-31b9-4f07-bbd2-adf10f5dbeb1
+  Firefighters responded to a house on Sir Galahad Drive just before 2 p.m. Sunday.
 
-- Norfolk police seek public’s help identifying robbery suspect
-  Published: 2026-12-18 20:30 UTC
-  Link: https://www.13newsnow.com/article/news/crime/norfolk-police-seek-publics-help-identifying-robbery-suspect/291-21389831-b804-461f-bf61-8f968d6bbb74
-  Norfolk police are investigating a series of business robberies and asking for the public’s help in identifying the suspect.
+- Hampton Christmas giveaway celebrates 10 years of bringing community together to help families
+  Published: 2026-12-20 19:07 UTC
+  Link: https://www.13newsnow.com/article/news/community/hampton-christmas-giveaway-249-ninja-and-friends/291-b18d835a-fbdc-4484-8862-e0796c92f714
+  Hampton's 249 Ninja and Friends Christmas Giveaway marks 10 years of bringing community partners together to help families with holiday essentials.
 
-## WVEC RSS Feed: local (7)
+- Eastbound I-64 on Afton Mountain to reopen ahead of schedule
+  Published: 2026-12-20 18:39 UTC
+  Link: https://www.13newsnow.com/article/traffic/incidents/eastbound-i-64-on-afton-mountain-to-reopen-ahead-of-schedule/291-fcf3f5be-3188-43c3-b00c-3267fe922861
+  The interstate has been closed since a rockslide occurred on Dec. 15.
 
-- Woman dies after being found unresponsive in water at Willoughby Marina
-  Published: 2026-12-19 18:02 UTC
-  Link: https://www.13newsnow.com/article/news/local/mycity/norfolk/woman-dies-after-being-found-in-water-at-willoughby-marina/291-ea7ad7d0-6e21-403c-aa79-7f5c80aa0134
-  Norfolk police say this is being investigated as an undetermined death after a woman was found unresponsive in the water Saturday morning.
+- Woman found in car with life-threatening gunshot wound in Norfolk
+  Published: 2026-12-20 18:29 UTC
+  Link: https://www.13newsnow.com/article/news/crime/woman-found-in-car-with-life-threatening-gunshot-wound-in-norfolk/291-a0c159c5-15c5-47b0-82c9-75ae2e84b792
+  Police are investigating the shooting that happened on Whitaker Lane Sunday afternoon.
 
-- Fire damages two apartment units in Norfolk, leaving nearby residents displaced
-  Published: 2026-12-19 16:02 UTC
-  Link: https://www.13newsnow.com/article/news/local/mycity/norfolk/fire-damages-two-apartment-units-in-norfolk-leaving-nearby-residents-displaced/291-558f78f8-371c-4744-8e61-4539ce47ee9f
-  A Norfolk apartment fire damaged two vacant units and displaced nearby residents early Saturday morning.
+- Protect College Sports Act passes Congress; Kaine raises concerns
+  Published: 2026-12-20 16:55 UTC
+  Link: https://www.13newsnow.com/article/sports/ncaa/virginia-senator-tim-kaine-vote-against-protect-college-sports-act/291-f24c9b30-43e5-493b-b0e5-e5398e2a791b
+  The Protect College Sports Act passed both the House and Senate and now heads to President Trump's desk.
 
-- Work It: Missy Elliott teams up with Grove Church for free gas giveaway in Portsmouth
-  Published: 2026-12-19 15:50 UTC
-  Link: https://www.13newsnow.com/article/news/community/missy-elliott-teams-up-with-grove-church-for-free-gas-giveaway-in-portsmouth-royal-farms/291-bb2e3c13-e773-40d6-935d-27348a199188
-  Grove Church is partnering with Portsmouth native Missy Elliott for a free gas giveaway providing holiday relief to local residents.
+- Newest Virginia-class submarine Arkansas delivered to Navy
+  Published: 2026-12-20 14:57 UTC
+  Link: https://www.13newsnow.com/article/news/national/military-news/newest-virginia-class-submarine-arkansas-delivered-navy-newport-news-shipbuilding/291-a5a7a2f1-db36-4477-bcdc-074a74693ed2
+  HII delivered the submarine to the U.S. Navy on Friday.
 
-- Norfolk basketball legend Joe Smith returns to Maury High School for special homecoming
-  Published: 2026-12-19 04:21 UTC
-  Link: https://www.13newsnow.com/article/sports/basketball/norfolk-basketball-legend-joe-smith-returns-to-maury-high-school-for-special-homecoming/291-a27dee13-d21f-4f60-9420-a3fc9dfba232
-  Former NBA No. 1 pick Joe Smith returned to Maury High School 33 years after graduating, celebrating his basketball legacy and the Norfolk community that shaped him.
+- 2 seriously injured after vehicle crash, fire in Suffolk
+  Published: 2026-12-20 13:09 UTC
+  Link: https://www.13newsnow.com/article/traffic/incidents/2-seriously-injured-vehicle-crash-fire-suffolk-nansemond-parkway/291-4cfe904e-be5b-4e72-94ee-fe81c60bb6dd
+  Two people were transported to a trauma center after a single-vehicle crash on Nansemond Parkway Saturday night.
 
-- NC ranks last in school funding, but expert says spending matters too
-  Published: 2026-12-18 22:35 UTC
-  Link: https://www.13newsnow.com/article/news/education/nc-ranks-last-in-school-funding-but-expert-says-spending-also-matters/275-9b0d929a-5f8d-40af-bb56-b92df19f6c77
-  The report found North Carolina provided $12,922 per student in state and local funding in the 2023-24 school year, more than $6,000 below the national average.
+- 3 arrested after theft of trailer containing thousands of dollars' worth of tools
+  Published: 2026-12-20 12:49 UTC
+  Link: https://www.13newsnow.com/article/news/crime/3-arrested-theft-of-trailer-containing-thousands-of-dollars-worth-of-tools/291-fca346b3-38bd-4d15-8297-e0f9c617cee2
+  Three people were charged with theft and drug charges.
 
-- Holiday travel rush builds across Virginia as AAA expects more than 3 million travelers
-  Published: 2026-12-18 22:28 UTC
-  Link: https://www.13newsnow.com/article/life/holidays/holiday-travel-rush-builds-across-virginia-as-aaa-expects-more-than-3-million-travelers/291-6fef8a71-a363-4342-bd42-6d4dae255d0e
-  The holiday travel rush in Virginia is ramping up, with busy roads and packed airports.
+- Norfolk police investigate after 16-year-old shot on Saturday
+  Published: 2026-12-20 04:25 UTC
+  Link: https://www.13newsnow.com/article/news/crime/norfolk-police-investigate-after-16-year-old-shot-on-saturday/291-06d8f036-b857-467a-af37-83cc88fa9e42
+  A teenager is expected to survive after Saturday evening's shooting. Police are still investigating.
 
-- Norfolk police seek public’s help identifying robbery suspect
-  Published: 2026-12-18 20:30 UTC
-  Link: https://www.13newsnow.com/article/news/crime/norfolk-police-seek-publics-help-identifying-robbery-suspect/291-21389831-b804-461f-bf61-8f968d6bbb74
-  Norfolk police are investigating a series of business robberies and asking for the public’s help in identifying the suspect.
+- Norfolk man sentenced to 20 years in prison for killing acquaintance in Ocean View apartment
+  Published: 2026-12-20 03:39 UTC
+  Link: https://www.13newsnow.com/article/news/local/mycity/norfolk/norfolk-man-sentenced-to-20-years-in-prison-for-killing-acquaintance-in-ocean-view-apartment/291-35d081cc-f3e0-45dd-8f88-885a1eb774fd
+  Steven Edward Williams Jr. received a 20-year prison sentence for the 2024 shooting of Norman Hollowell Jr. in Norfolk, amid a dispute over a TV.
 
-## WVEC RSS Feed: news (28)
+- Chesapeake apartment fire extinguished Saturday evening
+  Published: 2026-12-20 00:57 UTC
+  Link: https://www.13newsnow.com/article/news/local/mycity/chesapeake/chesapeake-apartment-fire-extinguished-saturday-evening/291-da58598b-8315-46e1-b029-3a7b5abea2a4
+  The Chesapeake Fire Department extinguished an apartment fire in the Indian River section of the city Saturday evening.
 
-- Wreck of the Tom Boy | 1880 shipwreck found in Lake Superior
-  Published: 2026-12-19 20:34 UTC
-  Link: https://www.13newsnow.com/article/news/nation-world/lake-superior-shipwreck-discovered-tom-boy-wooden-schooner/507-3ebeb5aa-24ae-4a14-a179-ff3f3647851d
-  The Tom Boy, a 50-foot wooden schooner, sank in Lake Superior in 1880. It was discovered nearly 150 years later in "remarkably good condition."
+## WVEC RSS Feed: news (21)
 
-- A massive storm threatens travel ahead of Christmas across the eastern half of the US
-  Published: 2026-12-19 20:08 UTC
-  Link: https://www.13newsnow.com/article/news/nation-world/severe-weather-before-christmas-eastern-us-rain-snow-wind/507-b47134c3-f1a9-4990-b5c1-9d7a9d14ff22
-  Severe weather expected across the eastern U.S. could impact holiday travel.
+- Homeowner displaced after fire in Chesapeake
+  Published: 2026-12-20 20:05 UTC
+  Link: https://www.13newsnow.com/article/news/local/mycity/chesapeake/homeowner-displaced-after-fire-in-chesapeake/291-8a0c19af-31b9-4f07-bbd2-adf10f5dbeb1
+  Firefighters responded to a house on Sir Galahad Drive just before 2 p.m. Sunday.
 
-- Woman dies after being found unresponsive in water at Willoughby Marina
-  Published: 2026-12-19 18:02 UTC
-  Link: https://www.13newsnow.com/article/news/local/mycity/norfolk/woman-dies-after-being-found-in-water-at-willoughby-marina/291-ea7ad7d0-6e21-403c-aa79-7f5c80aa0134
-  Norfolk police say this is being investigated as an undetermined death after a woman was found unresponsive in the water Saturday morning.
+- 'Dunesday' smashes domestic box office record at $465 million
+  Published: 2026-12-20 19:10 UTC
+  Link: https://www.13newsnow.com/article/news/nation-world/dunesday-weekend-marvel-avengers-doomsday-dune-part-three-box-office-record/507-4f351dc4-708a-4c7a-bff7-2e763731c981
+  If you thought "Barbenheimer" was big, "Doomsday" and "Dune," the twin blockbusters dubbed "Dunesday," together fueled a moviegoing frenzy of historic proportions.
 
-- A look inside the Rhode Island factory that creates the official White House ornament
-  Published: 2026-12-19 17:53 UTC
-  Link: https://www.13newsnow.com/article/news/nation-world/rhode-island-factory-official-white-house-christmas-holiday-ornament/507-b0ba469b-c251-4e86-acf2-0236e7356cb1
-  A Rhode Island factory that employs artisans has been making the official White House ornament for 45 years. Here's a look inside.
+- Hampton Christmas giveaway celebrates 10 years of bringing community together to help families
+  Published: 2026-12-20 19:07 UTC
+  Link: https://www.13newsnow.com/article/news/community/hampton-christmas-giveaway-249-ninja-and-friends/291-b18d835a-fbdc-4484-8862-e0796c92f714
+  Hampton's 249 Ninja and Friends Christmas Giveaway marks 10 years of bringing community partners together to help families with holiday essentials.
 
-- National Retail Federation estimates record number of Super Saturday shoppers
-  Published: 2026-12-19 16:14 UTC
-  Link: https://www.13newsnow.com/article/news/nation-world/national-retail-federation-record-super-saturday-holiday-shoppers/507-903b285e-f3f8-4aa8-8b58-d545ef3a2c80
-  The National Retail Federation estimated that roughly 174 million consumers would be shopping on Super Saturday on Dec. 19. That would be a record high.
+- Upstate New York governments sue Trump over renaming Lake Ontario
+  Published: 2026-12-20 18:52 UTC
+  Link: https://www.13newsnow.com/article/news/nation-world/upstate-new-york-governments-sue-trump-lake-ontario/507-b0a5063f-8dbb-46c3-b41b-4c21fbda7000
+  Two local governments in New York are challenging what they call the Trump administration’s “petty and unlawful” renaming of Lake Ontario to Lake America.
 
-- Fire damages two apartment units in Norfolk, leaving nearby residents displaced
-  Published: 2026-12-19 16:02 UTC
-  Link: https://www.13newsnow.com/article/news/local/mycity/norfolk/fire-damages-two-apartment-units-in-norfolk-leaving-nearby-residents-displaced/291-558f78f8-371c-4744-8e61-4539ce47ee9f
-  A Norfolk apartment fire damaged two vacant units and displaced nearby residents early Saturday morning.
+- Eastbound I-64 on Afton Mountain to reopen ahead of schedule
+  Published: 2026-12-20 18:39 UTC
+  Link: https://www.13newsnow.com/article/traffic/incidents/eastbound-i-64-on-afton-mountain-to-reopen-ahead-of-schedule/291-fcf3f5be-3188-43c3-b00c-3267fe922861
+  The interstate has been closed since a rockslide occurred on Dec. 15.
 
-- Work It: Missy Elliott teams up with Grove Church for free gas giveaway in Portsmouth
-  Published: 2026-12-19 15:50 UTC
-  Link: https://www.13newsnow.com/article/news/community/missy-elliott-teams-up-with-grove-church-for-free-gas-giveaway-in-portsmouth-royal-farms/291-bb2e3c13-e773-40d6-935d-27348a199188
-  Grove Church is partnering with Portsmouth native Missy Elliott for a free gas giveaway providing holiday relief to local residents.
+- Woman found in car with life-threatening gunshot wound in Norfolk
+  Published: 2026-12-20 18:29 UTC
+  Link: https://www.13newsnow.com/article/news/crime/woman-found-in-car-with-life-threatening-gunshot-wound-in-norfolk/291-a0c159c5-15c5-47b0-82c9-75ae2e84b792
+  Police are investigating the shooting that happened on Whitaker Lane Sunday afternoon.
 
-- Trump administration to keep ban on new oil and gas development near historic Chaco park
-  Published: 2026-12-19 14:49 UTC
-  Link: https://www.13newsnow.com/article/news/nation-world/trump-administration-ban-new-oil-gas-development-historic-chaco-park/507-0410ea50-b89c-4c52-8e91-8ac55c5c7808
-  The Trump administration is keeping in place a ban on new oil and gas development across federal land surrounding Chaco Culture National Historical Park.
+- SpaceX eyes January for first Starship launch from Florida
+  Published: 2026-12-20 17:09 UTC
+  Link: https://www.13newsnow.com/article/news/nation-world/florida-cape-canaveral-space-force-spacex-starship-launch-plan/507-cc3fdfac-44fc-4df1-90c3-e28091e24c89
+  SpaceX is targeting January 2027 for its first Starship launch from Florida’s Space Coast, CEO Elon Musk announced on X.
 
-- James City County Police Department seals time capsule for future generations
-  Published: 2026-12-19 12:31 UTC
-  Link: https://www.13newsnow.com/article/news/history/james-city-county-police-department-seals-time-capsule-for-future-generations/291-841d4e63-de04-4539-aca2-2b425d581c27
-  Children and grandchildren of current and retired officers have been named “Guardians of the Time Capsule” and are expected to return in 2076 to open the capsule.
+- Protect College Sports Act passes Congress; Kaine raises concerns
+  Published: 2026-12-20 16:55 UTC
+  Link: https://www.13newsnow.com/article/sports/ncaa/virginia-senator-tim-kaine-vote-against-protect-college-sports-act/291-f24c9b30-43e5-493b-b0e5-e5398e2a791b
+  The Protect College Sports Act passed both the House and Senate and now heads to President Trump's desk.
 
-- 'Release Rudolph!' PETA wants NORAD to stop showing reindeer on Santa tracker
-  Published: 2026-12-19 05:13 UTC
-  Link: https://www.13newsnow.com/article/news/nation-world/rudolph-peta-norad-reindeer-santa-tracker/507-a098ab41-59fc-4224-9aca-efbb2d95b9f7
-  Animal rights organization PETA is urging NORAD to stop showing images of reindeer on its Santa tracker, for the sake of reindeer rights.
+- Newest Virginia-class submarine Arkansas delivered to Navy
+  Published: 2026-12-20 14:57 UTC
+  Link: https://www.13newsnow.com/article/news/national/military-news/newest-virginia-class-submarine-arkansas-delivered-navy-newport-news-shipbuilding/291-a5a7a2f1-db36-4477-bcdc-074a74693ed2
+  HII delivered the submarine to the U.S. Navy on Friday.
 
-- Is there mail on Christmas Eve?
-  Published: 2026-12-19 05:04 UTC
-  Link: https://www.13newsnow.com/article/news/nation-world/is-there-mail-christmas-eve-2026/507-4a03bc7b-43be-44ce-ae2b-2357f6ca9a93
-  Sending or receiving mail for the holidays? You may be wondering what services will be available on Christmas Eve. Here's what to know.
+- Antti Niemi, first Finland-born goalie to win the Stanley Cup, dies at 43 in home accident
+  Published: 2026-12-20 14:40 UTC
+  Link: https://www.13newsnow.com/article/news/nation-world/antti-niemi-finland-nhl-hockey-goalie-stanley-cup-winner-dies-obit/507-128c1d07-1d59-4bcd-87f7-8a24f4aa8fb2
+  Antti Niemi, who was the first Finland-born goalie to win a Stanley Cup, has died. He was 43 years old.
 
-- Sandra Bullock declares one of her rom-coms is a Christmas movie
-  Published: 2026-12-19 04:30 UTC
-  Link: https://www.13newsnow.com/article/news/nation-world/sandra-bullock-christmas-movie-while-you-were-sleeping/507-c3d56ceb-af2f-490f-bf17-97ea4b8bc1d9
-  Sandra Bullock says one of her early rom-coms is a Christmas movie: 'I will not be taking questions at this time.'
+- Arizona father who 'hates running' plans to run 11,350-mile lap around America in 2027
+  Published: 2026-12-20 13:33 UTC
+  Link: https://www.13newsnow.com/article/news/nation-world/arizona-father-hates-running-lap-around-america-2027/507-015e8428-272b-4b86-8645-03da58afdf39
+  Chris Avery plans to run 31.1 miles every day in 2027 through 34 of America's perimeter states. His wife and two kids will follow along in an RV.
 
-- Norfolk basketball legend Joe Smith returns to Maury High School for special homecoming
-  Published: 2026-12-19 04:21 UTC
-  Link: https://www.13newsnow.com/article/sports/basketball/norfolk-basketball-legend-joe-smith-returns-to-maury-high-school-for-special-homecoming/291-a27dee13-d21f-4f60-9420-a3fc9dfba232
-  Former NBA No. 1 pick Joe Smith returned to Maury High School 33 years after graduating, celebrating his basketball legacy and the Norfolk community that shaped him.
+- Congress approves bill that would dramatically reshape college sports. Here's how.
+  Published: 2026-12-20 13:20 UTC
+  Link: https://www.13newsnow.com/article/news/nation-world/congress-bill-reshape-college-sports/507-c1cd673a-c58d-4936-b196-5eb370325807
+  The Senate has approved a sweeping overhaul of college sports, sending the legislation to President Donald Trump's desk for his signature.
 
-- Second Google engineer resigns publicly amid AI concerns
-  Published: 2026-12-19 02:56 UTC
-  Link: https://www.13newsnow.com/article/news/nation-world/second-google-engineer-resigns-ai-concerns/507-a90dad3b-f41b-470e-baab-240a95c63397
-  "It’s like doing airplane safety, but the plane may be trying to trick you.” A second Google engineer resigned this week because of concerns about AI safety.
+- 2 seriously injured after vehicle crash, fire in Suffolk
+  Published: 2026-12-20 13:09 UTC
+  Link: https://www.13newsnow.com/article/traffic/incidents/2-seriously-injured-vehicle-crash-fire-suffolk-nansemond-parkway/291-4cfe904e-be5b-4e72-94ee-fe81c60bb6dd
+  Two people were transported to a trauma center after a single-vehicle crash on Nansemond Parkway Saturday night.
 
-- A Colorado mother lost her son 26 years ago. His high school letter jacket just found its way home.
-  Published: 2026-12-19 02:44 UTC
-  Link: https://www.13newsnow.com/article/news/nation-world/high-school-letter-jacket-returned-mother-son-died-2000/507-894c1f45-aee2-4cd4-9c45-0eb01f8abf80
-  A Colorado high school letter jacket belonging to Justin Harbottle, who died in 2000, was found and returned to his mother 26 years later.
+- 3 arrested after theft of trailer containing thousands of dollars' worth of tools
+  Published: 2026-12-20 12:49 UTC
+  Link: https://www.13newsnow.com/article/news/crime/3-arrested-theft-of-trailer-containing-thousands-of-dollars-worth-of-tools/291-fca346b3-38bd-4d15-8297-e0f9c617cee2
+  Three people were charged with theft and drug charges.
 
-- 'They're terrified.' 5 puppies rescued in Niagara Falls, plus one from the trash
-  Published: 2026-12-19 02:29 UTC
-  Link: https://www.13newsnow.com/article/news/nation-world/terrified-5-puppies-rescued-niagara-falls-trash/507-5889d85f-1153-4db6-8c0e-d3df48d8600f
-  Police said they are trying to figure out who left 5 puppies, plus another one left in a garbage can, in Niagara Falls State Park.
+- Defense bill fails to advance despite a 6-decade streak of passage in Congress
+  Published: 2026-12-20 11:57 UTC
+  Link: https://www.13newsnow.com/article/news/nation-world/senate-fails-to-pass-defense-bill-congress/507-0aa12bf9-a2d0-4f09-a387-65a7df8c255d
+  The Senate has failed to advance an estimated $1 trillion defense policy bill. A version of the bill has been approved annually for the past 65 years.
 
-- Reports: 'Hawaii Five-0' actor Chi McBride's cause of death revealed
-  Published: 2026-12-19 01:21 UTC
-  Link: https://www.13newsnow.com/article/news/nation-world/chi-mcbride-cause-of-death-revealed-hawaii-five-0/507-43e9237c-3f70-4afc-b101-65ab5fd24cac
-  The cause of death for actor Chi McBride, best known for his role in "Hawaii Five-0," was revealed Friday.
+- Norfolk police investigate after 16-year-old shot on Saturday
+  Published: 2026-12-20 04:25 UTC
+  Link: https://www.13newsnow.com/article/news/crime/norfolk-police-investigate-after-16-year-old-shot-on-saturday/291-06d8f036-b857-467a-af37-83cc88fa9e42
+  A teenager is expected to survive after Saturday evening's shooting. Police are still investigating.
 
-- Department of Education plans to form committee that could revamp student loan rules
-  Published: 2026-12-19 01:13 UTC
-  Link: https://www.13newsnow.com/article/news/nation-world/student-loans-changes-department-education-rulemaking-committee/507-6a073441-f151-428e-b85e-c94e26e9b88c
-  The U.S. Department of Education is forming a committee to propose new rules on postsecondary education regulations and programs, which could include student loans.
+- Norfolk man sentenced to 20 years in prison for killing acquaintance in Ocean View apartment
+  Published: 2026-12-20 03:39 UTC
+  Link: https://www.13newsnow.com/article/news/local/mycity/norfolk/norfolk-man-sentenced-to-20-years-in-prison-for-killing-acquaintance-in-ocean-view-apartment/291-35d081cc-f3e0-45dd-8f88-885a1eb774fd
+  Steven Edward Williams Jr. received a 20-year prison sentence for the 2024 shooting of Norman Hollowell Jr. in Norfolk, amid a dispute over a TV.
 
-- Rubio determines Somali refugees without permanent residence can be deported
-  Published: 2026-12-19 00:33 UTC
-  Link: https://www.13newsnow.com/article/news/nation-world/marco-rubio-somali-refugees-without-permanent-residence-deported/507-92d6cde7-d741-4f71-8cc2-8f52f87ea83d
-  Thousands of Somalis without permanent U.S. residency could face deportation, Secretary of State Marco Rubio said Friday.
+- Eastbound I-64 on Afton Mountain still on track to reopen before Monday morning rush hour
+  Published: 2026-12-20 02:34 UTC
+  Link: https://www.13newsnow.com/article/news/state/eastbound-i-64-on-afton-mountain-still-on-track-to-reopen-before-monday-morning-rush-hour/291-c559a030-460f-4b83-adc3-847d292a3dc7
+  VDOT is on track to reopen eastbound I-64 before Monday's rush hour after a rockslide, but westbound lanes will remain closed for weeks.
 
-- Trump says he'll meet next year with Kim Jong Un while threatening to pull troops from South Korea
-  Published: 2026-12-19 00:08 UTC
-  Link: https://www.13newsnow.com/article/news/nation-world/trump-meet-north-korea-kim-jong-un-next-year/507-109ae632-ead8-473b-bbd4-84e0c3694f14
-  President Donald Trump said he plans to meet with North Korea’s Kim Jong Un "sometime next year" at a place to be announced.
+- Chesapeake apartment fire extinguished Saturday evening
+  Published: 2026-12-20 00:57 UTC
+  Link: https://www.13newsnow.com/article/news/local/mycity/chesapeake/chesapeake-apartment-fire-extinguished-saturday-evening/291-da58598b-8315-46e1-b029-3a7b5abea2a4
+  The Chesapeake Fire Department extinguished an apartment fire in the Indian River section of the city Saturday evening.
 
-- 'It was meant to be': Ohio bride hears late mom's heartbeat at wedding
-  Published: 2026-12-18 23:12 UTC
-  Link: https://www.13newsnow.com/article/news/nation-world/ohio-bride-hears-late-moms-heartbeat-at-wedding/507-ca4a0344-9ac9-48d8-b537-314eb7d8d19f
-  Debbie Dalehite received Debbie Egner's heart in 2013. Years later, she and Egner's daughter, Jay Walker, discovered they share far more than a heart.
+- When is the shortest day of the year? What to know about the 2026 winter solstice
+  Published: 2026-12-20 00:24 UTC
+  Link: https://www.13newsnow.com/article/news/nation-world/shortest-day-of-the-year-2026-winter-solstice/507-a240aac2-838e-4d2c-88f3-111a50f8edb9
+  Here's everything to know ahead of the winter solstice, which is the shortest day of the year.
 
-- Arkansas Supreme Court chief justice challenges suspension amid bar exam scandal
-  Published: 2026-12-18 22:36 UTC
-  Link: https://www.13newsnow.com/article/syndication/associatedpress/arkansas-supreme-court-chief-justice-challenges-suspension-amid-bar-exam-scandal/616-cc8ab95e-0b2e-4879-89dc-742cce410f6a
-  The chief justice of the Arkansas Supreme Court has challenged her suspension from the bench following a grade tampering scandal.
-
-- NC ranks last in school funding, but expert says spending matters too
-  Published: 2026-12-18 22:35 UTC
-  Link: https://www.13newsnow.com/article/news/education/nc-ranks-last-in-school-funding-but-expert-says-spending-also-matters/275-9b0d929a-5f8d-40af-bb56-b92df19f6c77
-  The report found North Carolina provided $12,922 per student in state and local funding in the 2023-24 school year, more than $6,000 below the national average.
-
-- Holiday travel rush builds across Virginia as AAA expects more than 3 million travelers
-  Published: 2026-12-18 22:28 UTC
-  Link: https://www.13newsnow.com/article/life/holidays/holiday-travel-rush-builds-across-virginia-as-aaa-expects-more-than-3-million-travelers/291-6fef8a71-a363-4342-bd42-6d4dae255d0e
-  The holiday travel rush in Virginia is ramping up, with busy roads and packed airports.
-
-- Reservation app Resy back online after major outage
-  Published: 2026-12-18 22:27 UTC
-  Link: https://www.13newsnow.com/article/news/nation-world/reservation-app-resy-service-restored/507-93717882-966b-4d50-83d2-80ed14db1e31
-  Online restaurant reservation system Resy went back online after a major outage that impacted users' abilities to reserve tables.
-
-- Daily Dose: FDA approves new combination weight loss drug, why cold weather makes you hungrier and should you track your child's location?
-  Published: 2026-12-18 22:05 UTC
-  Link: https://www.13newsnow.com/article/news/nation-world/daily-dose-fda-new-combination-weight-loss-drug-cold-weather-hungrier-track-child-location/507-119017c3-7e70-4a16-987e-06402a895309
-  Here are the top health headlines for Friday, Dec. 18, 2026.
-
-- Norfolk police seek public’s help identifying robbery suspect
-  Published: 2026-12-18 20:30 UTC
-  Link: https://www.13newsnow.com/article/news/crime/norfolk-police-seek-publics-help-identifying-robbery-suspect/291-21389831-b804-461f-bf61-8f968d6bbb74
-  Norfolk police are investigating a series of business robberies and asking for the public’s help in identifying the suspect.
-
-- Oklahoma sues US attorney general to force release of withheld Epstein files
-  Published: 2026-12-18 20:24 UTC
-  Link: https://www.13newsnow.com/article/news/nation-world/epstein-files-oklahoma-lawsuit-attorney-general/507-0cddf4e1-6531-4cfe-a754-64dbc024a7f3
-  Oklahoma's attorney general has filed a lawsuit to force the release of withheld Epstein records one day after Congress approved a law allowing states to do so.
+- More than 107,000 batteries recalled over packaging and labeling issues
+  Published: 2026-12-19 20:55 UTC
+  Link: https://www.13newsnow.com/article/news/nation-world/recall-batteries-safety-packaging-labeling-issues/507-e312e0a1-4978-410f-ac5b-e58c6b364835
+  More than 107,000 button cell and coin batteries sold online were recalled because they did not have the required child-resistant packaging or safety warning labels.
