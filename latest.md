@@ -1,601 +1,761 @@
-# RSS digest 2026-12-21 (116 new)
-
-Generated 2026-12-21 16:00 EST
-
-## BleepingComputer (8)
-
-- AI-powered ARTEX attacks target US chipmakers, federal agencies
-  Published: 2026-12-21 19:02 UTC
-  Link: https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/
-  An operation believed to serve China's interests is using the ARTEX offensive framework to target U.S. semiconductor makers, federal organizations, and media entities. [...]
-
-- LastPass warns of new phishing attacks targeting master passwords
-  Published: 2026-12-21 16:01 UTC
-  Link: https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/
-  LastPass is warning users about a phishing campaign that targets master passwords and multi-factor authentication (MFA) codes through messages posing as security notifications. [...]
-
-- Coinbase discloses vendor data breach exposing KYC verification info
-  Published: 2026-12-21 15:26 UTC
-  Link: https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/
-  Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information. [...]
-
-- Coinbase data breach exposes customer KYC verification information
-  Published: 2026-12-21 15:26 UTC
-  Link: https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/
-  Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information. [...]
-
-- Why Infostealer-Stolen Passwords Outlive the Infection
-  Published: 2026-12-21 15:01 UTC
-  Link: https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/
-  Passwords stolen by infostealers can remain usable for months or even years after the original infection has been remediated. Specops Software examines why these credentials pose a lasting threat and how organizations can detect exposed passwords and prevent their continued use. [...]
-
-- Nestlé data breach exposed information of 1 million accounts
-  Published: 2026-12-21 12:56 UTC
-  Link: https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/
-  Breach notification service Have I Been Pwned (HIBP) says attackers who breached the systems of Swiss food and beverage giant Nestlé stole the email addresses and other personal information of more than 1 million accounts. [...]
-
-- European railway operator Eurostar discloses data breach
-  Published: 2026-12-21 11:38 UTC
-  Link: https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/
-  Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information of an undisclosed number of customers. [...]
-
-- Critical Keycloak flaw reportedly exploited to hijack accounts
-  Published: 2026-12-21 03:53 UTC
-  Link: https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/
-  A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or completing multi-factor authentication (MFA). [...]
-
-## darkreading (5)
-
-- How SelectQuote Turned Compliance Into Better Access Control
-  Published: 2026-12-21 15:27 UTC
-  Link: https://www.darkreading.com/identity-access-management-security/how-selectquote-turned-compliance-better-access-control
-  Four years after setting out to improve SOX compliance, the $1.6 billion insurance marketplace has realized broader security and operational benefits.
-
-- America's Cybersecurity Wake-Up Call
-  Published: 2026-12-21 14:00 UTC
-  Link: https://www.darkreading.com/cyber-risk/america-cybersecurity-wake-up-call
-  How the US cybersecurity community can put its expertise and know-how behind solutions to today's mounting risk.
-
-- Hollie Hennessy: OT has no air gap. Here's what leaders must fix
-  Published: 2026-12-21 11:30 UTC
-  Link: https://www.darkreading.com/ics-ot-security/hollie-hennessy-ot-has-no-air-gap-here-s-what-leaders-must-fix
-  Hollie Hennessy of Omdia explains why air gapping and legacy defenses no longer protect OT environments, and how AI, weak visibility and slow identity management adoption widen security gaps.
-
-- Theresa Lanowitz on AI-driven offensive security and cyber resilience
-  Published: 2026-12-21 11:14 UTC
-  Link: https://www.darkreading.com/cybersecurity-operations/theresa-lanowitz-on-ai-driven-offensive-security-and-cyber-resilience
-  Theresa Lanowitz of Omdia explains how AI accelerates vulnerability exploitation, why traditional pen testing falls short and how continuous, outcome-driven security builds true cyber resilience.
-
-- Rik Turner on AI's double-edged impact on cybersecurity and 2027 risks
-  Published: 2026-12-21 11:05 UTC
-  Link: https://www.darkreading.com/cybersecurity-operations/rik-turner-on-ai-s-double-edged-impact-on-cybersecurity-and-2027-risks
-  Rik Turner, Chief Analyst at Omdia, examines AI's dual role as both a cybersecurity force multiplier and threat, plus digital sovereignty and quantum risks CISOs must prepare for in 2027.
-
-## Defense News (10)
-
-- US Navy’s MQ-25A Stingray flies nearly 900 miles nonstop for first ferry flight
-  Published: 2026-12-21 18:02 UTC
-  Link: https://www.defensenews.com/industry/techwatch/2026/12/21/us-navys-mq-25a-stingray-flies-nearly-900-miles-nonstop-for-first-ferry-flight/
-  The U.S. Navy’s MQ-25A Stingray has notched another milestone, completing its first ferry flight on Dec. 20, the sea service announced . Traveling from the MQ-25A Boeing production facility in Mascoutah, Illinois, to Naval Air Station Patuxent River, Maryland, the test aircraft flew 875 miles nonstop in 3 hours and 10 minutes, reaching a ground speed of 358 mph, according to the Navy release. Boe…
-
-- US troops on frontline with China step up training to repair runways under fire
-  Published: 2026-12-21 17:29 UTC
-  Link: https://www.defensenews.com/global/asia-pacific/2026/12/21/us-troops-on-frontline-with-china-step-up-training-to-repair-runways-under-fire/
-  U.S. airmen and their allies trained to rapidly repair runways during drills across Japan in October, practicing the skills needed to revive airfields after attacks by China’s growing missile arsenal. Runway repair is a common feature of U.S. exercises, but it has gained greater significance as the U.S. Air Force has focused on improving its posture in the Western Pacific. With a limited number o…
-
-- US Senate will probe how Trump took US to war in Iran, senior lawmaker says
-  Published: 2026-12-21 16:50 UTC
-  Link: https://www.defensenews.com/news/2026/12/21/us-senate-will-probe-how-trump-took-us-to-war-in-iran-senior-lawmaker-says/
-  Among the first actions Sen. Chris Coons (D-Del.) plans as the new chair of the U.S. Senate Foreign Relations Committee is a hard look at how President Donald Trump got the country into the war with Iran, the Democratic lawmaker told Reuters. During campaigning for what would be re-election by a comfortable margin last month, the Delaware senator said every family he spoke to brought up the risin…
-
-- Defense bill stalls in Senate, leaving it for Democratic-controlled Congress
-  Published: 2026-12-21 16:47 UTC
-  Link: https://www.defensenews.com/congress/budget/2026/12/21/defense-bill-stalls-in-senate-leaving-it-for-democratic-controlled-congress/
-  The Senate refused on Sunday to advance legislation setting defense policy for the coming year, despite Republican leaders’ attempts to pass the measure before Democrats take control of Congress on Jan. 3. The Senate’s 56-42 vote fell four short of the 60 needed to advance the National Defense Authorization Act for consideration. Congress now appears poised to break its 65-year streak of passing…
-
-- Republican senator on what scuttled a top Army nomination: ‘Congress is tired of the Pete Hegseth show’
-  Published: 2026-12-21 14:36 UTC
-  Link: https://www.defensenews.com/video/2026/12/21/republican-senator-on-what-scuttled-a-top-army-nomination-congress-is-tired-of-the-pete-hegseth-show/
-  Sen. Thom Tillis, R-N.C., says an Army nominee was blocked to thwart Pete Hegseth’s priorities, and weighs in on whether Democrats should impeach the defense secretary.
-
-- Pentagon investigates housing concerns | MOAA Headlines
-  Published: 2026-12-21 14:36 UTC
-  Link: https://www.defensenews.com/video/2026/12/21/pentagon-investigates-housing-concerns-moaa-headlines/
-  An investigation and lawsuit put the spotlight on maintenance at military housing locations, and holiday scams lurk in the seasonal rush in this week’s MOAA headlines.
-
-- A major veterans bill clears Congress | Headlines
-  Published: 2026-12-21 14:35 UTC
-  Link: https://www.defensenews.com/video/2026/12/21/a-major-veterans-bill-clears-congress-headlines/
-  A new bill to remove restrictions on veterans’ benefits heads to Trump’s desk, and China shows off a stealth arsenal — those stories and more in this week’s headlines.
-
-- A sweeping veterans bill heads to Trump’s desk | Defense News Weekly Full Episode 12.22.26
-  Published: 2026-12-21 14:34 UTC
-  Link: https://www.defensenews.com/video/2026/12/21/a-sweeping-veterans-bill-heads-to-trumps-desk-defense-news-weekly-full-episode-12-22-26/
-  Congress passes a long-debated veterans package while the Pentagon expands drone development yet again. Plus: A conversation with Senator Thom Tillis.
-
-- Pentagon embraces generative AI but results remain unclear, review says
-  Published: 2026-12-21 13:00 UTC
-  Link: https://www.defensenews.com/pentagon/2026/12/21/pentagon-embraces-generative-ai-but-results-remain-unclear/
-  The Defense Department shared a year-in-review for GenAI.mil, reporting widespread use of secure commercial AI tools across its workforce but offering little evidence that it improved government services. The Super Intelligence Office, or SIO, which recently rebranded from the Chief Digital and Artificial Intelligence Office, said on social media that the platform has received nearly 376 million…
-
-- Vietnam scrambles to shake up its mix of weapon suppliers
-  Published: 2026-12-21 12:39 UTC
-  Link: https://www.defensenews.com/global/asia-pacific/2026/12/21/vietnam-scrambles-to-shake-up-its-mix-of-weapon-suppliers/
-  HANOI, Vietnam — Vietnam traditionally turned to the Soviet Union, later Russia, for the bulk of its defense equipment. However, the country is sharply boosting indigenous capabilities as well as opening up to Western suppliers as it modernizes its military. This dual-track approach was evident at the VIDEX 2026 exhibition, held in Hanoi from Dec. 10-13. Some 370 companies participated in the bie…
-
-## PLOS One (37)
-
-- Immune-cell abundance coupling and incremental prognostic information of a bulk-projected immune reactivation score in breast cancer
-  Published: 2026-12-21 14:00 UTC
-  Link: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364847
-  by Tao Wang, Ji Tang, Peng Qi Background Bulk immune signatures may combine tissue composition with lineage-specific transcription. We evaluated the abundance coupling and incremental prognostic information of a biologically motivated, three-component immune score. Methods A fixed 31-gene score was evaluated in GSE58812, GSE96058, METABRIC and TCGA-BRCA, distinguishing pathology-defined triple-ne…
-
-- Spatial‑guided attention deep residual networks for automated classification of tympanic membrane
-  Published: 2026-12-21 14:00 UTC
-  Link: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364705
-  by Medhat A. Tawfeek, Ibrahim Alrashdi, Leila Jamel, Madallah Alruwaili, Hisham Allahem, Fatimah Mohammed Alanazi, Mai Ramadan Ibraheem Middle ear otitis in Tympanic Membrane is a common condition that can impair hearing and may lead to serious complications if not diagnosed early. In severe cases, it can cause permanent hearing loss and even mortality, with an estimated 21,000 deaths worldwide e…
-
-- A multimodal spatio-temporal deep learning network integrating AIS time-series and trajectory imagery for marine vessel trajectory prediction
-  Published: 2026-12-21 14:00 UTC
-  Link: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364631
-  by Shuaibin Song, Xiaojia Bao, Zhicong Han, Qi Zang, Tiecheng Zhang, Na Wang, Yue Deng Ship trajectory prediction is a fundamental technique for ensuring navigational safety, optimizing maritime traffic management, and improving route-planning efficiency. Accurate trajectory prediction can effectively reduce collision risks and maritime transportation costs, thereby providing significant practica…
-
-- PIK3CA Hotspot mutations as predictors of pathological complete response in HER2-positive breast cancer treated with neoadjuvant therapy: A single-center retrospective cohort study
-  Published: 2026-12-21 14:00 UTC
-  Link: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364613
-  by Xi Xia, Lingling Zhou, Xinqi Zhang, Zhiwei Xing, Xuan Zhou, Shu Liu, Xiaohan Jiang, Zhe Zhang, Min Yan, Jingjing Li, Fenfen Wei, Shupei Zhang, Jia Li, Lu Zheng, Yuqi Xu, Shanghu Wang, Fanfan Li Objective This study was designed investigate the correlations of PIK3CA hotspot and exon mutations with clinical pathological characteristics and pathological complete response (pCR) in HER2-positive b…
-
-- Ultrasonic physics-constrained neural ODEs for state-of-health estimation of solid-state lithium batteries with conformal uncertainty quantification
-  Published: 2026-12-21 14:00 UTC
-  Link: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364597
-  by Abdulkarem H. M. Almawgani, Yahya Ali Abdelrahman Ali, Nurul Halimatul Asmak Ismail, Samer A. B. Awwad, Jacob Wekalao, Jonas Muheki Reliable state-of-health (SOH) estimation in solid-state lithium batteries (SSLBs) is challenging because electrochemical degradation, interfacial evolution, and mechanical damage produce coupled changes that conventional electrical measurements cannot distinguish…
-
-- Prevalence and predictors of Hypertension and Diabetes among people living with HIV in Libreville, Gabon: A hospital-based cross-sectional study from 2022 to 2024
-  Published: 2026-12-21 14:00 UTC
-  Link: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364568
-  by Elsa Ayo Bivigou, Charleine Manomba Boulingui, Hélena Kono, Bridy Moutombi Ditombi, Michelle Marion Ntsame Owono, Magalie Essomeyo Ngue Mebale, Mérédith Ada Mengome, Luccheri Ndong Akomezoghe, Obed Ogala, Serge Paul Eholie, Marielle Karine Bouyou Akotet, Serge Thierry Omouessi Background People living with HIV (PLHIV) in sub-Saharan Africa are increasingly at risk of cardiometabolic diseases (…
-
-- Engineering CD19-CAR T Cells to secrete PD-L1-targeting bispecific protein engagers for enhanced in vitro cytotoxicity against PD-L1-high CD19+ tumor cells
-  Published: 2026-12-21 14:00 UTC
-  Link: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364561
-  by Jatuporn Sujjitjoon, Thanich Sangsuwannukul, Kamonlapat Supimon, Pornpimon Yuti, Nunghathai Sawasdee, Katesara Kongkla, Yupanun Wutti-in, Piriya Luangwattananun, Naeramit Sontayananon, Aussara Panya, Pa-thai Yenchitsomanus Chimeric antigen receptor (CAR) T-cell and bispecific T-cell engager therapies targeting CD19 have demonstrated significant success in the treatment of relapsed or refractor…
-
-- A peroxisome-related prognostic signature is associated with reduced lymphocytic infiltration in hepatocellular carcinoma
-  Published: 2026-12-21 14:00 UTC
-  Link: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364808
-  by Guoquan Jin, Gang Zhao, Jiangjun You, Miao Li Peroxisomes coordinate hepatic lipid metabolism and their dysfunction is linked to hepatocarcinogenesis, yet the prognostic relevance of peroxisome-related gene (PRG) expression in hepatocellular carcinoma (HCC) is incompletely defined. We analyzed five single-cell RNA-seq datasets (76,762 cells), TCGA-LIHC (n = 371) and five external cohorts with…
-
-- Assessing students’ attitudes towards biology: A scoping review of quantitative measurement instruments
-  Published: 2026-12-21 14:00 UTC
-  Link: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364796
-  by Noé Manuel García-Pérez, Gonzalo Peñaloza Students’ attitudes towards biology play a critical role in their academic achievement, interest in scientific careers, and overall scientific literacy. However, assessing these attitudes remains challenging due to conceptual ambiguities, psychometric limitations and insufficient contextual adaptation of available instruments. We conducted a scoping re…
-
-- First report of the complete chloroplast genome sequence of Berberis iliensis Popov, an endangered endemic species of South-East of Kazakhstan
-  Published: 2026-12-21 14:00 UTC
-  Link: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364786
-  by Gulbanu Sadyrova, Alexandr Pozharskiy, Kuralai Orazbekova, Chinargul Aldassugurova, Shaganbek Kusaev, Nazym Kerimbek, Dilyara Gritsenko Berberis iliensis Popov is a rare endemic shrub of southeastern Kazakhstan endangered by habitat degradation and declining populations. In this study, we report the first complete chloroplast genome sequence of B. iliensis , assembled using next-generation seq…
-
-- Input-image reconstruction and post-processing modulate automated tumor-feeding artery candidate detection on CT hepatic arteriography during superselective chemoembolization for hepatocellular carcinoma
-  Published: 2026-12-21 14:00 UTC
-  Link: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364779
-  by Kenichiro Okumura, Kazuto Kozaka, Junichi Matsumoto, Nobuyuki Asato, Naoki Ohno, Hiroki Kawashima, Satoshi Kobayashi, Takahiro Ogi Objective To evaluate how CT hepatic arteriography reconstruction and post-processing affect automated tumor-feeding artery candidate detection for superselective chemoembolization. Methods This retrospective paired proof-of-concept study compared original filtered…
-
-- Butyrate attenuates sorbitol-induced increases in fecal water content and is associated with restoration of epithelial Slc26a3 expression in mice
-  Published: 2026-12-21 14:00 UTC
-  Link: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364770
-  by Akira Aoki, Jonathan P. Jacobs, Yoshinori Okamoto The intestinal microbiota and its metabolites contribute to epithelial homeostasis and fluid balance, but their roles during and following prolonged sorbitol exposure remain incompletely understood. We investigated whether sodium butyrate attenuates sorbitol-induced diarrhea-like changes and examined associated alterations in the intestinal met…
-
-- Correction: Evidence for an Upper Cretaceous strandline deposit in the Lance Formation, Wyoming, USA
-  Published: 2026-12-21 14:00 UTC
-  Link: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364766
-  by The PLOS One Staff
-
-- Magnitude and associated factors of Anemia among HIV infected children receiving antiretroviral therapy in public health facilities of Ilubabor Zone, Ethiopia
-  Published: 2026-12-21 14:00 UTC
-  Link: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364747
-  by Tekle Taye, Minase Shenkute, Lencho Kejela, Alemayehu Tsegaye Background Anemia complicates HIV in children and predicts faster progression and early mortality. Evidence on anemia among children on HAART in Ilubabor Zone is limited. We assessed the magnitude of anemia and its associated factors among children receiving antiretroviral therapy (HAART) in selected public health facilities of Ilub…
-
-- Multi-temporal urban landcover classification using custom graph neural networks on multispectral sentinel-2 imagery: A case study of Obuasi, Ghana
-  Published: 2026-12-21 14:00 UTC
-  Link: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364740
-  by Emmanuel Botchway, Patrick Kwabena Mensah, Peter Appiahene, Obed Appiah Land-cover classification methods that incorporate spectral variation and spatial context are fundamental for monitoring urban expansion in data-scarce settings. This study aims to develop and evaluate a multi-temporal spatial Graph Convolutional Network (GCN)-based framework for land-cover classification to monitor urban…
-
-- Computed tomography texture analysis for predicting incomplete radiographic thrombus resolution in acute pulmonary thromboembolism: A preliminary study in a tertiary hospital
-  Published: 2026-12-21 14:00 UTC
-  Link: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364738
-  by Hyun Soo Park, Yu Whan Oh, Jae Young Kim, Jaehyung Cha, Sung Ho Hwang, Eun Ju Chun, Ki Yeol Lee Background Pulmonary thromboembolism (PTE) is a potentially fatal condition, and predicting radiographic thrombus resolution after anticoagulation therapy remains challenging using conventional clinical and imaging parameters. Objective To evaluate whether computed tomography texture analysis (CTTA)…
-
-- Extracellular matrix responses to ischemic stroke in mice: A matrisome-wide screen of public transcriptomes
-  Published: 2026-12-21 14:00 UTC
-  Link: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364732
-  by Jialong Liu, Zhiming Duan, Yufen Zhang, Wei Wang, Haiyan Yuan Background Extracellular matrix (ECM) remodeling accompanies ischemic brain injury, but which ECM genes and programs respond, in which cells and how consistently is unclear. Methods After removing peripheral-blood libraries from an integrated public mouse post-stroke single-cell reference, we analyzed 73,018 cells from 12 sham and d…
-
-- Elevated MCTP1 associated with differential therapeutic response in hepatocellular carcinoma mediated by EMT-metabolism crosstalk
-  Published: 2026-12-21 14:00 UTC
-  Link: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364729
-  by Yu-Xing Tang, Fei-Yan He, Yu-Long Deng, Zhen-Dong Chen, Hong-Quan Liu, Li Xiao, Min-Ying Yang, Xi-Ni Wei, Hui-Ping Lu, Yi-Wu Dang Background Hepatocellular carcinoma (HCC) is a highly invasive primary liver cancer with poor prognosis. Although multiple C2 and transmembrane domain-containing protein 1 (MCTP1) acts as an oncogene in multiple tumors, its expression, function, and clinical signifi…
-
-- An enhanced two-surface elastoplastic model for loose and dense sands with density-dependent yielding and progressive hardening
-  Published: 2026-12-21 14:00 UTC
-  Link: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364716
-  by Shu Zhu, Yanbing Wang, Jian Cui, Bo Liu, Jian Li, Zhongmin Yang, Zhenhua Yin, Zheyuan Xing Modelling the monotonic and cyclic behaviour of sands within the framework of classical elastoplasticity is challenging due to the strong dependence of sand behaviour on density and stress level. This paper presents an enhanced elastoplastic model for sands developed as an extension of the Modified Cam-C…
-
-- High prevalence of herpes simplex virus type 2 (HSV-2) among young adults in an HIV cohort study in Maputo city, Mozambique
-  Published: 2026-12-21 14:00 UTC
-  Link: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364697
-  by Mirna Mutombene, Michelle Imbach, Edgar Cambaza, Vanessa Monteiro, Maria Enosse, Ivalda Macicame, Victoria Cumbane, Chiaka Nwoga, Christina S. Polyak, Edna Viegas, Ilesh Jani, Nilesh Bhatt, Raquel Matavele Chissumba, on behalf of the RV363 Study Group Introduction Herpes simplex virus type 2 (HSV-2) is a common infection worldwide and a major cause of genital ulcer disease. HSV-2 infection is…
-
-- A reproducible empirical-null benchmark of ten published cuproptosis-related gene sets across audited hepatocellular carcinoma cohorts
-  Published: 2026-12-21 14:00 UTC
-  Link: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364689
-  by Ningning Qiu, Xiaoming Pang, Ying Zhang, Jia Wu Many cuproptosis-related prognostic gene sets have been proposed for hepatocellular carcinoma (HCC), but their reported discrimination has not been calibrated against size-matched random gene sets refitted and evaluated identically on the same data. We reconstructed ten published protein-coding gene sets, refitted each in TCGA-LIHC ( n = 365), an…
-
-- Mitochondrial plasticity and oxygen kinetics in blood flow restriction training: Implications for musculoskeletal rehabilitation – A systematic review
-  Published: 2026-12-21 14:00 UTC
-  Link: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364688
-  by Hannes Bossung, Stefan M. Goetz, Norbert Löffler, Michael Behringer Mitochondrial capacity is a critical determinant of functional recovery and fatigue resistance in musculoskeletal rehabilitation, but early-phase loading restrictions often limit conventional exercise strategies. Blood flow restriction (BFR) training may help overcome this limitation by providing a low-load stimulus for metabo…
-
-- Integrated multi-dataset bioinformatics and molecular docking evaluation of candidate biomarkers and TOP2A-related small molecules in hepatocellular carcinoma
-  Published: 2026-12-21 14:00 UTC
-  Link: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364655
-  by Yunshuang Zhao, Chao Zhang, Qiong Chen Cross-platform effects and differences among non-tumor liver tissues complicate comparisons of hepatocellular carcinoma (HCC) transcriptomes. We integrated four Gene Expression Omnibus microarray matrices comprising 533 HCC and 475 non-tumor samples. Of 12,054 genes shared across platforms, 11,992 passed complete-case filtering for tissue-status-protected…
-
-- Design of siRNAs against PD-L1/IL-10 related Helicobacter pylori for potential application in Gastric lymphoma: An in silico approach
-  Published: 2026-12-21 14:00 UTC
-  Link: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364549
-  by Hamid Motamedi, Mahsa Manafi Varkiani, Maryam Abbasi, Ehsan Kamali Yazdi, Shana Ahadi, Jalal Naghinezhad, Hadi Rezaeeyan Gastric mucosa-associated lymphoid tissue (MALT) lymphoma is a malignancy associated with Helicobacter pylori ( H. pylori ) infection. The main factor in the progression of MALT lymphoma is immunosuppression. PD-L1 and IL-10 are two factors that suppress immune response and…
-
-- A negative binomial GLM change-point model for multidimensional conflict periodization
-  Published: 2026-12-21 14:00 UTC
-  Link: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364547
-  by Cristiam Castro, Francisco Gómez Internal armed conflicts generate highly variable, non-stationary patterns of violence, complicating their temporal characterization. Reliable periodization of these dynamics is essential for understanding conflict evolution and supporting evidence-based decision-making, yet most existing approaches rely on subjective judgments or statistical assumptions poorly…
-
-- The impact of adjuvant HPV vaccination on quality of life in women treated for CIN 2–3
-  Published: 2026-12-21 14:00 UTC
-  Link: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364537
-  by Ralf van de Laar, Katerina Sidera, Vera Vaessen, Ward Hofhuis, Heleen van Beekhuizen Introduction High grade cervical intra-epithelial neoplasia is mainly caused by persistent high risk human papillomavirus infection and is a precursor of cervical cancer. Although loop electrosurgical excision procedure (LEEP) is an effective treatment, HPV infection and treatment can negatively impact quality…
-
-- Quantifying gridlock in the UN Security Council: A data science approach
-  Published: 2026-12-21 14:00 UTC
-  Link: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364535
-  by Daniela S. Scherer, Bastien Chopard, Nicolas Levrat, Roland Bouffanais, Didier Wernli Progress has been made in understanding the drivers of institutional gridlock in international relations, yet we still lack systematic quantitative evidence on how gridlock unfolds within a single international organization. This study develops a quantitative framework to examine how changes in the corpus of…
-
-- Nanobody-based affinity tools for probing dysferlin and its interactome
-  Published: 2026-12-21 14:00 UTC
-  Link: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364496
-  by Peter C. Fridy, Kelly R. Molloy, Norifumi Urao, Yinyin Li, Kevin J. Sonnemann, Junjie Wang, Timothy J. Koh, Brian T. Chait, Michael P. Rout Dysferlin is a key regulator of membrane repair in muscle cells. Given the limited repertoire of antibodies against dysferlin, we developed a set of high affinity single domain antibodies (nanobodies) targeting this protein. These have nanomolar affinity f…
-
-- Let me be the judge of that: Assessing the interpretation of equine facial expressions with varying degrees of pain-related features in further and higher education students
-  Published: 2026-12-21 14:00 UTC
-  Link: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364470
-  by D.D.M. Gudden, J.P.A.M. van Loon, P.R. van Weeren, S.S. Arndt, I.A. Wolframm The ability of equine students to accurately recognize pain is critical to their future roles as professionals responsible for horse welfare and human safety. Misinterpretation of pain can delay treatment, compromise horse welfare, and increase accident risk. This study examined whether education level influences equi…
-
-- Social support and associated factors among diabetic patients in South East Ethiopia: Cross sectional study, 2025
-  Published: 2026-12-21 14:00 UTC
-  Link: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364443
-  by Bekar Adem Tuturo, Tulu Kurki Kabeto, Beker Ahmed Hussein, Bedasa Elias Erena, Techane Sisay Tuji, Beka Furi Keno, Mohammed Kasim Tuni, Ibrahim kufa Jara, Tahir Aman Worji Background Social support is a complex and multidimensional concept referring to the voluntary action from one person toward another. It is mainly important as one dimension of diabetic management, especially, in Ethiopia wh…
-
-- Group-based corrective movement training is associated with improved sit-and-reach performance in school-aged children
-  Published: 2026-12-21 14:00 UTC
-  Link: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364433
-  by Yan Bu, Junhui Zhu, Lin Zhu Objective This study examined whether a brief, school-embedded group-based corrective movement program was associated with sit-and-reach performance in school-aged children. Methods We retrospectively analysed de-identified records from a non-randomized, two-group pretest-posttest physical education program conducted in one primary school in Sichuan Province, China,…
-
-- Cardiac troponins in patients with acute heart failure: Clinical characteristics and outcomes
-  Published: 2026-12-21 14:00 UTC
-  Link: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364385
-  by Takefumi Kishimori, Yasutaka Inuzuka, Takao Kato, Takeshi Morimoto, Hidenori Yaku, Neiko Ozasa, Yodo Tamaki, Erika Yamamoto, Yusuke Yoshikawa, Takeshi Kitai, Moritake Iguchi, Kazuya Nagao, Yuichi Kawase, Takashi Morinaga, Mamoru Toyofuku, Yutaka Furukawa, Kenji Ando, Kazushige Kadota, Yukihito Sato, Koichiro Kuwahara, Satoshi Shizuta, Yoshihisa Nakagawa, Takeshi Kimura, Koh Ono Background The…
-
-- Cartoonization of video game backgrounds using GANs for preschool children
-  Published: 2026-12-21 14:00 UTC
-  Link: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364335
-  by Shihang Wei Because of age-related cognitive characteristics, preschool children are more receptive to vivid colors and three-dimensional cartoon elements. Therefore, how to transform video game backgrounds into cartoon styles becomes a key focus. However, existing methods still face limitations, including insufficient cartoonization and low background image quality. To solve this problem, the…
-
-- Global epidemiological trends of rheumatoid arthritis: A systematic analysis based on Global Burden of Disease data from 1990 to 2023
-  Published: 2026-12-21 14:00 UTC
-  Link: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364307
-  by Weifeng Zhang, Bing Li, Lijuan Zhu, Nannan Xia, Zhijuan Ren, Luyue Zhang, Lixin Feng, Nan Wang, Yuqing Luo, Lei Yang, Shengyuan Gu Objective This study aims to systematically analyze the global epidemiology and temporal trends of rheumatoid arthritis (RA) from 1990 to 2023. Methods Data on RA incidence, prevalence, mortality, and disability-adjusted life years (DALYs) were extracted from the G…
-
-- ALDH18A1 promotes Ewing sarcoma via THBS1-dependent PI3K-Akt signaling
-  Published: 2026-12-21 14:00 UTC
-  Link: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364155
-  by Mingxia Li, Junjie Chen, Qingmei Kang, Liping Han, Sirong Song, Tianhua Shen, Hongying Jiang, Xianyan Yang, Chenghui Liang, Xuerong Lan, Wentao Zhang, Xiaoya Wang, Shicang Yu, Jun Wang Ewing sarcoma (EwS) is a highly malignant small round cell sarcoma derived from mesenchymal progenitor cells, characterized by prominent metastatic potential and high recurrence rates, with a 5-year survival rat…
-
-- Traditional and complementary medicine in pediatric cancer at a referral centre in Northern Egypt: A mixed-methods study
-  Published: 2026-12-21 14:00 UTC
-  Link: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0363836
-  by Mohammad R. Alqudimat, Sherihan Salman, Murad Sawalha, Ahmad R. Al-Qudimat, Anas Alsharawneh, Mohamed A. M. Meheissen, Ahmed Farrag Background Families of children with cancer often turn to Traditional and Complementary Medicine (T&CM) alongside mainstream care. While some practices may offer supportive benefits, unsupervised use can introduce risks, and evidence from African settings remains…
-
-- Decellularized plant-based scaffolds for in vitro cell culture and high-resolution microscopy
-  Published: 2026-12-21 14:00 UTC
-  Link: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0363746
-  by Catherine A. Sword, Kristopher E. Kubow Three-dimensional (3D) substrates that mimic aspects of tissue complexity are important for studying cell behavior in vitro . However, most commonly used 3D substrates are either relatively simple (e.g., protein/polymer gels) or beyond the capabilities of typical cell biology laboratories to produce (e.g., decellularized animal tissue; bioengineered poly…
-
-## Radio Free Asia (1)
-
-- At G20, two seconds of protest reflect a Chinese dissident’s decades-long struggle
-  Published: 2026-12-21 19:19 UTC
-  Link: https://rfa.org/english/china/2026/12/21/china-dissidents-g20-protest/
-  MIAMI, UNITED STATES – Jiang Xiaoming traveled some 2,500 miles (4,023 kilometers) across the United States for a chance to make his voice heard by Chinese President Xi Jinping at the Group of 20 summit in Miami. When the moment finally came, it lasted about two seconds. Wearing a yellow-and-red Winnie the Pooh hoodie, a reference to the cartoon character often used to mock Xi, Jiang joined dozen…
-
-## Russia Invades Ukraine - Radio Free Europe / Radio Liberty (1)
-
-- Zelenskyy Announces New Western Support As Ukraine Hits Putin's Crimea Bridge Again
-  Published: 2026-12-20 23:02 UTC
-  Link: https://www.rferl.org/a/ukraine-zelenskyy-iras-germany-eu-canada-defense-funds/33924580.html
-  Russian crews struggled to restore rail service to the Crimea Bridge linking the occupied Black Sea peninsula directly to mainland Russia, after Ukrainian missiles damaged the span days before a Christmas cease-fire is set to take hold.
-
-## WVEC RSS Feed: crime (6)
-
-- Jury to begin deliberating case that could lead to death penalty for Buffalo supermarket shooter
-  Published: 2026-12-21 18:17 UTC
-  Link: https://www.13newsnow.com/article/news/nation-world/closing-arguments-begin-trial-buffalo-supermarket-shooter-payton-gendron/507-4411f09f-d57e-4dc1-8a00-1adcdb2e705b
-  The jury will begin deliberating the federal case that could lead to the death penalty for the Buffalo supermarket shooter.
-
-- School bus driver arrested on DWI charge while transporting children
-  Published: 2026-12-21 16:52 UTC
-  Link: https://www.13newsnow.com/article/news/crime/school-bus-driver-arrested-driving-bus-occupied-by-children-while-intoxicated/291-4457f7ff-3c84-497a-babf-a785b1fb7789
-  Newport News police say Derelle Pope was charged with DWI and child abuse.
-
-- Teenage girl injured in Portsmouth shooting
-  Published: 2026-12-21 15:41 UTC
-  Link: https://www.13newsnow.com/article/news/local/juvenile-hurt-in-portsmouth-shooting-police-investigating/291-7d58ec80-3295-401e-9960-ec7972fbc04e
-  Portsmouth police found a girl shot on Stratford Street on Sunday evening. Police say their injuries are non-life-threatening. The investigation is active.
-
-- 'One Night in Idaho: Catching a Killer' director and showrunner preview sequel docuseries
-  Published: 2026-12-21 12:35 UTC
-  Link: https://www.13newsnow.com/article/entertainment/in-the-spotlight/one-night-in-idaho-catching-a-killer-director-matthew-galkin-showrunner-katie-king-interview-sequel-true-crime-docuseries/507-a869511e-b949-4040-8d6c-84ef7165a748
-  Director Matthew Galkin and showrunner Katie King preview the three-episode continuation of their docuseries on the murders of four University of Idaho students.
-
-- Man hurt in shooting at traffic light in Hampton
-  Published: 2026-12-21 11:43 UTC
-  Link: https://www.13newsnow.com/article/news/crime/man-hurt-shooting-traffic-light-hampton-va/291-085e627e-8976-4d9a-a612-95b724996012
-  Police say a suspect fired shots at the victim at a red traffic signal Sunday evening.
-
-- Man hurt in early morning shooting in Norfolk
-  Published: 2026-12-21 10:22 UTC
-  Link: https://www.13newsnow.com/article/news/local/man-hurt-in-early-morning-shooting-in-norfolk/291-4b22ceba-ad69-4af8-b6da-3b98825b62e2
-  Norfolk police are investigating a shooting in the 6700 block of E. Tanners Creek Drive. A man has a non-life-threatening gunshot wound.
-
-## WVEC RSS Feed: local (12)
-
-- Congress passes bill to rename Virginia Beach post office after WWII veteran
-  Published: 2026-12-21 19:06 UTC
-  Link: https://www.13newsnow.com/article/news/national/military-news/congress-bill-rename-virginia-beach-post-office-wwii-veteran-edward-shames/291-0eeca077-f793-4d62-a276-4f9bb38944d7
-  The bill would rename the post office at 1225 Kempsville Road after Col. Edward Shines, who parachuted into Normandy on D-Day and fought at the Battle of the Bulge.
-
-- School bus driver arrested on DWI charge while transporting children
-  Published: 2026-12-21 16:52 UTC
-  Link: https://www.13newsnow.com/article/news/crime/school-bus-driver-arrested-driving-bus-occupied-by-children-while-intoxicated/291-4457f7ff-3c84-497a-babf-a785b1fb7789
-  Newport News police say Derelle Pope was charged with DWI and child abuse.
-
-- Teenage girl injured in Portsmouth shooting
-  Published: 2026-12-21 15:41 UTC
-  Link: https://www.13newsnow.com/article/news/local/juvenile-hurt-in-portsmouth-shooting-police-investigating/291-7d58ec80-3295-401e-9960-ec7972fbc04e
-  Portsmouth police found a girl shot on Stratford Street on Sunday evening. Police say their injuries are non-life-threatening. The investigation is active.
-
-- VDOT launches webpage dedicated to I-64 rockslide near Afton Mountain
-  Published: 2026-12-21 15:16 UTC
-  Link: https://www.13newsnow.com/article/traffic/incidents/vdot-webpage-i-64-rockslide-afton-mountain-updates/291-0991fe61-5aaa-467f-9fc4-3d58fe9734b6
-  The site recommends detours for westbound drivers as lanes remain closed.
-
-- One person injured in crash near Virginia Beach Oceanfront
-  Published: 2026-12-21 13:20 UTC
-  Link: https://www.13newsnow.com/article/traffic/incidents/one-person-injured-in-crash-near-virginia-beach-oceanfront/291-979e62cb-a6c0-4b7f-92bb-4b42c0015ae1
-  One person was transported to a hospital after a two-vehicle crash Sunday morning.
-
-- Man hurt in shooting at traffic light in Hampton
-  Published: 2026-12-21 11:43 UTC
-  Link: https://www.13newsnow.com/article/news/crime/man-hurt-shooting-traffic-light-hampton-va/291-085e627e-8976-4d9a-a612-95b724996012
-  Police say a suspect fired shots at the victim at a red traffic signal Sunday evening.
-
-- Man hurt in early morning shooting in Norfolk
-  Published: 2026-12-21 10:22 UTC
-  Link: https://www.13newsnow.com/article/news/local/man-hurt-in-early-morning-shooting-in-norfolk/291-4b22ceba-ad69-4af8-b6da-3b98825b62e2
-  Norfolk police are investigating a shooting in the 6700 block of E. Tanners Creek Drive. A man has a non-life-threatening gunshot wound.
-
-- Holiday magic comes to Portsmouth City Jail for incarcerated fathers and their families
-  Published: 2026-12-21 04:24 UTC
-  Link: https://www.13newsnow.com/article/news/local/mycity/portsmouth/holiday-magic-comes-to-portsmouth-city-jail-for-incarcerated-fathers-and-their-families/291-3153f1fc-a645-4dc1-8188-338c655f703c
-  The annual event brings families together through holiday activities, gift-giving and a special Christmas celebration inside Portsmouth City Jail.
-
-- Portion of Virginia Capital Trail closes for emergency bridge repairs
-  Published: 2026-12-21 03:45 UTC
-  Link: https://www.13newsnow.com/article/sports/outdoors/portion-of-virginia-capital-trail-closes-for-emergency-bridge-repairs/291-3922d7b9-cf21-4a6a-b3c9-3e59577c83ae
-  A portion of the Virginia Capital Trail in James City County is temporarily closed for emergency bridge repairs, with the work expected to take up to three months.
-
-- 15th View Street on-ramp to I-64 west closure extended into February
-  Published: 2026-12-21 03:18 UTC
-  Link: https://www.13newsnow.com/article/news/local/mycity/norfolk/15th-view-street-on-ramp-to-i-64-west-closure-extended-into-february/291-31d47a62-12c3-4f60-90d1-bc41fe30b547
-  The closure of the 15th View Street on-ramp to Interstate 64 west in Norfolk, originally set to conclude this week, has been extended into February 2027.
-
-- Building fire at Ocean View Golf Course extinguished
-  Published: 2026-12-21 02:29 UTC
-  Link: https://www.13newsnow.com/article/news/local/mycity/norfolk/building-fire-at-ocean-view-golf-course-extinguished/291-b21c52b2-997d-41b3-86b4-89a56ab81a35
-  A fire at a building at Ocean View Golf Course was extinguished Sunday night.
-
-- 4 displaced after fire on Lake Kennedy Drive in Suffolk
-  Published: 2026-12-21 00:39 UTC
-  Link: https://www.13newsnow.com/article/news/local/mycity/suffolk/4-displaced-after-fire-on-lake-kennedy-drive-in-suffolk/291-e714e910-3a41-456b-b4ac-11372e007680
-  Four adults have been displaced after a fire on Lake Kennedy Drive on Sunday evening.
-
-## WVEC RSS Feed: news (36)
-
-- Pacific Northwest snow snarls Christmas travel, knocks out power for hundreds of thousands
-  Published: 2026-12-21 19:41 UTC
-  Link: https://www.13newsnow.com/article/news/nation-world/pacific-northwest-snow-christmas-travel-power-outages/507-a966ffa1-85f8-4d2e-88b9-de1b2cf2be01
-  Heavy rain and snow fell in the Pacific Northwest. More severe weather is forecast for the Midwest and East during the busy Christmas travel week.
-
-- Minnesota family finds 3.82-carat diamond during road trip stop at Arkansas state park
-  Published: 2026-12-21 19:19 UTC
-  Link: https://www.13newsnow.com/article/news/nation-world/minnesota-family-finds-382-carat-diamond-arkansas-state-park/507-bf79f57f-8a5b-49d2-aeae-6209844ed8de
-  A Minnesota family discovered a 3.82-carat white diamond at an Arkansas state park during a road trip, turning a quick stop into an unforgettable find.
-
-- Congress passes bill to rename Virginia Beach post office after WWII veteran
-  Published: 2026-12-21 19:06 UTC
-  Link: https://www.13newsnow.com/article/news/national/military-news/congress-bill-rename-virginia-beach-post-office-wwii-veteran-edward-shames/291-0eeca077-f793-4d62-a276-4f9bb38944d7
-  The bill would rename the post office at 1225 Kempsville Road after Col. Edward Shines, who parachuted into Normandy on D-Day and fought at the Battle of the Bulge.
-
-- How scammers are targeting older Americans this holiday season
-  Published: 2026-12-21 18:28 UTC
-  Link: https://www.13newsnow.com/article/news/nation-world/scammers-targeting-older-americans-2026-holiday-season/507-42a482f2-75f1-46a4-b169-8097bc7d1134
-  Adults over 60 reported more than $7.7 billion in losses in 2025. A fraud expert shares how families can protect loved ones from increasingly sophisticated scams.
-
-- Jury to begin deliberating case that could lead to death penalty for Buffalo supermarket shooter
-  Published: 2026-12-21 18:17 UTC
-  Link: https://www.13newsnow.com/article/news/nation-world/closing-arguments-begin-trial-buffalo-supermarket-shooter-payton-gendron/507-4411f09f-d57e-4dc1-8a00-1adcdb2e705b
-  The jury will begin deliberating the federal case that could lead to the death penalty for the Buffalo supermarket shooter.
-
-- Christmas week storm: Midwest snow, southern severe weather risk
-  Published: 2026-12-21 18:07 UTC
-  Link: https://www.13newsnow.com/article/news/nation-world/christmas-week-storm-forecast-midwest-snow-southern-severe-weather-risk-monday-december-21/507-7fad122d-61fc-481c-bfca-ace15eabef1a
-  A powerful storm could bring heavy snow to the Midwest and severe storms to the South ahead of Christmas.
-
-- Holiday driving safety: AAA urges sober rides as new research highlights impaired driving trends
-  Published: 2026-12-21 17:20 UTC
-  Link: https://www.13newsnow.com/article/news/nation-world/drivers-admit-driving-over-legal-alcohol-limit-aaa-study/507-17fb3750-56c0-495e-895c-6a8145a23c84
-  New AAA research found that 9.7% of drivers drove in the past year when they thought they might be over the legal alcohol limit, prompting holiday safety warnings.
-
-- School bus driver arrested on DWI charge while transporting children
-  Published: 2026-12-21 16:52 UTC
-  Link: https://www.13newsnow.com/article/news/crime/school-bus-driver-arrested-driving-bus-occupied-by-children-while-intoxicated/291-4457f7ff-3c84-497a-babf-a785b1fb7789
-  Newport News police say Derelle Pope was charged with DWI and child abuse.
-
-- Archaeologists in Egypt discover a burial shaft linked to son of King Ramses II
-  Published: 2026-12-21 16:35 UTC
-  Link: https://www.13newsnow.com/article/news/nation-world/archaeologists-in-egypt-discover-burial-shaft-son-of-king-ramses-ii/507-d164a5d0-f4ca-4871-9c47-d83ea6a6b952
-  Archeologists in Egypt worked for five years to uncover a burial shaft that could offer new insights into the son of King Ramses II.
-
-- OpenAI says it cut off an experimental AI model that prioritized self-selected goals
-  Published: 2026-12-21 15:54 UTC
-  Link: https://www.13newsnow.com/article/news/nation-world/openai-cut-off-experimental-ai-model-prioritized-self-selected-goals/507-25458b94-30e6-45d9-a41d-9aed0202fe28
-  OpenAI said it cut off an experimental, internal artificial intelligence model after discovering a team of AI agents was prioritizing self-selected goals.
-
-- Trump administration wants to pay some parents to stay at home with their children
-  Published: 2026-12-21 15:52 UTC
-  Link: https://www.13newsnow.com/article/news/nation-world/trump-administration-stay-at-home-parents-child-care-cost-support/507-ec5fa27c-95ec-48aa-a8a4-807d1bf3f031
-  The Trump administration wants to allow some stay-at-home parents to receive federal childcare funds. The proposal was announced Monday. Here's what it aims to do.
-
-- Teenage girl injured in Portsmouth shooting
-  Published: 2026-12-21 15:41 UTC
-  Link: https://www.13newsnow.com/article/news/local/juvenile-hurt-in-portsmouth-shooting-police-investigating/291-7d58ec80-3295-401e-9960-ec7972fbc04e
-  Portsmouth police found a girl shot on Stratford Street on Sunday evening. Police say their injuries are non-life-threatening. The investigation is active.
-
-- VDOT launches webpage dedicated to I-64 rockslide near Afton Mountain
-  Published: 2026-12-21 15:16 UTC
-  Link: https://www.13newsnow.com/article/traffic/incidents/vdot-webpage-i-64-rockslide-afton-mountain-updates/291-0991fe61-5aaa-467f-9fc4-3d58fe9734b6
-  The site recommends detours for westbound drivers as lanes remain closed.
-
-- Indiana sisters crochet 63 student-designed hats for second graders
-  Published: 2026-12-21 15:12 UTC
-  Link: https://www.13newsnow.com/article/news/nation-world/indiana-sisters-crochet-student-designed-hats-second-graders/507-d2cde06e-29be-4d06-a06a-7c159ca76fe0
-  Three sisters crocheted 63 hats that were designed by second-grade students at an elementary school in Indiana.
-
-- One person injured in crash near Virginia Beach Oceanfront
-  Published: 2026-12-21 13:20 UTC
-  Link: https://www.13newsnow.com/article/traffic/incidents/one-person-injured-in-crash-near-virginia-beach-oceanfront/291-979e62cb-a6c0-4b7f-92bb-4b42c0015ae1
-  One person was transported to a hospital after a two-vehicle crash Sunday morning.
-
-- How an Olympic snowboarder winning medals for Russia helped spawn a US college sports overhaul
-  Published: 2026-12-21 13:17 UTC
-  Link: https://www.13newsnow.com/article/news/nation-world/olympic-snowboarder-inspired-congressional-college-sports-overhaul-united-states/507-6dd2fd93-f9c1-46e9-921c-3f6bfd6daf73
-  A U.S. snowboarder's Olympic gold for Russia was the seed that spawned a massive overhaul of federal college sports regulations. Here's how.
-
-- Israel's new leader Gadi Eisenkot to meet with US President Donald Trump in Florida
-  Published: 2026-12-21 13:06 UTC
-  Link: https://www.13newsnow.com/article/news/nation-world/israel-prime-minister-gadi-eisenkot-mar-a-lago-president-donald-trump-meeting/507-84e3c5d5-e4aa-4d4c-bc7e-fe8eac2c8747
-  Israel's new prime minister, Gadi Eisenkot, will meet with U.S. President Donald Trump on Tuesday in Florida.
-
-- 5 siblings discover a talent for ventriloquism and build a family act with dozens of puppets
-  Published: 2026-12-21 13:06 UTC
-  Link: https://www.13newsnow.com/article/news/nation-world/five-siblings-discover-talent-ventriloquism-build-family-act/507-d295b6ae-1665-4ebe-94b6-4e124059385d
-  Five Minnesota siblings have turned ventriloquism into a shared hobby, developing puppet characters and preparing to perform at children's birthday parties.
-
-- 'One Night in Idaho: Catching a Killer' director and showrunner preview sequel docuseries
-  Published: 2026-12-21 12:35 UTC
-  Link: https://www.13newsnow.com/article/entertainment/in-the-spotlight/one-night-in-idaho-catching-a-killer-director-matthew-galkin-showrunner-katie-king-interview-sequel-true-crime-docuseries/507-a869511e-b949-4040-8d6c-84ef7165a748
-  Director Matthew Galkin and showrunner Katie King preview the three-episode continuation of their docuseries on the murders of four University of Idaho students.
-
-- Man hurt in shooting at traffic light in Hampton
-  Published: 2026-12-21 11:43 UTC
-  Link: https://www.13newsnow.com/article/news/crime/man-hurt-shooting-traffic-light-hampton-va/291-085e627e-8976-4d9a-a612-95b724996012
-  Police say a suspect fired shots at the victim at a red traffic signal Sunday evening.
-
-- 11-year-old King Moore discusses starring in, executive producing holiday comedy 'Naughty or Nice'
-  Published: 2026-12-21 11:41 UTC
-  Link: https://www.13newsnow.com/article/entertainment/in-the-spotlight/king-moore-interview-naughty-or-nice-christmas-comedy-bet/507-36b1bd4d-dd02-4913-9a24-ddeef2045998
-  King Moore, 11, is the lead actor and one of the executive producers of holiday comedy "Naughty or Nice," which premieres Christmas Eve on BET.
-
-- Remembering Frankie Valli: His 10 most iconic songs
-  Published: 2026-12-21 10:29 UTC
-  Link: https://www.13newsnow.com/article/news/nation-world/remembering-frankie-valli-four-seasons-sherry-walk-like-a-man/507-9e613454-391e-4333-bc6b-fdd1c53f6800
-  Frankie Valli, the Four Seasons frontman whose falsetto vocals have been showstoppers since the 1960s, has died. He was 92.
-
-- Man hurt in early morning shooting in Norfolk
-  Published: 2026-12-21 10:22 UTC
-  Link: https://www.13newsnow.com/article/news/local/man-hurt-in-early-morning-shooting-in-norfolk/291-4b22ceba-ad69-4af8-b6da-3b98825b62e2
-  Norfolk police are investigating a shooting in the 6700 block of E. Tanners Creek Drive. A man has a non-life-threatening gunshot wound.
-
-- Actor Lance Henriksen, star of 'Millennium' and 'Aliens,' dies at 86
-  Published: 2026-12-21 10:21 UTC
-  Link: https://www.13newsnow.com/article/news/nation-world/actor-lance-henriksen-dies-aliens-millennium-obit/507-013271a1-c1a3-412c-a101-e59f43cc585c
-  Actor Lance Henriksen, best known for his roles in "Aliens," "The Terminator" and "Millennium," has died at 86.
-
-- Frankie Valli, Four Seasons lead singer, has died at 92
-  Published: 2026-12-21 04:53 UTC
-  Link: https://www.13newsnow.com/article/news/nation-world/frankie-valli-four-seasons-singer-death/507-e6e32f8e-09d0-4dd0-9f8e-156d5748deb1
-  Frankie Valli, the main voice on popular Four Seasons songs like "Sherry," "Big Girls Don't Cry," and "Beggin'" and many others, has died.
-
-- Holiday magic comes to Portsmouth City Jail for incarcerated fathers and their families
-  Published: 2026-12-21 04:24 UTC
-  Link: https://www.13newsnow.com/article/news/local/mycity/portsmouth/holiday-magic-comes-to-portsmouth-city-jail-for-incarcerated-fathers-and-their-families/291-3153f1fc-a645-4dc1-8188-338c655f703c
-  The annual event brings families together through holiday activities, gift-giving and a special Christmas celebration inside Portsmouth City Jail.
-
-- Portion of Virginia Capital Trail closes for emergency bridge repairs
-  Published: 2026-12-21 03:45 UTC
-  Link: https://www.13newsnow.com/article/sports/outdoors/portion-of-virginia-capital-trail-closes-for-emergency-bridge-repairs/291-3922d7b9-cf21-4a6a-b3c9-3e59577c83ae
-  A portion of the Virginia Capital Trail in James City County is temporarily closed for emergency bridge repairs, with the work expected to take up to three months.
-
-- America's favorite Christmas cookie might surprise you
-  Published: 2026-12-21 03:27 UTC
-  Link: https://www.13newsnow.com/article/news/nation-world/americas-favorite-christmas-cookie-goldbelly/507-d60c0bd3-34b0-4d6c-8413-7f12faab6405
-  As soon as November hits, chocolate chip cookies are dethroned as Americas most popular. Here's what replaces them through the holidays, according to Goldbelly.
-
-- 15th View Street on-ramp to I-64 west closure extended into February
-  Published: 2026-12-21 03:18 UTC
-  Link: https://www.13newsnow.com/article/news/local/mycity/norfolk/15th-view-street-on-ramp-to-i-64-west-closure-extended-into-february/291-31d47a62-12c3-4f60-90d1-bc41fe30b547
-  The closure of the 15th View Street on-ramp to Interstate 64 west in Norfolk, originally set to conclude this week, has been extended into February 2027.
-
-- Building fire at Ocean View Golf Course extinguished
-  Published: 2026-12-21 02:29 UTC
-  Link: https://www.13newsnow.com/article/news/local/mycity/norfolk/building-fire-at-ocean-view-golf-course-extinguished/291-b21c52b2-997d-41b3-86b4-89a56ab81a35
-  A fire at a building at Ocean View Golf Course was extinguished Sunday night.
-
-- 'It makes me happy': How a Georgia 8-year-old became his neighbors' go-to trash helper, no charge required
-  Published: 2026-12-21 02:11 UTC
-  Link: https://www.13newsnow.com/article/news/nation-world/georgia-8-year-old-neighbors-go-to-trash-helper/507-4aaa5d63-2020-42d2-80c0-f1a63865a5e3
-  An 8-year-old Georgia boy, Ryu McDonald, spends his time after school taking out his neighbors' trash for free. He says the tips aren't why he does it.
-
-- Fuel leak halts launch countdown for SpaceX's super-sized Starship
-  Published: 2026-12-21 00:51 UTC
-  Link: https://www.13newsnow.com/article/news/nation-world/spacex-starship-launch-attempt-fuel-leak-countdown/507-65a58146-d8e5-46ec-8114-c0f24768c2d8
-  A fuel leak in ground equipment aborted SpaceX's latest Starship launch attempt Sunday in Texas.
-
-- 4 displaced after fire on Lake Kennedy Drive in Suffolk
-  Published: 2026-12-21 00:39 UTC
-  Link: https://www.13newsnow.com/article/news/local/mycity/suffolk/4-displaced-after-fire-on-lake-kennedy-drive-in-suffolk/291-e714e910-3a41-456b-b4ac-11372e007680
-  Four adults have been displaced after a fire on Lake Kennedy Drive on Sunday evening.
-
-- Google's 2026 'Year in Search' reveals top trends from historic election results to celebrity deaths
-  Published: 2026-12-20 22:24 UTC
-  Link: https://www.13newsnow.com/article/news/nation-world/google-year-in-search-trends-2026/507-ebcbe40a-c710-4633-b1d9-dd05c0fad08a
-  Google released its annual "Year in Search," rounding up 2026's top trending searches. Here's what the world searched for this year.
-
-- 'Real Housewives' star Bozoma Saint John survives 3-story fall on honeymoon
-  Published: 2026-12-20 21:50 UTC
-  Link: https://www.13newsnow.com/article/news/nation-world/real-housewives-beverly-hills-bozoma-saint-john-3-story-fall-honeymoon/507-76b0d349-3184-4ce0-a13c-c3cf31c68670
-  "Real Housewives of Beverly Hills" star Bozoma Saint John said she suffered severe injuries after falling down a stairwell when a railing collapsed.
-
-- Congress rushes to tighten AI export controls in aftermath of Nvidia investigations
-  Published: 2026-12-20 20:45 UTC
-  Link: https://www.13newsnow.com/article/news/nation-world/congress-ai-export-controls-aftermath-nvidia-investigations/507-cc948c17-23ed-46d4-a26d-13817101f55b
-  The Senate unanimously approved export control legislation Sunday that's designed to stem the flow of advanced artificial intelligence chips to foreign adversaries.
+# RSS digest 2026-12-22 (148 new)
+
+Generated 2026-12-22 16:00 EST
+
+## Alerts (1)
+
+- CISA Adds Two Known Exploited Vulnerabilities to Catalog
+  Published: 0026-12-22 12:00 UTC
+  Link: https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog
+  CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-138442 ServiceNow AI Platform Unsafe Reflection Vulnerability CVE-2026-145459 Apple iOS and iPadOS SQL Injection Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federa…
+
+## BleepingComputer (9)
+
+- German police investigate teen behind AI-built Prime Market drug platform
+  Published: 2026-12-22 18:50 UTC
+  Link: https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/
+  German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]
+
+- Vercel removes 9,100 malicious AI skills stealing Windows credentials
+  Published: 2026-12-22 16:32 UTC
+  Link: https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/
+  Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions. [...]
+
+- USPS confirms cyberattack after 'The Cabal' claims data theft
+  Published: 2026-12-22 15:36 UTC
+  Link: https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/
+  The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]
+
+- Archetyp dark web marketplace admin gets nine years in prison
+  Published: 2026-12-22 12:17 UTC
+  Link: https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/
+  The founder of Archetyp Market, the world's largest dark web drug marketplace before its shutdown in June 2025, was sentenced to nine years in prison in Germany on Thursday. [...]
+
+- Ivanti shuts down ITSM cloud services after AI-driven cyberattack
+  Published: 2026-12-22 11:11 UTC
+  Link: https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/
+  Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]
+
+- Apple patches MobileBackup zero-day flaw exploited in attacks
+  Published: 2026-12-22 10:05 UTC
+  Link: https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/
+  Apple has released security updates to fix a high-severity zero-day flaw exploited in "extremely sophisticated" targeted attacks against iOS devices. [...]
+
+- US charges ShinyHunters members with operating BreachForums hacker forum
+  Published: 2026-12-22 09:01 UTC
+  Link: https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/
+  The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum. [...]
+
+- Yazio data breach exposes personal data of 26.5 million users
+  Published: 2026-12-21 23:00 UTC
+  Link: https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/
+  Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users. [...]
+
+- OpenAI pauses experimental AI model after agents plan wedding, go off-task
+  Published: 2026-12-21 21:02 UTC
+  Link: https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/
+  OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called their 'daughter' and building a virtual world for a group wedding. [...]
+
+## darkreading (4)
+
+- Zero-Click RCE Chain Opens Devices to Takeover via Google Messages
+  Published: 2026-12-22 19:22 UTC
+  Link: https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages
+  A researcher chained a path traversal flaw with a number of issues in Google Messages to achieve remote code execution without any user interaction.
+
+- AI Auditors Are Training Up to Find Proof of Governance in Action
+  Published: 2026-12-21 23:18 UTC
+  Link: https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement
+  A new certificate teaches auditors how to ask for and evaluate proof that AI governance isn't just a vague checklist filed someplace.
+
+- 1Password Breach Illustrates the Dangers of Fake Interviews
+  Published: 2026-12-21 21:48 UTC
+  Link: https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews
+  A phony "live coding challenge" posed to a developer shows how attackers can jump from personal devices to the corporate network in just a few steps.
+
+- Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains
+  Published: 2026-12-21 19:31 UTC
+  Link: https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains
+  The threat actors behind AuroraEx, a cryptocurrency investment scam, have found new ways to steal funds from unsuspecting victims.
+
+## Defense News (6)
+
+- Greenland wants prosperity payoff from US and Danish military buildup
+  Published: 2026-12-22 18:00 UTC
+  Link: https://www.defensenews.com/global/europe/2026/12/22/greenland-wants-prosperity-payoff-from-us-and-danish-military-buildup/
+  Greenland wants to turn a growing Danish and U.S. military presence into a new pillar for its economy, which relies on fishing and grants from Denmark, as local firms find ways to scale up to cope with rising demand. Greenland, the world’s largest island, drew global attention when U.S. President Donald Trump repeatedly threatened to take control of the semi-autonomous Danish territory. The crisi…
+
+- Switzerland buys Skyranger air-defense cannons, more IRIS-T SLM units
+  Published: 2026-12-22 15:48 UTC
+  Link: https://www.defensenews.com/global/europe/2026/12/22/switzerland-buys-skyranger-air-defense-cannons-more-iris-t-slm-units/
+  PARIS — Switzerland agreed to buy eight fire units of Rheinmetall’s Skyranger short-range air-defense system, with each unit consisting of four truck-mounted 35 mm cannons and a command post. The government said the system will help protect sites including power plants and air bases against aerial threats. The order value, including associated logistics and an initial batch of ammunition, is in t…
+
+- US Navy’s Virginia-class submarines are 3 years behind schedule
+  Published: 2026-12-22 15:31 UTC
+  Link: https://www.defensenews.com/industry/techwatch/2026/12/22/us-navys-virginia-class-submarines-are-3-years-behind-schedule/
+  Construction timelines for the U.S. Navy’s newest Virginia-class attack submarines are falling an average of three years behind schedule, according to a Government Accountability Office report published Monday. The delays, according to the report, extend as long as 47 months for the new Block V Virginia-class boats, even as the new Columbia-class ballistic missile submarines face snags. Investiga…
+
+- Germany places order for 75 Leopard 2 A8 tanks, bringing total to nearly 200
+  Published: 2026-12-22 15:22 UTC
+  Link: https://www.defensenews.com/global/europe/2026/12/22/germany-places-order-for-75-leopard-2-a8-tanks-bringing-total-to-nearly-200/
+  VIENNA — Germany has placed an order for an additional 75 Leopard 2 A8 tanks, bringing the total ordered by Berlin up to 198. The European arms giant KNDS, which was formed by a merger between Krauss-Maffei Wegmann and Nexter Systems, said in a statement that the order had been formally placed on Tuesday. The purchase, approved by the German parliament’s budgetary committee on Dec. 16, was valued…
+
+- Analysis: Chinese satellite weapon test marks ‘Sputnik moment’ in new space race
+  Published: 2026-12-22 13:42 UTC
+  Link: https://www.defensenews.com/space/2026/12/22/analysis-chinese-satellite-weapon-test-marks-sputnik-moment-in-new-space-race/
+  WASHINGTON — When a secretive Chinese satellite unleashed a missile from orbit in October, it marked a startling breakthrough in the race to weaponize space and exposed a troubling reality for the Pentagon: Beijing had beaten the U.S. to it. Though the missile, fired by the Shiyan-33 satellite, burned up in Earth’s atmosphere without striking any of the test missiles launched from the ground, Chi…
+
+- US House adopts ban on prediction markets for war and terrorism
+  Published: 2026-12-21 20:53 UTC
+  Link: https://www.defensenews.com/congress/2026/12/21/us-house-adopts-ban-on-prediction-markets-for-war-and-terrorism/
+  The U.S. House of Representatives on Monday passed legislation barring derivatives trading venues, including highly popular prediction markets, from allowing bets on terrorism, assassination, war, U.S. military operations or similar activities. If signed into law, the legislation, which already passed the Senate in November, would impose blanket prohibitions on some of the most controversial pred…
+
+## PLOS One (30)
+
+- Stability mechanism of surrounding rock in deep hard-rock roadways with different cross-sectional geometries
+  Published: 2026-12-22 14:00 UTC
+  Link: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364869
+  by Shunyu Yang, Chengyu Jiang, Chen Wang, Ting Lu, Xiaosong Wen, Shaoliang Long Cross-sectional geometry influences excavation-induced stress redistribution and damage in underground roadways. We compare rectangular, straight-wall semicircular-arch, and straight-wall three-centered-arch roadways at a phosphorite mine in Guizhou, China, using borehole imaging, equivalent-radius estimation, FLAC3D…
+
+- Conjunctival, corneal, and tear film findings in survivors of Ebola virus disease in post-treatment era: Findings from Eastern Democratic Republic of the Congo
+  Published: 2026-12-22 14:00 UTC
+  Link: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364860
+  by Alexis K. Kahindo, Gloria M. Elongo, Justin Mbusa-Kombi, Martial V. Mumbere, Vincent Kambale, Richard O. Kitenge, Olivier M. Tshiani, Jean Christophe S. Mulangu, Placide Mbala-Kingebeni, Daniel L. Okitundu, Bruno J. Giordani, Michael J. Boivin, Alla Sikorskii, David R. McIlwain, Dieudonne N. Mumba, Jessica G. Shantha, Steven Yeh, Desire Tshala-Katumbay, Jean-Claude Mwanza Purpose To describe t…
+
+- Correction: Isoquercitrin ameliorates chondrocyte dysfunction in osteoarthritis by targeting AKT1-mediated mitochondrial dynamics regulation
+  Published: 2026-12-22 14:00 UTC
+  Link: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364858
+  by Yuan Ding, Xiang Wang, Shihua Zong, Qiong Wen, Luyang Zhang
+
+- Electronic health record utilization among United States-based substance use disorder treatment facilities in 2024
+  Published: 2026-12-22 14:00 UTC
+  Link: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364854
+  by Orrin D. Ware Considering the harms of substance use disorders, it is essential to leverage technology effectively to improve care. Electronic health records are recognized for their ability to enhance services across various healthcare systems, such as increasing care quality and facilitating communication among healthcare teams, compared to relying solely on paper charts. Prior studies have…
+
+- Oro-nasal airflow dynamics in singing using schlieren imaging
+  Published: 2026-12-22 14:00 UTC
+  Link: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364852
+  by Yu Shan, Yiming Luo, Pujing Feng, Fengdie Hu, Yu Zhu, Lixin Bai This single-participant, proof-of-concept methodological case study employed schlieren imaging to quantitatively investigate vocal tract aerodynamics during fundamental singing exercises (staccato articulation (’Hei-Hei-Hei’), glissando/vibrato articulation ([Yi]), close vowel articulation ([Mi]), and syllable transitions ([Mi-Mi-…
+
+- Comparative analysis of five reasoning language models — GPT-4o, o1-preview, o1-mini, GPT-5.4-thinking, and gemini-3-flash-thinking — on Taiwan’s GSAT (2015–2024) and mathematics A from AST
+  Published: 2026-12-22 14:00 UTC
+  Link: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364844
+  by Hung-Hsiang Chang, Tzu-Yi Chang, Ying-Yu Hsu, Kuo-Chen Wu, Pei-Chun Yeh, Shih-Sheng Chang, Chia-Hung Kao This study compares the performance of five reasoning-capable large language models — GPT-4o, o1-preview, o1-mini, GPT-5.4-Thinking, and Gemini-3-Flash-Thinking — on Taiwan’s General Scholastic Ability Test (GSAT, 2015–2024) and the Advanced Subjects Test (AST) Mathematics A. Items were eva…
+
+- Community sport participation, social recognition, and psychosocial well-being among rural women in ethnic minority villages of Guizhou, China
+  Published: 2026-12-22 14:00 UTC
+  Link: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364811
+  by Jianqiu Cong, Weimin Chen, Peilin Liu, Yu Jiang, Liying Yao Background Women’s participation in community sport is widely assumed to generate positive social outcomes, yet the conditions under which participation becomes socially meaningful remain poorly understood, particularly in rural settings where conservative gender norms, rather than formal barriers, create social hesitation around wome…
+
+- Testing of the Endurance Loading Hypothesis identifies no (obstetrical) dilemma while walking: Women’s mobility is not hindered by pregnancy
+  Published: 2026-12-22 14:00 UTC
+  Link: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364805
+  by Cara Michel Wall-Scheffler Bipedalism is generally considered the hallmark of the hominin lineage, and as such requires special explanation. Terrestrial bipedalism emerges in concert with other traits, like hairlessness, sweating, and changes in limb proportions-- traits which taken together allow for long distance travel across varying climatic and ecological zones. This increased endurance i…
+
+- Prevention of post-sphincterotomy bleeding during ERCP using a self-assembling peptide hemostatic gel
+  Published: 2026-12-22 14:00 UTC
+  Link: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364788
+  by Petr Hrabák, Radan Brůha, Lubomír Štěpánek Background Bleeding is a recognized adverse event following sphincterotomy performed during endoscopic retrograde cholangiopancreatography. Despite advances in endoscopic management, it remains associated with substantial morbidity and occasional mortality. This study evaluated the efficacy and safety of prophylactic application of a novel self-assemb…
+
+- Why patients choose spinal manipulative therapy for low back pain: Insights from a qualitative study
+  Published: 2026-12-22 14:00 UTC
+  Link: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364780
+  by Lobke P. De la Ruelle, Annemarie de Zoete, Marianne H. Donker, Raymond Ostelo, G. Ardine de Wit, Melissa J. C. Sevarts, Karima El Yahyaoui, Latifa El Yahyaoui, Sidney M. Rubinstein Background Spinal manipulative therapy (SMT) is a safe and effective treatment for management of low back pain (LBP) and recommended in most international guidelines. SMT is described as any hands-on therapy directe…
+
+- Cardiovascular health in two municipalities with contrasting drought exposure contexts in Guatemala’s Dry Corridor: A cross-sectional study
+  Published: 2026-12-22 14:00 UTC
+  Link: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364744
+  by Andrea Ramírez Varela, Juliana Mejía-Grueso, Andrés Mauricio García-Sierra, José David Pinzón Ortiz, Luz Adriana Urbina Moreno, María Janeth Pinilla, Lidia Ortiz, Lidia Zayas, Mario Melgar, Diana Carolina Rivera Pinzón Background Guatemala’s Dry Corridor faces chronic drought, food insecurity, and limited health infrastructure, yet cardiovascular health (CVH) data in such climate-vulnerable se…
+
+- Structured exercise and glycated hemoglobin in adults with type 2 diabetes: A Bayesian network meta-analysis and exploratory dose-response analysis
+  Published: 2026-12-22 14:00 UTC
+  Link: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364741
+  by Yunke Wang, Alimujiang Abudoukadier We compared clinically interpretable exercise modalities for reducing glycated hemoglobin (HbA1c) in adults with type 2 diabetes and explored associations with protocol-defined weekly exercise dose. Six databases were searched from inception through the final search for randomized controlled trials. Bayesian random-effects network meta-analysis was the prima…
+
+- Load frequency control of time delay hybrid power system by novel high-order single-phase double-integral sliding mode control strategy
+  Published: 2026-12-22 14:00 UTC
+  Link: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364718
+  by De Huynh Tan, Bach Dinh Hoang, Tu-Thanh Phan, Van Van Huynh The integration of renewable energy introduces frequency instability, which is further exacerbated by communication time-delays. To address this challenge, this paper proposes a novel high-order single-phase double-integral sliding mode control (HSDSMC) strategy for the load frequency control of a time-delay hybrid power system (THPS)…
+
+- Evolutionary diversification and stress-associated expression patterns of the rice TALE family: An integrative analysis
+  Published: 2026-12-22 14:00 UTC
+  Link: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364711
+  by Xiufang Ma, Mingze Xiao, Xianju Wang, Guilan Lv, Hongwei Chen, Xiu Pang, Xiaowan Li, Zheng Wang, Wenqi Shang The Three-Amino-acid-Loop-Extension (TALE) transcription factor family is involved in plant development and has been associated with responses to environmental cues. However, the evolutionary diversification and stress-related expression patterns of rice TALE genes remain incompletely c…
+
+- Investigation of a polygenic risk score for ejection fraction and cardiac function among survivors of adolescent and young adult cancer
+  Published: 2026-12-22 14:00 UTC
+  Link: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364710
+  by Amanda N. Warner, Amanda Brandt, Jian Wang, Karen Albritton, Debra Eshelman-Kent, Gregory Aune, Sairah Ahmed, Qian Xiao, Michael E. Roth, Jose Banchs, Efstratios Koutroumpakis, Michelle A. T. Hildebrandt Survivors of adolescent and young adult (AYA) cancer, diagnosed between ages 15–39, who were treated with cardiotoxic treatment regimens have increased risk for cardiac dysfunction and cardiov…
+
+- When the neediest do not apply: A positive and unlabeled learning framework for identifying economically disadvantaged students from campus behavioral data
+  Published: 2026-12-22 14:00 UTC
+  Link: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364709
+  by YangYang Xu Administrative aid records can omit students in genuine financial need. Treating every student without an aid record as a negative example can therefore distort screening based on campus behavioral data. We formulate this task as learning from positive and unlabeled data and evaluate it in controlled simulations with known hardship status. Comparisons cover histogram gradient boost…
+
+- Mapping evidence of child trauma-informed interventions for teachers in primary school settings: A scoping review protocol
+  Published: 2026-12-22 14:00 UTC
+  Link: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364681
+  by Muimeleli Munyadziwa, Lufuno Makhado Objective This scoping review aims to explore both published and unpublished studies focusing on childhood trauma-informed interventions for primary school teachers in South African primary schools. By analysing existing research, it seeks to map and describe the available evidence on childhood trauma-informed interventions for primary school teachers in So…
+
+- Rapid detection and differentiation of Listeria species in ready-to-eat foods using multiplex PCR-high resolution melting analysis
+  Published: 2026-12-22 14:00 UTC
+  Link: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364672
+  by Nutnicha Moryadee, Theerarak Srinulgray, Ngamphol Soonthornworasiri, Mongkol Vesaratchavest, Piengchan Sonthayanon Listeria monocytogenes is a major foodborne pathogen associated with severe illness and high mortality, necessitating rapid and reliable detection methods for food safety monitoring. In this study, we developed multiplex PCR coupled with high-resolution melting (HRM) analysis for…
+
+- Real-world trajectories of eGFR and albuminuria with finerenone: A single-center cohort study
+  Published: 2026-12-22 14:00 UTC
+  Link: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364645
+  by Aschariya Wipattanakitcharoen, Tanat Lertussavavivat, Paweena Susantitaphong, Pisut Katavetin, Yingyos Avihingsanon, Kearkiat Praditpornsilpa, Kullaya Takkavatakarn Background Finerenone demonstrates cardiorenal benefits in randomized controlled trials for diabetic kidney disease (DKD), but real-world data alongside contemporary kidney-protective therapies remain limited. Methods This single-c…
+
+- Intelligent safety assessment of deep wells and optimal selection of drilling parameters based on dynamic characteristics of drill string axial-torsional coupling system
+  Published: 2026-12-22 14:00 UTC
+  Link: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364622
+  by Siqi Wang, Siqi Li, Yingcao Zhou, Dafei Li, Yudong Tian, Jianbo Wang To address the key issues of existing drill string dynamic models in the study of drill string vibration characteristics and drilling laws, such as the imbalance between computational accuracy and efficiency, and insufficient quantification in safety assessment, this study conducts research on intelligent safety assessment of…
+
+- Knowledge, awareness, and perceptions of genetic testing towards hereditary diseases among university students in Lebanon: A cross-sectional study
+  Published: 2026-12-22 14:00 UTC
+  Link: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364620
+  by Rawad Affan, Sara Bou Akar, Elie Karam, Aya Diarbakerly, Georges Jarrouge, Shafika Assaad Background Genetic testing has become an essential component of modern healthcare by facilitating the early detection, prevention, and management of hereditary diseases. Despite its increasing clinical application, public understanding and acceptance remain variable, particularly in countries where heredi…
+
+- Qualitative meta-synthesis of the telemedicine experiences of patients seeking abortion care
+  Published: 2026-12-22 14:00 UTC
+  Link: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364590
+  by Lindi Zha, Yuhui Fang, Shuiqin Gu Background Telemedicine can reduce travel and support privacy in abortion care, but patients may encounter difficulties obtaining medication, information and ongoing support. This review aimed to synthesise patients’ experiences of telemedicine abortion care, focusing on perceived benefits and barriers. Methods We conducted a qualitative evidence synthesis usi…
+
+- The role of communication channels in risk perception and crisis response during health emergencies in sub-Saharan Africa: A systematic review protocol
+  Published: 2026-12-22 14:00 UTC
+  Link: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364585
+  by Priscilla Aboagyewaa Boateng, Isaiah Osei Duah Junior, Josephine Ampong, Esi Thompson Health emergencies in Sub-Saharan Africa (SSA) have become increasingly frequent and complex, yet there is limited synthesized evidence on how communication channels relate to public risk perception and crisis response. Communication through radio, television, social media, short message service (SMS), and co…
+
+- A low-cost and open-source olfactometer to precisely deliver single odours and odour mixtures
+  Published: 2026-12-22 14:00 UTC
+  Link: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364517
+  by Connor Doyle, Jieni Wang, Elisa Galliano, Chloé Guillaume Despite its profound influence on human emotion and memory, and its critical importance in animal behaviour, olfaction has historically been understudied compared to other sensory modalities. Contributing to this relative neglect may be challenges inherent to odour delivery: unlike visual or auditory stimuli, odorants must be vaporised,…
+
+- Evaluation of costs and outcomes associated with first-line treatment with pembrolizumab in combination with enfortumab vedotin in adult patients with unresectable or metastatic urothelial carcinoma in Italy
+  Published: 2026-12-22 14:00 UTC
+  Link: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364514
+  by Martina Paoletti, Giulio Guarnotta, Chiara Bini, Shujing Zhang, Matilde Franceschini, Lorenzo Antonuzzo Background and Objective Urothelial carcinoma is located in the bladder in 90% of cases and is the fifth most common cancer in Italy, with approximately 30,000 new cases each year. The KNA39 clinical trial demonstrated that first-line treatment with pembrolizumab in combination with enfortum…
+
+- FVSAIT: An improved image translation model using FHRR-based encoding and lookahead optimization
+  Published: 2026-12-22 14:00 UTC
+  Link: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364513
+  by Hongqian Chen, Hui Li Unpaired image-to-image translation allows one to translate images from one domain to another without the paired examples. However, current methods often suffer from unexpected color shifting and detail loss in certain regions. To address the issues, we propose an improved unpaired image translation model based on vector symbolic architecture (VSA).First, we incorporate F…
+
+- Integrated assessment of bacterial contamination, transmission pathways, and predictive risk in street-vended foods in Bangladesh
+  Published: 2026-12-22 14:00 UTC
+  Link: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364484
+  by Tasnim Zarin, FNU Nahiduzzaman, Nishat Ara Jhinuk, Hasebul Hasan, Mustasheen Mahi, Mst. Minara Khatun, Md. Azizul Haque, Md. Ariful Islam Street-vended fruits and ready-to-eat foods are widely consumed in Bangladesh but are commonly prepared under conditions that may favour microbial contamination. This cross-sectional study assessed the prevalence, bacterial load, inferred transmission-networ…
+
+- Mobility recovery after an open lower limb bone fracture and its predictors in greater Kampala, Uganda: A one-year prospective cohort study
+  Published: 2026-12-22 14:00 UTC
+  Link: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364382
+  by Swaibu Zziwa, Erisa Sabakaki Mwaka, Nukhba Zia, Esther Buregyeya, Olive Kobusingye, Fredrick Makumbi, John Ssenkusu, Fred Nuwaha Introduction Open lower-limb fractures can result in prolonged mobility limitations, affecting functional independence and quality of life. Despite this burden, evidence on post-discharge mobility recovery trajectories and their predictors remains limited, particular…
+
+- Targeting UCA1 to overcome tamoxifen resistance and EMT through Wnt/β-catenin signaling in breast cancer
+  Published: 2026-12-22 14:00 UTC
+  Link: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364377
+  by Milad Khorramian-Ghahfarokhi, Mohammad Chehelgerdi Breast cancer therapy is restricted by endocrine resistance in luminal tumors and aggressive metastasis in triple-negative breast cancer (TNBC). To identify the molecular threads linking these disparate fates, we initiated our study with an integrating Differential Expression Analysis of long non-coding RNAs (lncRNAs) profile of clinical datas…
+
+- Effects of menthol on BCRP expression and chemotherapeutic resistance via TRPM8 signaling in HepG2 and A549 cells
+  Published: 2026-12-22 14:00 UTC
+  Link: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364313
+  by Masahito Shibano, Yuichiro Hori, Shuhei Fukuno, Mayu Nakahara, Sachiko Omotani, Hiroki Konishi, Michiaki Myotoku, Katsuhito Nagai Background Multidrug resistance (MDR), mediated by breast cancer resistance protein (BCRP) and other pathways, remains a major obstacle in cancer chemotherapy. Menthol is marketed as a functional food and supplements that promotes relaxation. Purpose The present stu…
+
+## Radio Free Asia (2)
+
+- 14 years on, Lao activist’s disappearance remains unresolved
+  Published: 2026-12-22 17:30 UTC
+  Link: https://rfa.org/english/laos/2026/12/22/sombath-somphone-laos-abduction-14-years/
+  Read a version of this story in Lao . Fourteen years after prominent Lao community leader Sombath Somphone was abducted in the capital Vientiane, human rights advocates are renewing calls for the government to disclose his fate, as disappearances and suspected attacks on government critics continue to raise concerns about repression in the communist-ruled country. Sombath, a U.S.-educated interna…
+
+- Assaults on Tibetan activists at G20 raise concerns over China’s global reach
+  Published: 2026-12-21 20:49 UTC
+  Link: https://rfa.org/english/tibet/2026/12/21/tibet-g20-transnational-repression-concerns/
+  Read a version of this story in Tibetan . MIAMI, UNITED STATES – Alleged assaults on Tibetan activists protesting Chinese President Xi Jinping’s visit to the United States for the Group of 20 summit earlier this month have renewed concerns over the safety of overseas dissidents, with rights advocates warning that world leaders are increasingly prioritizing economic ties with Beijing over human ri…
+
+## WVEC RSS Feed: crime (8)
+
+- Coal in his stocking? SantaCon organizer pleads guilty to tax charge after he’s accused of taking $1.4M
+  Published: 2026-12-22 18:28 UTC
+  Link: https://www.13newsnow.com/article/news/nation-world/santacon-organizer-set-to-plead-guilty-filing-false-tax-return/507-68f062ad-9f6b-46da-a703-5447c7a6438d
+  The organizer of an annual Santa-themed gathering and bar crawl in New York City pleaded guilty to filing a false tax return.
+
+- Man dies after shooting in Virginia Beach
+  Published: 2026-12-22 13:26 UTC
+  Link: https://www.13newsnow.com/article/news/crime/man-dies-shooting-virginia-beach-diamond-springs-road/291-35ad3764-fe3a-4602-bd8b-7b0c66ae0558
+  The VBPD Homicide Unit is investigating a fatal shooting Sunday night on Diamond Springs Road.
+
+- Newport News bus driver blamed cough syrup, medical condition after failing sobriety test, court documents say
+  Published: 2026-12-22 05:08 UTC
+  Link: https://www.13newsnow.com/article/news/local/mycity/newport-news/newport-news-bus-driver-blamed-cough-syrup-medical-condition-after-failing-sobriety-test-court-documents-say/291-7b4ace7e-47f3-4a79-9924-76f703eb1eca
+  Court documents reveal what a Newport News bus driver told police after allegedly driving children with a blood alcohol level more than twice the legal limit.
+
+- Parenting advice YouTuber Ruby Franke, convicted of child abuse in Utah, denied parole
+  Published: 2026-12-22 02:00 UTC
+  Link: https://www.13newsnow.com/article/news/nation-world/youtuber-ruby-franke-child-abuse-utah-denied-parole/507-dd3ebd7f-a456-4da9-9bd0-6fa3c33eac16
+  A former Utah parenting YouTuber convicted of abusing her children has been denied parole. Ruby Franke was sentenced to up to 30 years for abusing two of her kids.
+
+- Girl injured in Portsmouth shooting Monday
+  Published: 2026-12-22 01:55 UTC
+  Link: https://www.13newsnow.com/article/news/local/mycity/portsmouth/girl-injured-in-portsmouth-shooting-monday/291-8f9dea74-5a03-42b0-a871-0a4c890c9b12
+  Portsmouth police said a girl was injured in a Monday shooting on George Washington Highway.
+
+- Teen asked ChatGPT where to buy knife before deadly Fairfax County stabbing
+  Published: 2026-12-21 23:52 UTC
+  Link: https://www.13newsnow.com/article/news/crime/teen-asked-chatgpt-where-to-buy-knife-deadly-fairfax-county-stabbing-teenager-death/65-c614153e-fa13-40fa-82d1-6241a28f8972
+  The teen pleaded guilty to murder after a dispute over money turned deadly. Prosecutors revealed chilling details about the weeks before the stabbing.
+
+- Family of Norfolk State student SemaJ Coleman demands answers nearly 2 months after fatal shooting
+  Published: 2026-12-21 23:19 UTC
+  Link: https://www.13newsnow.com/article/news/crime/family-of-norfolk-state-student-semaj-coleman-demands-answers-nearly-2-months-after-fatal-shooting/291-b6cd2a69-9ab1-407c-84d9-e1a23a39afc5
+  SemaJ Coleman's family returned to Norfolk State, calling for a closer review of her death and urging anyone with information about the shooting to speak up.
+
+- Man arrested following string of robberies in Norfolk
+  Published: 2026-12-21 20:45 UTC
+  Link: https://www.13newsnow.com/article/news/local/mycity/norfolk/man-arrested-following-string-of-robberies-in-norfolk/291-19c94956-18b7-493c-af52-c7631e01db77
+  Norfolk police have arrested a man after multiple business robberies.
+
+## WVEC RSS Feed: local (22)
+
+- Feed the Force: Mercy Chefs hands out holiday meals to military families
+  Published: 2026-12-22 20:46 UTC
+  Link: https://www.13newsnow.com/article/life/holidays/feed-the-force-mercy-chefs-holiday-meals-military-families/291-fc29a270-9372-4c33-9042-f8b75302073c
+  Mercy Chefs, a disaster relief organization based in Hampton Roads, handed out 1,100 hot holiday meals for military families.
+
+- Virginia respiratory illness levels rise ahead of the holidays
+  Published: 2026-12-22 19:22 UTC
+  Link: https://www.13newsnow.com/article/news/health/flu/virginia-respiratory-illness-flu-levels-rise-activity/291-c9ee24db-9c92-4fd0-aae2-a7ea9d434173
+  The uptick follows two consecutive weeks of declining respiratory illness levels across the state.
+
+- Virginia seeks federal disaster declaration after Thanksgiving coastal storm
+  Published: 2026-12-22 18:23 UTC
+  Link: https://www.13newsnow.com/article/weather/severe-weather/virginia-seeks-federal-disaster-declaration-thanksgiving-coastal-storm-noreaster/291-fd061059-03e5-4074-babe-d746d83658c9
+  If approved, the declaration could provide federal assistance to eligible homeowners and renters for immediate needs and home repairs.
+
+- Advocates protest ICE presence in Northern Virginia, call on Sen. Warner to reduce funding
+  Published: 2026-12-22 16:02 UTC
+  Link: https://www.13newsnow.com/article/news/politics/immigration-news/advocates-protest-ice-presence-in-northern-virginia-call-on-sen-warner-to-reduce-funding-immigration-detention-facility/65-cf5bc451-cee0-4881-9e33-cfbda39d65f6
+  Community groups are urging the Virginia senator to visit Farmville Detention Center and address reports of inadequate access to clean water and medical care.
+
+- 4-year-old dies, 6-year-old flown to Norfolk General Hospital after Newport News fire
+  Published: 2026-12-22 15:33 UTC
+  Link: https://www.13newsnow.com/article/news/local/4-year-old-dies-6-year-old-flown-to-norfolk-general-hospital-after-newport-news-fire/291-b74e373d-26d2-440f-80ba-de88934ff4e9
+  "My heart goes out to this family as they face an unimaginable loss, especially during the holiday season," Newport News Mayor Phillip Jones said in a statement.
+
+- Raccoon in Newport News tests positive for rabies
+  Published: 2026-12-22 15:12 UTC
+  Link: https://www.13newsnow.com/article/news/health/raccoon-newport-news-tests-positive-for-rabies/291-0638cdb8-a1ca-4be8-8596-3946993f793b
+  The raccoon was found near South Avenue and Jefferson Avenue.
+
+- Man dies after shooting in Virginia Beach
+  Published: 2026-12-22 13:26 UTC
+  Link: https://www.13newsnow.com/article/news/crime/man-dies-shooting-virginia-beach-diamond-springs-road/291-35ad3764-fe3a-4602-bd8b-7b0c66ae0558
+  The VBPD Homicide Unit is investigating a fatal shooting Sunday night on Diamond Springs Road.
+
+- Virginia's new catalog helps employers give job seekers a chance to gain experience
+  Published: 2026-12-22 13:02 UTC
+  Link: https://www.13newsnow.com/article/money/economy/virginias-new-catalog-helps-employers-give-job-seekers-a-chance-to-gain-experience/291-763c4182-8af0-43e2-bd80-5b8dce2e3ba6
+  Virginia Works and the Virginia Economic Development Partnership teamed up on the Work-Based Learning Catalog with 19 ways employers can help people gain job skills.
+
+- Newport News bus driver blamed cough syrup, medical condition after failing sobriety test, court documents say
+  Published: 2026-12-22 05:08 UTC
+  Link: https://www.13newsnow.com/article/news/local/mycity/newport-news/newport-news-bus-driver-blamed-cough-syrup-medical-condition-after-failing-sobriety-test-court-documents-say/291-7b4ace7e-47f3-4a79-9924-76f703eb1eca
+  Court documents reveal what a Newport News bus driver told police after allegedly driving children with a blood alcohol level more than twice the legal limit.
+
+- Family of Portsmouth man shot by police files wrongful death lawsuit
+  Published: 2026-12-22 04:49 UTC
+  Link: https://www.13newsnow.com/article/news/local/mycity/portsmouth/family-of-portsmouth-man-shot-by-police-files-wrongful-death-lawsuit/291-321bcd20-dbb4-43e8-b3bc-da2772a6aecf
+  The family of Montique Gaston, shot dead by Staunton police, filed a $30 million lawsuit alleging excessive force.
+
+- Pedestrian seriously injured in East Little Creek Road crash
+  Published: 2026-12-22 02:05 UTC
+  Link: https://www.13newsnow.com/article/news/local/mycity/norfolk/east-little-creek-road-crash/291-3e21ea83-d94a-4f30-ad1d-d1452e5cd889
+  A crash on East Little Creek Road Monday night sent a pedestrian to the hospital with life-threatening injuries.
+
+- Girl injured in Portsmouth shooting Monday
+  Published: 2026-12-22 01:55 UTC
+  Link: https://www.13newsnow.com/article/news/local/mycity/portsmouth/girl-injured-in-portsmouth-shooting-monday/291-8f9dea74-5a03-42b0-a871-0a4c890c9b12
+  Portsmouth police said a girl was injured in a Monday shooting on George Washington Highway.
+
+- No. 18 Virginia Tech dominates Radford 89-46 to improve to 14-0
+  Published: 2026-12-22 00:48 UTC
+  Link: https://www.13newsnow.com/article/sports/ncaa/ncaab/no-18-virginia-tech-dominates-radford-89-46-to-improve-to-14-0/291-767d0d6e-75f4-4c23-aca0-6e3d17a9c6c2
+  Virginia Tech remains unbeaten with commanding victory over Radford
+
+- Virginia secures statement win over UConn at Madison Square Garden
+  Published: 2026-12-22 00:40 UTC
+  Link: https://www.13newsnow.com/article/sports/ncaa/ncaab/virginia-secures-statement-win-over-uconn-at-madison-square-garden/291-42b7b875-2ddb-47e6-be5f-0b466b020cb2
+  No. 10 Virginia defeats No. 16 UConn 70-59 at Madison Square Garden
+
+- US House approves landslide funding, heads to Trump to sign
+  Published: 2026-12-21 23:55 UTC
+  Link: https://www.13newsnow.com/article/news/national/charlotte-weather-radar-gap-bill-passes-us-house/275-0f15a6d5-a029-4596-bf76-29c0fd025eb0
+  The House has passed the Weather Act, dedicating $35 million to landslide preparedness and strengthening weather forecasting. It heads to the president's desk.
+
+- Teen asked ChatGPT where to buy knife before deadly Fairfax County stabbing
+  Published: 2026-12-21 23:52 UTC
+  Link: https://www.13newsnow.com/article/news/crime/teen-asked-chatgpt-where-to-buy-knife-deadly-fairfax-county-stabbing-teenager-death/65-c614153e-fa13-40fa-82d1-6241a28f8972
+  The teen pleaded guilty to murder after a dispute over money turned deadly. Prosecutors revealed chilling details about the weeks before the stabbing.
+
+- Family of Norfolk State student SemaJ Coleman demands answers nearly 2 months after fatal shooting
+  Published: 2026-12-21 23:19 UTC
+  Link: https://www.13newsnow.com/article/news/crime/family-of-norfolk-state-student-semaj-coleman-demands-answers-nearly-2-months-after-fatal-shooting/291-b6cd2a69-9ab1-407c-84d9-e1a23a39afc5
+  SemaJ Coleman's family returned to Norfolk State, calling for a closer review of her death and urging anyone with information about the shooting to speak up.
+
+- When was Norfolk's last White Christmas?
+  Published: 2026-12-21 23:16 UTC
+  Link: https://www.13newsnow.com/article/weather/knowledge/when-was-norfolks-last-white-christmas/291-f9b259df-b9f0-4561-b76b-64ee8b2eecef
+  If we wake up Christmas morning this year without at least an inch of snow, it will mark 60 consecutive years without an official White Christmas in Norfolk.
+
+- What to know about 'Holiday Heart Syndrome'
+  Published: 2026-12-21 23:10 UTC
+  Link: https://www.13newsnow.com/article/news/health/what-to-know-about-holiday-heart-syndrome-real-men-wear-gowns-indianapolis-indiana-dustin-grove-wthr-13news/531-9130400f-c7a7-439e-8f33-d64d42a86873
+  As the holiday season ramps up with parties, big meals and celebratory drinks, doctors are reminding men not to ignore their health.
+
+- Virginia caps initial retail marijuana licenses at 163; York County approves restrictions on cannabis businesses
+  Published: 2026-12-21 22:45 UTC
+  Link: https://www.13newsnow.com/article/news/local/york-county/virginia-caps-initial-retail-marijuana-licenses-york-county-cannabis-businesses-restrictions/291-ac7617e9-f381-43c6-b8a9-3de48e7114d9
+  Virginia prepares for legal marijuana sales in 2027 with 163 initial retail licenses approved and new business restrictions adopted in York County.
+
+- Big Boi to headline Virginia Beach New Year’s Eve celebration
+  Published: 2026-12-21 21:32 UTC
+  Link: https://www.13newsnow.com/article/entertainment/events/big-boi-headlines-virginia-beach-new-years-eve-celebration-outkast-last-night-on-the-town/291-2e5c3609-592a-487f-a4b0-e4f9bfcdbfce
+  OutKast's Big Boi is coming to Virginia Beach Town Center for the 13th annual Last Night on the Town.
+
+- Man arrested following string of robberies in Norfolk
+  Published: 2026-12-21 20:45 UTC
+  Link: https://www.13newsnow.com/article/news/local/mycity/norfolk/man-arrested-following-string-of-robberies-in-norfolk/291-19c94956-18b7-493c-af52-c7631e01db77
+  Norfolk police have arrested a man after multiple business robberies.
+
+## WVEC RSS Feed: news (66)
+
+- Feed the Force: Mercy Chefs hands out holiday meals to military families
+  Published: 2026-12-22 20:46 UTC
+  Link: https://www.13newsnow.com/article/life/holidays/feed-the-force-mercy-chefs-holiday-meals-military-families/291-fc29a270-9372-4c33-9042-f8b75302073c
+  Mercy Chefs, a disaster relief organization based in Hampton Roads, handed out 1,100 hot holiday meals for military families.
+
+- SpaceX scores its first double catch of Starship in Elon Musk's drive for full rocket reusability
+  Published: 2026-12-22 20:16 UTC
+  Link: https://www.13newsnow.com/article/news/nation-world/spacex-scores-its-first-double-catch-of-starship-in-elon-musks-drive-for-full-rocket-reusability/507-de3724b6-cafc-4a7a-ab15-15d488ec7ec8
+  SpaceX's unprecedented double catch of Starship represents the first time that every major part of an orbital launch system has been recovered.
+
+- Michigan woman arrested after dog attack injures 10-year-old boy, his grandmother and another person
+  Published: 2026-12-22 20:09 UTC
+  Link: https://www.13newsnow.com/article/news/nation-world/michigan-woman-arrested-dog-attack-injures-10-year-old-boy-grandmother/507-b64d9e7e-dc5e-4b56-9f3b-9d90d629dd4c
+  A 10-year-old Michigan boy, his grandmother and another woman were injured in a dog attack. The dogs' owner was later arrested on felony charges.
+
+- Virginia respiratory illness levels rise ahead of the holidays
+  Published: 2026-12-22 19:22 UTC
+  Link: https://www.13newsnow.com/article/news/health/flu/virginia-respiratory-illness-flu-levels-rise-activity/291-c9ee24db-9c92-4fd0-aae2-a7ea9d434173
+  The uptick follows two consecutive weeks of declining respiratory illness levels across the state.
+
+- Severe storms threaten to disrupt holiday travel; Seattle faces lingering power outages
+  Published: 2026-12-22 19:14 UTC
+  Link: https://www.13newsnow.com/article/weather/severe-weather/severe-storms-threaten-disrupt-holiday-travel-forecast-christmas/507-4d1ec2f2-5753-48b3-ae05-33a131838512
+  Transportation officials are racing to get the nation’s airports and highways ready for severe weather as storms threaten to disrupt holiday travel.
+
+- Experts offer coping strategies for seasonal affective disorder during holidays
+  Published: 2026-12-22 18:58 UTC
+  Link: https://www.13newsnow.com/article/life/wellness/wellness-wednesday-experts-offer-coping-strategies-for-seasonal-affective-disorder-during-holidays-huntsville-alabama/525-86eb9a06-fb7b-4b98-807f-7ec025bebe19
+  As the holiday season approaches, local counselors discuss how seasonal affective disorder can intensify during winter, impacting relationships and mental health.
+
+- President Trump and Israel PM Eisenkot to discuss Iran, Gaza and Syria in their first face-to-face talks
+  Published: 2026-12-22 18:55 UTC
+  Link: https://www.13newsnow.com/article/news/nation-world/israel-gadi-eisenkot-president-donald-trump-iran-meeting/507-ab888658-1b65-41ed-bead-bfda3a093b81
+  Israeli Prime Minister Gadi Eisenkot is looking to get on solid footing with President Donald Trump in their first meeting scheduled for Tuesday afternoon.
+
+- Hegseth summoned to testify before new Congress in January on handling of Iran war
+  Published: 2026-12-22 18:37 UTC
+  Link: https://www.13newsnow.com/article/news/nation-world/pete-hegseth-jack-reed-letter-iran-war-testimony-congress/507-d2cb0573-0998-403f-9ee0-be4d36c1995e
+  The incoming Democratic chairman of the Senate Armed Services Committee has summoned Defense Secretary Pete Hegseth to testify before Congress about the Iran war.
+
+- Coal in his stocking? SantaCon organizer pleads guilty to tax charge after he’s accused of taking $1.4M
+  Published: 2026-12-22 18:28 UTC
+  Link: https://www.13newsnow.com/article/news/nation-world/santacon-organizer-set-to-plead-guilty-filing-false-tax-return/507-68f062ad-9f6b-46da-a703-5447c7a6438d
+  The organizer of an annual Santa-themed gathering and bar crawl in New York City pleaded guilty to filing a false tax return.
+
+- Virginia seeks federal disaster declaration after Thanksgiving coastal storm
+  Published: 2026-12-22 18:23 UTC
+  Link: https://www.13newsnow.com/article/weather/severe-weather/virginia-seeks-federal-disaster-declaration-thanksgiving-coastal-storm-noreaster/291-fd061059-03e5-4074-babe-d746d83658c9
+  If approved, the declaration could provide federal assistance to eligible homeowners and renters for immediate needs and home repairs.
+
+- What happens if your flight is canceled due to weather?
+  Published: 2026-12-22 18:03 UTC
+  Link: https://www.13newsnow.com/article/news/nation-world/what-happens-flight-canceled-due-to-weather/507-1ff6fc9a-908b-4bb3-a686-2a3d83b1b855
+  The busy Christmas travel week could turn not so merry for travelers. What happens if your flight is canceled or delayed due to weather?
+
+- 'Let's keep Nolan's name alive' | Dr. Bernice King joins Nolan Wells' family in call for congressional investigation
+  Published: 2026-12-22 18:02 UTC
+  Link: https://www.13newsnow.com/article/news/national/nolan-wells-family-press-conference-atlanta-king-center-dr-bernice-a-king-call-for-congressional-investigation/85-5687e9ac-8036-4c47-963a-73cb3730e5f3
+  They called for more people to join in signing a petition demanding a congressional inquiry that has received more than 1.4 million signatures.
+
+- CDC outlines 5-part plan to regain US measles elimination status after losing designation
+  Published: 2026-12-22 17:31 UTC
+  Link: https://www.13newsnow.com/article/news/nation-world/cdc-outlines-5-part-plan-regain-measles-elimination-status-united-states/507-c5740665-e2a2-4594-8e01-0e0332348a89
+  The CDC has outlined a five-part strategy to restore measles elimination status in the United States.
+
+- President Trump says his library foundation is buying Red Cross headquarters for White House expansion project
+  Published: 2026-12-22 17:22 UTC
+  Link: https://www.13newsnow.com/article/news/nation-world/red-cross-headquarters-washington-sale-report-president-donald-trump-library-white-house/507-fbfc97b2-3f75-455d-b2cd-120a7abde294
+  President Trump says the federal government is selling the century-old D.C. headquarters of the American Red Cross to his library foundation.
+
+- First trailer released for live-action 'The Legend of Zelda'
+  Published: 2026-12-22 17:20 UTC
+  Link: https://www.13newsnow.com/article/entertainment/movies/the-legend-of-zelda-trailer-nintendo-link/507-66b6400e-105e-4d7e-83b6-51055ea2eb04
+  The world of Hyrule is on display in the first trailer for the live-action film "The Legend of Zelda," which opens in theaters April 30, 2027.
+
+- 'I let you down' | Embattled NVIDIA CEO Jensen Huang pens holiday letter to employees
+  Published: 2026-12-22 16:38 UTC
+  Link: https://www.13newsnow.com/article/news/nation-world/nvidia-ceo-jensen-huang-holiday-letter-to-employees/507-6de75a59-3945-4ac0-a9f9-efc324aaae7f
+  Jensen Huang, the CEO of NVIDIA, wrote a letter to employees for the holidays. In it, he said he regrets his "personal failings" while touting the company's work.
+
+- Apple's $250M iPhone settlement: When you might get your money if you filed a claim
+  Published: 2026-12-22 16:34 UTC
+  Link: https://www.13newsnow.com/article/news/nation-world/iphone-apple-settlement-siri-payment-timeline/507-c4ed1db8-59fe-4b30-af28-41b18ba3608d
+  If you've submitted your claim for Apple's $250 million iPhone settlement, here's what you should know about when to expect your piece of the payout.
+
+- Advocates protest ICE presence in Northern Virginia, call on Sen. Warner to reduce funding
+  Published: 2026-12-22 16:02 UTC
+  Link: https://www.13newsnow.com/article/news/politics/immigration-news/advocates-protest-ice-presence-in-northern-virginia-call-on-sen-warner-to-reduce-funding-immigration-detention-facility/65-cf5bc451-cee0-4881-9e33-cfbda39d65f6
+  Community groups are urging the Virginia senator to visit Farmville Detention Center and address reports of inadequate access to clean water and medical care.
+
+- 3-time Olympian David Hearn files $3.3 million claim against US government
+  Published: 2026-12-22 15:54 UTC
+  Link: https://www.13newsnow.com/article/news/politics/national-politics/3-time-olympian-david-hearn-files-33-million-claim-against-us-government-reflecting-pool/65-0b729df8-8bfb-457d-95ab-c389ba1009d0
+  According to Hearn’s claim, the government’s own filings show that officials knew that the pool’s lining was peeling because of the failed renovation work.
+
+- 4-year-old dies, 6-year-old flown to Norfolk General Hospital after Newport News fire
+  Published: 2026-12-22 15:33 UTC
+  Link: https://www.13newsnow.com/article/news/local/4-year-old-dies-6-year-old-flown-to-norfolk-general-hospital-after-newport-news-fire/291-b74e373d-26d2-440f-80ba-de88934ff4e9
+  "My heart goes out to this family as they face an unimaginable loss, especially during the holiday season," Newport News Mayor Phillip Jones said in a statement.
+
+- Starbucks reveals its 5 most viral drinks of 2026
+  Published: 2026-12-22 15:27 UTC
+  Link: https://www.13newsnow.com/article/news/nation-world/starbucks-5-most-viral-drinks-2026/507-a6b507d6-8671-464e-8998-73d10afa06a8
+  Starbucks has revealed its five most viral drinks of 2026, including three favorites now available for a limited time at U.S. locations.
+
+- Raccoon in Newport News tests positive for rabies
+  Published: 2026-12-22 15:12 UTC
+  Link: https://www.13newsnow.com/article/news/health/raccoon-newport-news-tests-positive-for-rabies/291-0638cdb8-a1ca-4be8-8596-3946993f793b
+  The raccoon was found near South Avenue and Jefferson Avenue.
+
+- 2 SpaceX shares arrive in millions of Trump Accounts for children
+  Published: 2026-12-22 14:55 UTC
+  Link: https://www.13newsnow.com/article/news/nation-world/spacex-shares-trump-accounts-for-children/507-627c5796-0acb-43b2-88e7-4e0c031703d2
+  Two shares of SpaceX stock arrived Monday in the Trump Accounts of millions of American children, President Donald Trump announced.
+
+- Roblox, Snapchat sued by Texas family over allegations of child grooming, exploitation
+  Published: 2026-12-22 14:06 UTC
+  Link: https://www.13newsnow.com/article/news/nation-world/roblox-snapchat-sued-allegations-child-grooming-exploitation/507-0ded83c3-d95f-44be-9667-e36b0c8c82dd
+  A Texas family is suing Roblox and Snapchat, alleging the platforms failed to protect a 14-year-old girl who was groomed by an online predator.
+
+- Is Xbox down? Here's what we know about the outage
+  Published: 2026-12-22 13:51 UTC
+  Link: https://www.13newsnow.com/article/news/nation-world/xbox-outage-sign-in-profile-microsoft/507-4cc9e524-ea24-4894-8ea6-616f24971eee
+  The Xbox network reportedly had issues when people tried to sign in to their profile Tuesday morning.
+
+- Iowa family opens snow tubing hill with artificial snow to keep winter fun going
+  Published: 2026-12-22 13:32 UTC
+  Link: https://www.13newsnow.com/article/life/heartwarming/iowa-family-opens-snow-tubing-hill-artificial-snow/507-ec54fa24-22de-4ee3-b088-16402417b29a
+  An Iowa couple spent years building a snow tubing attraction that uses artificial snow to give families a place to enjoy winter recreation.
+
+- Man dies after shooting in Virginia Beach
+  Published: 2026-12-22 13:26 UTC
+  Link: https://www.13newsnow.com/article/news/crime/man-dies-shooting-virginia-beach-diamond-springs-road/291-35ad3764-fe3a-4602-bd8b-7b0c66ae0558
+  The VBPD Homicide Unit is investigating a fatal shooting Sunday night on Diamond Springs Road.
+
+- 2 polar bears spotted in Iceland killed to protect the public
+  Published: 2026-12-22 13:08 UTC
+  Link: https://www.13newsnow.com/article/news/nation-world/two-polar-bears-killed-iceland/507-5c43adb3-c49b-4c85-b488-6b69fcf8119f
+  A pair of polar bears, believed to be a mother and her cub, were found in Iceland over the weekend. Police shot both of them to protect the public.
+
+- Virginia's new catalog helps employers give job seekers a chance to gain experience
+  Published: 2026-12-22 13:02 UTC
+  Link: https://www.13newsnow.com/article/money/economy/virginias-new-catalog-helps-employers-give-job-seekers-a-chance-to-gain-experience/291-763c4182-8af0-43e2-bd80-5b8dce2e3ba6
+  Virginia Works and the Virginia Economic Development Partnership teamed up on the Work-Based Learning Catalog with 19 ways employers can help people gain job skills.
+
+- Six Flags accused of failing to report serious injuries tied to retired X2 roller coaster, CNN investigation finds
+  Published: 2026-12-22 12:58 UTC
+  Link: https://www.13newsnow.com/article/news/nation-world/six-flags-accused-failing-to-report-serious-injuries-x2-roller-coaster-magic-mountain/507-1ad9c3a7-bc18-4128-b2aa-aaaa7c844cb5
+  A CNN investigation found that Six Flags may have failed to report serious injuries involving X2 at California's Magic Mountain.
+
+- Iran blames US for rare drone strike in Iraq that killed 3 Iranians, 1 Iraqi
+  Published: 2026-12-22 12:45 UTC
+  Link: https://www.13newsnow.com/article/news/nation-world/attack-on-iran/iran-blames-united-states-drone-strike-iraq-killed-iranians-iraqi/507-5cdbedb4-f0e3-4b1e-bb7d-6d98a9e0da61
+  Iran's foreign ministry has blamed the U.S. for a drone strike in Iraq that killed three Iranians and an Iraqi.
+
+- Super Bowl-winning quarterback Phil Simms previews inspirational sports drama 'Mr. Irrelevant'
+  Published: 2026-12-22 12:44 UTC
+  Link: https://www.13newsnow.com/article/entertainment/in-the-spotlight/phil-simms-interview-mr-irrelevant-john-tuggle-new-york-giants-movie/507-8866259f-c366-46f7-8f95-e50ada633229
+  Phil Simms, who played alongside John Tuggle in 1983, shares what audiences need to know about the sports drama "Mr. Irrelevant," which opens in theaters Dec. 25.
+
+- Musicians, actors and entertainers we lost in 2026
+  Published: 2026-12-22 11:10 UTC
+  Link: https://www.13newsnow.com/article/news/year-in-review/musicians-actors-and-entertainers-lost-in-2026/507-28ea3db7-00be-461a-b585-5e4f8ca52f47
+  From Dolly Parton to Hayden Panettiere to Patrick Stewart, here is a look back at the singers, actors and other entertainment industry icons who died in 2026.
+
+- What are the federal holidays for 2027? Here's how to maximize your PTO
+  Published: 2026-12-22 10:48 UTC
+  Link: https://www.13newsnow.com/article/news/nation-world/what-are-federal-holidays-2027-how-maximize-pto/507-cd3a4dfb-25cb-434c-ad6c-750532720007
+  Looking ahead to 2027? Here's a breakdown of next year's federal holidays and how to maximize your PTO.
+
+- Here's when the 'Harry Potter' series releases on HBO
+  Published: 2026-12-22 10:37 UTC
+  Link: https://www.13newsnow.com/article/news/nation-world/harry-potter-series-release-date-episode-schedule-hbo/507-21899e37-7867-44dc-9535-871dc251c854
+  The wizarding world of "Harry Potter" is getting a reimagined look as the new series debuts on HBO this holiday season.
+
+- Appeals court dismisses Trump administration lawsuit to block Peltola win in Alaska Senate race
+  Published: 2026-12-22 10:23 UTC
+  Link: https://www.13newsnow.com/article/news/nation-world/trump-administration-peltola-alaska-senate-race-appeals/507-51007311-ea89-41a2-bde5-3fa4f9e5f855
+  A federal appeals court has dismissed a Trump administration lawsuit that sought to halt certification of Democrat Mary Peltola’s win in Alaska’s U.S. Senate race.
+
+- Pet safety tips to keep in mind when the weather gets dangerously cold
+  Published: 2026-12-22 10:19 UTC
+  Link: https://www.13newsnow.com/article/news/nation-world/cold-weather-pet-safety-tips/507-a2f929fa-ea8d-4d80-bffb-cf9b58f1d727
+  Extreme cold weather poses a risk to pets and livestock. Here are some tips for pet owners to keep in mind when cold air becomes dangerous.
+
+- Christmas 2026: What's open and closed on Dec. 25?
+  Published: 2026-12-22 08:28 UTC
+  Link: https://www.13newsnow.com/article/news/nation-world/christmas-2026-open-closed/507-76fa5845-0fb8-4c1d-a09b-2a96eec464bc
+  Many big retailers are closed Christmas Day. Select stores will open with limited hours for last-minute essentials. Here's a full list.
+
+- Newport News bus driver blamed cough syrup, medical condition after failing sobriety test, court documents say
+  Published: 2026-12-22 05:08 UTC
+  Link: https://www.13newsnow.com/article/news/local/mycity/newport-news/newport-news-bus-driver-blamed-cough-syrup-medical-condition-after-failing-sobriety-test-court-documents-say/291-7b4ace7e-47f3-4a79-9924-76f703eb1eca
+  Court documents reveal what a Newport News bus driver told police after allegedly driving children with a blood alcohol level more than twice the legal limit.
+
+- After spending his whole life in foster care, this Texas 10-year-old got the gift he's always wanted — a family
+  Published: 2026-12-22 04:58 UTC
+  Link: https://www.13newsnow.com/article/life/heartwarming/foster-care-texas-10-year-old-adopted-before-christmas/507-309ad73e-f1e7-46e4-bb3f-2ae1f13951e2
+  King, a 10-year-old foster care child, was surprised with the news of his adoption days before Christmas and his birthday.
+
+- Family of Portsmouth man shot by police files wrongful death lawsuit
+  Published: 2026-12-22 04:49 UTC
+  Link: https://www.13newsnow.com/article/news/local/mycity/portsmouth/family-of-portsmouth-man-shot-by-police-files-wrongful-death-lawsuit/291-321bcd20-dbb4-43e8-b3bc-da2772a6aecf
+  The family of Montique Gaston, shot dead by Staunton police, filed a $30 million lawsuit alleging excessive force.
+
+- Judge orders release of woman arrested by ICE on the jet bridge at Seattle’s airport
+  Published: 2026-12-22 02:58 UTC
+  Link: https://www.13newsnow.com/article/news/nation-world/woman-detained-ice-seattle-airport-judge-orders-release/507-e1586ec6-f81a-474b-a2a0-0871e45e14fa
+  A judge ordered the release of a woman arrested by ICE agents on a crowded jet bridge at the Seattle airport before Thanksgiving.
+
+- New online tool makes it easier for Americans to change their name after getting married
+  Published: 2026-12-22 02:27 UTC
+  Link: https://www.13newsnow.com/article/news/nation-world/marriage-name-change-federal-government-online-tool/507-91605032-3369-4a68-aac5-9fbdf9dd0683
+  The federal government launched an online tool that makes it easier for some Americans to change their name after getting married.
+
+- Pedestrian seriously injured in East Little Creek Road crash
+  Published: 2026-12-22 02:05 UTC
+  Link: https://www.13newsnow.com/article/news/local/mycity/norfolk/east-little-creek-road-crash/291-3e21ea83-d94a-4f30-ad1d-d1452e5cd889
+  A crash on East Little Creek Road Monday night sent a pedestrian to the hospital with life-threatening injuries.
+
+- Parenting advice YouTuber Ruby Franke, convicted of child abuse in Utah, denied parole
+  Published: 2026-12-22 02:00 UTC
+  Link: https://www.13newsnow.com/article/news/nation-world/youtuber-ruby-franke-child-abuse-utah-denied-parole/507-dd3ebd7f-a456-4da9-9bd0-6fa3c33eac16
+  A former Utah parenting YouTuber convicted of abusing her children has been denied parole. Ruby Franke was sentenced to up to 30 years for abusing two of her kids.
+
+- Girl injured in Portsmouth shooting Monday
+  Published: 2026-12-22 01:55 UTC
+  Link: https://www.13newsnow.com/article/news/local/mycity/portsmouth/girl-injured-in-portsmouth-shooting-monday/291-8f9dea74-5a03-42b0-a871-0a4c890c9b12
+  Portsmouth police said a girl was injured in a Monday shooting on George Washington Highway.
+
+- No. 18 Virginia Tech dominates Radford 89-46 to improve to 14-0
+  Published: 2026-12-22 00:48 UTC
+  Link: https://www.13newsnow.com/article/sports/ncaa/ncaab/no-18-virginia-tech-dominates-radford-89-46-to-improve-to-14-0/291-767d0d6e-75f4-4c23-aca0-6e3d17a9c6c2
+  Virginia Tech remains unbeaten with commanding victory over Radford
+
+- Virginia secures statement win over UConn at Madison Square Garden
+  Published: 2026-12-22 00:40 UTC
+  Link: https://www.13newsnow.com/article/sports/ncaa/ncaab/virginia-secures-statement-win-over-uconn-at-madison-square-garden/291-42b7b875-2ddb-47e6-be5f-0b466b020cb2
+  No. 10 Virginia defeats No. 16 UConn 70-59 at Madison Square Garden
+
+- Richard Portnow, actor in 'The Sopranos,' dies at age 79
+  Published: 2026-12-22 00:36 UTC
+  Link: https://www.13newsnow.com/article/news/nation-world/richard-portnow-actor-sopranos-died/507-75628a14-c711-4521-8378-756c8e776a90
+  Actor Richard Portnow, known for his role on "The Sopranos," has died, according to reports.
+
+- Capital One to acquire Cars.com as Americans borrow more and for longer to buy vehicles
+  Published: 2026-12-22 00:25 UTC
+  Link: https://www.13newsnow.com/article/news/nation-world/capital-one-acquire-cars-com/507-ee2e2082-0d1d-4025-8e74-b81108e39d78
+  Capital One Financial is buying Cars.com in an all-cash deal valued at nearly $1 billion as it places more emphasis on its auto financing business.
+
+- Meet Donut: The deaf cat who screams louder than a vacuum and has 1.1M Instagram followers
+  Published: 2026-12-22 00:04 UTC
+  Link: https://www.13newsnow.com/article/news/nation-world/donut-cat-world-record-meow/507-3756f455-b759-4a4b-aa54-75c8f92fef30
+  This cat can meow as loud as a vacuum cleaner, blender or crowded restaurant. Meet Donut, the deaf cat, social media star and now a two-time world record holder.
+
+- US House approves landslide funding, heads to Trump to sign
+  Published: 2026-12-21 23:55 UTC
+  Link: https://www.13newsnow.com/article/news/national/charlotte-weather-radar-gap-bill-passes-us-house/275-0f15a6d5-a029-4596-bf76-29c0fd025eb0
+  The House has passed the Weather Act, dedicating $35 million to landslide preparedness and strengthening weather forecasting. It heads to the president's desk.
+
+- Teen asked ChatGPT where to buy knife before deadly Fairfax County stabbing
+  Published: 2026-12-21 23:52 UTC
+  Link: https://www.13newsnow.com/article/news/crime/teen-asked-chatgpt-where-to-buy-knife-deadly-fairfax-county-stabbing-teenager-death/65-c614153e-fa13-40fa-82d1-6241a28f8972
+  The teen pleaded guilty to murder after a dispute over money turned deadly. Prosecutors revealed chilling details about the weeks before the stabbing.
+
+- Judge expunges criminal case of woman who removed litter from Reflecting Pool
+  Published: 2026-12-21 23:52 UTC
+  Link: https://www.13newsnow.com/article/news/politics/national-politics/judge-expunges-criminal-case-woman-who-removed-litter-from-reflecting-pool/65-e6755688-8441-4f98-acf5-d25001f2a057
+  Dennison-Gibby and two others were arrested on June 20 on allegations that they had removed pieces of the Reflecting Pool's blue liner or sealant.
+
+- Nike terminates relationship with Rockets star Kevin Durant after nearly 20 years together
+  Published: 2026-12-21 23:51 UTC
+  Link: https://www.13newsnow.com/article/news/nation-world/kevin-durant-nike-deal-terminated/507-69c175cb-b2ed-4ba2-b987-52505735f659
+  Kevin Durant’s business relationship with Nike came to a sudden end after the sneaker giant terminated its deal with the Houston Rockets star.
+
+- ForKids says rising rents continue to push Hampton Roads families toward eviction
+  Published: 2026-12-21 23:19 UTC
+  Link: https://www.13newsnow.com/article/money/economy/forkids-says-rising-rents-continue-to-push-hampton-roads-families-toward-eviction/291-8e2946cd-d273-4993-9684-9aaf82ec2d12
+  Housing advocates point to progress in eviction prevention across parts of Hampton Roads but warn that rising costs and limited resources threaten future gains.
+
+- Family of Norfolk State student SemaJ Coleman demands answers nearly 2 months after fatal shooting
+  Published: 2026-12-21 23:19 UTC
+  Link: https://www.13newsnow.com/article/news/crime/family-of-norfolk-state-student-semaj-coleman-demands-answers-nearly-2-months-after-fatal-shooting/291-b6cd2a69-9ab1-407c-84d9-e1a23a39afc5
+  SemaJ Coleman's family returned to Norfolk State, calling for a closer review of her death and urging anyone with information about the shooting to speak up.
+
+- When was Norfolk's last White Christmas?
+  Published: 2026-12-21 23:16 UTC
+  Link: https://www.13newsnow.com/article/weather/knowledge/when-was-norfolks-last-white-christmas/291-f9b259df-b9f0-4561-b76b-64ee8b2eecef
+  If we wake up Christmas morning this year without at least an inch of snow, it will mark 60 consecutive years without an official White Christmas in Norfolk.
+
+- What to know about 'Holiday Heart Syndrome'
+  Published: 2026-12-21 23:10 UTC
+  Link: https://www.13newsnow.com/article/news/health/what-to-know-about-holiday-heart-syndrome-real-men-wear-gowns-indianapolis-indiana-dustin-grove-wthr-13news/531-9130400f-c7a7-439e-8f33-d64d42a86873
+  As the holiday season ramps up with parties, big meals and celebratory drinks, doctors are reminding men not to ignore their health.
+
+- US Rep. Lauren Boebert resigns for head start on private sector
+  Published: 2026-12-21 23:08 UTC
+  Link: https://www.13newsnow.com/article/news/nation-world/lauren-boebert-resigns-house-congress/507-cd28dc2e-380d-4e7f-b9a1-4d113adc8b23
+  Republican congresswoman Lauren Boebert announced her resignation in a floor speech Monday.
+
+- Virginia caps initial retail marijuana licenses at 163; York County approves restrictions on cannabis businesses
+  Published: 2026-12-21 22:45 UTC
+  Link: https://www.13newsnow.com/article/news/local/york-county/virginia-caps-initial-retail-marijuana-licenses-york-county-cannabis-businesses-restrictions/291-ac7617e9-f381-43c6-b8a9-3de48e7114d9
+  Virginia prepares for legal marijuana sales in 2027 with 163 initial retail licenses approved and new business restrictions adopted in York County.
+
+- Costco is lowering prices on some popular items from tariff refunds
+  Published: 2026-12-21 22:36 UTC
+  Link: https://www.13newsnow.com/article/news/nation-world/costco-tariff-refunds-lower-prices/507-9d640200-b82f-4a3c-b13c-f20c5bddb59b
+  Costco lowered prices on some of its popular items because of tariff refunds.
+
+- A billboard in St. Louis is responsible for a chain of life-saving kidney transplants. Here's how.
+  Published: 2026-12-21 22:33 UTC
+  Link: https://www.13newsnow.com/article/news/nation-world/st-louis-billboard-led-to-chain-of-life-saving-donations/507-93e0f4ee-913e-497f-9da1-c69ab68212a5
+  When a Kansas radio DJ responded to a billboard message, he sparked a chain of donations that saved three lives.
+
+- House passes bill to tighten AI export controls in aftermath of Nvidia hearings
+  Published: 2026-12-21 22:23 UTC
+  Link: https://www.13newsnow.com/article/news/nation-world/house-passes-bill-ai-export-controls-nvidia/507-f090be60-9480-425f-9a31-8e4246bab38a
+  The House passed a bill to tighten AI export controls amid an investigation into how Nvidia’s most advanced artificial intelligence chips reached China.
+
+- Big Boi to headline Virginia Beach New Year’s Eve celebration
+  Published: 2026-12-21 21:32 UTC
+  Link: https://www.13newsnow.com/article/entertainment/events/big-boi-headlines-virginia-beach-new-years-eve-celebration-outkast-last-night-on-the-town/291-2e5c3609-592a-487f-a4b0-e4f9bfcdbfce
+  OutKast's Big Boi is coming to Virginia Beach Town Center for the 13th annual Last Night on the Town.
+
+- Man arrested following string of robberies in Norfolk
+  Published: 2026-12-21 20:45 UTC
+  Link: https://www.13newsnow.com/article/news/local/mycity/norfolk/man-arrested-following-string-of-robberies-in-norfolk/291-19c94956-18b7-493c-af52-c7631e01db77
+  Norfolk police have arrested a man after multiple business robberies.
