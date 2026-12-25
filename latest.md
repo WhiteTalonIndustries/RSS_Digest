@@ -1,272 +1,225 @@
-# RSS digest 2026-12-24 (51 new)
+# RSS digest 2026-12-25 (42 new)
 
-Generated 2026-12-24 16:00 EST
+Generated 2026-12-25 16:00 EST
 
-## BleepingComputer (5)
+## BleepingComputer (2)
 
-- KFC Japan warns of data breach affecting up to 17.45 million customers
-  Published: 2026-12-24 14:00 UTC
-  Link: https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/
-  KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]
+- Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux
+  Published: 2026-12-25 15:21 UTC
+  Link: https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/
+  Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]
 
-- PaperCut NG, MF servers targeted in AI-assisted zero-day attacks
-  Published: 2026-12-24 13:02 UTC
-  Link: https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/
-  Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]
+- Singapore healthcare data breach impacts 1.1 million people
+  Published: 2026-12-24 20:35 UTC
+  Link: https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/
+  Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]
 
-- Microsoft shares mitigations for unpatched Windows SMB flaw
-  Published: 2026-12-24 10:50 UTC
-  Link: https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/
-  Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]
+## Radio Free Asia (2)
 
-- MongoDB warns of critical flaw enabling admin password resets
-  Published: 2026-12-24 09:49 UTC
-  Link: https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/
-  MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]
+- Christmas celebrations face growing pressure in China amid nationalist push
+  Published: 2026-12-25 07:25 UTC
+  Link: https://rfa.org/english/china/2026/12/25/china-christans-face-growing-pressure/
+  Read a version of this story in Mandarin . Christmas celebrations are facing growing pressure in China, with members of underground Christian churches reporting tighter restrictions on religious gatherings amid a broader nationalist campaign to discourage the observance of Western holidays. Pastors and Christian worshippers interviewed by Radio Free Asia said unofficial churches faced restriction…
 
-- Casio says Yotpo breach exposed 1.35 million customer records
-  Published: 2026-12-23 20:56 UTC
-  Link: https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/
-  Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]
+- Chinese rights lawyer freed after detention amid Christmas church restrictions
+  Published: 2026-12-24 20:36 UTC
+  Link: https://rfa.org/english/china/2026/12/24/china-arrests-lawyer-church-christmas/
+  A prominent Chinese human rights lawyer who served seven years in prison following a nationwide crackdown on legal activists was released on Thursday after being held by police for more than a day, his daughter told Radio Free Asia, as authorities tightened restrictions on independent Christian churches ahead of Christmas. Zhou Shifeng, the former director of Beijing’s Fengrui Law Firm, may have…
 
-## darkreading (5)
+## Russia Invades Ukraine - Radio Free Europe / Radio Liberty (2)
 
-- The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting
-  Published: 2026-12-24 14:30 UTC
-  Link: https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting
-  Security culture works best when the dull, essential routines become the easiest thing for people to do.
+- Ukrainian Soldiers Find A Piece Of Home Near The Front Line
+  Published: 2026-12-25 14:28 UTC
+  Link: https://www.rferl.org/a/ukrainian-soldiers-find-a-piece-of-home-near-the-front-line/33925684.html
+  Ukrainian soldiers have turned an abandoned patch of land near the front line into a small farm with animals and a vegetable garden. Amid the war, caring for the animals gives them a respite from the fighting and to chance to reconnect with everyday life.
 
-- As AI Finds More Flaws, Insurers Debate the Breach Risk
-  Published: 2026-12-24 14:00 UTC
-  Link: https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk
-  The consensus is in: Artificial intelligence has driven up the number of reported vulnerabilities. But whether that will lead to more breaches is up for debate.
-
-- F5 Bets Agent Intent Will Become a Critical Security Control
-  Published: 2026-12-23 22:51 UTC
-  Link: https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control
-  While rivals have been acquiring companies with tools that control AI agent permissions, F5 is paying a steep premium for startup Zenity to govern AI agent intent.
-
-- Carnegie Mellon, Duke Face AI-Assisted Cyberattacks
-  Published: 2026-12-23 20:00 UTC
-  Link: https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks
-  The campaigns prompted significant cyber defense overhauls for both institutions when it comes to their default security postures, signifying broader higher-ed changes to come.
-
-- Healthcare Gets New AI-Focused Playbooks
-  Published: 2026-12-23 18:49 UTC
-  Link: https://www.darkreading.com/cybersecurity-operations/healthcare-new-ai-playbooks
-  Two new playbooks from the Coalition for Health AI aim to help healthcare organizations defend against AI attacks and strengthen security operations.
-
-## Defense News (3)
-
-- Hegseth authorizes more military flights for ICE deportations
-  Published: 2026-12-24 18:20 UTC
-  Link: https://www.defensenews.com/pentagon/2026/12/24/hegseth-authorizes-more-military-flights-for-ice-deportations/
-  The Pentagon has signed off on a request from the Department of Homeland Security’s Immigration and Customs Enforcement for hundreds of hours of military flights to transport “illegal aliens” between facilities inside the United States and to ICE’s deportation arrival hub in Honduras, Military Times has learned. In a memo signed Dec. 21 and reviewed by Military Times, Department of Defense Execut…
-
-- Italy flexes regulatory muscles in bid to keep tabs on local defense firms eyed for M&A
-  Published: 2026-12-24 11:53 UTC
-  Link: https://www.defensenews.com/global/europe/2026/12/24/italy-flexes-regulatory-muscles-in-bid-to-keep-tabs-on-local-defense-firms-eyed-for-ma/
-  ROME — The Italian government increased the use of its so-called “Golden Power” authority over the Italian defense and aerospace industry by 71% in 2026, reflecting increasing state monitoring of the sector as mergers and acquisitions soar, a new report has revealed. Rome intervened on 12 occasions in 2026 to enforce the law in the defense and aerospace sector, up from just seven occasions in 202…
-
-- Ukraine takes out first Russian target with homegrown ballistic missile
-  Published: 2026-12-23 22:54 UTC
-  Link: https://www.defensenews.com/global/europe/2026/12/23/ukraine-takes-out-first-russian-target-with-homegrown-ballistic-missile/
-  Ukraine’s homemade FP-7 ballistic missile struck a Russian military target this week for the first time, President Volodymyr Zelenskyy and the missile’s manufacturer said Tuesday, giving Kyiv a new weapon for its mid- and long-range strike campaigns into Russia. “Ukraine’s FP-7 – our ballistic missile – was used against a Russian military target today. Successfully,” Zelenskyy posted , sharing an…
-
-## Russia Invades Ukraine - Radio Free Europe / Radio Liberty (5)
-
-- Court Looms For Sea Captain In Case Seen As 'Test Balloon' For Combating Russia's Shadow Fleet
-  Published: 2026-12-24 15:38 UTC
-  Link: https://www.rferl.org/a/russia-shadow-fleet-smyrtos-captain-court-trial-sanctions/33923407.html
-  Early next year, a 38-year-old Indian sea captain is due to step into a London courtroom facing charges of violating sanctions imposed on Russia for its full-scale invasion of Ukraine nearly five years ago.
-
-- In A Global First, A Ship's Captain Faces Court On Sanctions Busting Charge
-  Published: 2026-12-24 15:25 UTC
-  Link: https://www.rferl.org/a/video-russia-shadow-fleet-trial/33925018.html
-  A 38-year-old Indian man, Ajay Pant, will be the first captain of a shadow fleet vessel to appear in court for breaching sanctions on Russia when his trial begins in London in early 2027. The case marks an escalation in efforts to combat Russia's sanction-evading vessels.
-
-- Belarusian Couple Get 11 Years On Treason Charge For Helping Ukrainian Refugees
-  Published: 2026-12-24 08:19 UTC
-  Link: https://www.rferl.org/a/belarusian-evangelical-christians-andrei-and-varvara-latyshevich-jailed-for-helping-ukrainian-refugees/33926455.html
-  Belarusian evangelical Christians Andrei and Varvara Latyshevich provided shelter, food, medicine, and travel assistance to Ukrainians fleeing Russian-occupied territory, according to a friend. Their closed-door treason trial has left key details of the case unknown.
-
-- Russia-Ukraine Christmas Cease-Fire Takes Effect Hours After Deadly Russian Barrage
-  Published: 2026-12-24 07:59 UTC
-  Link: https://www.rferl.org/a/russia-ukraine-christmas-ceasefire-russian-missile-attack/33926992.html
-  A 48-hour Christmas cease-fire between Russia and Ukraine has taken effect following a deadly Russian barrage that struck Kyiv with ballistic missiles and also hit Zaporizhzhya and Dnipro, killing at least 19 people, according to Ukrainian officials.
-
-- SpaceX Admits Starlink Curbs That Hamper Ukraine's War Effort As Kyiv Challenges Their Legality
-  Published: 2026-12-23 22:50 UTC
-  Link: https://www.rferl.org/a/33926764.html
-  SpaceX has acknowledged imposing restrictions on Ukraine’s access to its Starlink satellite network after discovering that it was being used for drone warfare, offering its first detailed explanation of disruptions that Kyiv says undermined its ability to defend against Russian attacks.
+- Russia-Ukraine Cease-Fire Mostly Holding As Kremlin Rebuffs Calls For Extension
+  Published: 2026-12-25 02:47 UTC
+  Link: https://www.rferl.org/a/ukraine-russia--putin-zelenskyy-ceasefire-christmas-kyiv/33927380.html
+  A Christmas truce between Ukraine and Russia was mostly holding early on December 25 despite claims of some violations along the front line over the first day of the US-brokered cease-fire.
 
 ## WVEC RSS Feed: crime (2)
 
-- Man arrested in shooting that injured man in Elizabeth City
-  Published: 2026-12-24 19:38 UTC
-  Link: https://www.13newsnow.com/article/news/crime/man-arrested-in-shooting-that-injured-man-in-elizabeth-city/291-70d6d87e-e383-459e-a080-1dae62bf042c
-  John Thomas Bright, 22, was arrested in connection with a shooting on Thursday.
+- Portsmouth police search for missing endangered teen
+  Published: 2026-12-25 02:20 UTC
+  Link: https://www.13newsnow.com/article/news/local/mycity/portsmouth/portsmouth-police-search-for-missing-endangered-teen/291-131fba55-d6fd-4fc6-bcdc-8fa2e4460663
+  Portsmouth police are looking for a 17-year-old who has been missing since 4 p.m. on Christmas Eve.
 
-- Former Hampton Roads medical examiner indicted on perjury charge
-  Published: 2026-12-23 22:14 UTC
-  Link: https://www.13newsnow.com/article/news/crime/former-hampton-roads-medical-examiner-indicted-on-perjury-charge/291-735cf3cf-2172-42ed-845d-e2d8ba62ccc5
-  A former assistant chief medical examiner was fired after questions arose about her certification.
+- Man seriously injured in Thursday shooting in Norfolk
+  Published: 2026-12-25 00:10 UTC
+  Link: https://www.13newsnow.com/article/news/local/mycity/norfolk/robin-hood-and-sewells-point/291-69e26739-11b5-437b-ad2c-3bcae2a6cf0e
+  Police responded to a shooting near Sewells Point Road and Robin Hood Road on Thursday afternoon.
 
-## WVEC RSS Feed: local (9)
+## WVEC RSS Feed: local (10)
 
-- Man arrested in shooting that injured man in Elizabeth City
-  Published: 2026-12-24 19:38 UTC
-  Link: https://www.13newsnow.com/article/news/crime/man-arrested-in-shooting-that-injured-man-in-elizabeth-city/291-70d6d87e-e383-459e-a080-1dae62bf042c
-  John Thomas Bright, 22, was arrested in connection with a shooting on Thursday.
+- Volunteers give up part of their Christmas Day to serve nearly 200 people at JCOC
+  Published: 2026-12-25 18:31 UTC
+  Link: https://www.13newsnow.com/article/life/holidays/judeo-christian-outreach-center-volunteers-christmas-day-jcoc/291-0f4599e8-d79c-443f-86f3-7f525dae0763
+  Virginia Beach volunteers spent Christmas Day preparing a meal for nearly 200 people, continuing a tradition of giving back at the Judeo-Christian Outreach Center.
 
-- LIVE: Where is Santa Claus right now? NORAD tracks for 71st year
-  Published: 2026-12-24 18:48 UTC
-  Link: https://www.13newsnow.com/article/life/holidays/norad-santa-christmas-tracker-where-is-santa-now-2026/507-6014ece4-0629-4fc3-bf3d-59f17836bcd4
-  Santa Claus is off on his journey this year to deliver presents to homes across the globe. Track his location live here.
+- Mix and match frozen yogurt flavors at Virginia's first 16 Handles location
+  Published: 2026-12-25 12:22 UTC
+  Link: https://www.13newsnow.com/article/life/food/friday-flavor/mix-and-match-frozen-yogurt-flavors-at-virginias-first-16-handles-location/291-1fb373bf-45d1-4e6b-be5b-cdd0ecc6c192
+  The shop is now open in Jefferson Commons in Newport News.
 
-- Crash causes delays on eastbound I-264 in Norfolk
-  Published: 2026-12-24 16:48 UTC
-  Link: https://www.13newsnow.com/article/traffic/incidents/crash-causes-delays-closes-east-lanes-on-i-264-in-norfolk/291-3a62e515-f2cc-4316-b42f-4a1475c162a7
-  Multiple eastbound lanes are closed on I-264 after a vehicle crash near Ballentine Boulevard.
+- Portsmouth police search for missing endangered teen
+  Published: 2026-12-25 02:20 UTC
+  Link: https://www.13newsnow.com/article/news/local/mycity/portsmouth/portsmouth-police-search-for-missing-endangered-teen/291-131fba55-d6fd-4fc6-bcdc-8fa2e4460663
+  Portsmouth police are looking for a 17-year-old who has been missing since 4 p.m. on Christmas Eve.
 
-- Flooding reported along Shore Drive in Virginia Beach
-  Published: 2026-12-24 16:35 UTC
-  Link: https://www.13newsnow.com/article/traffic/alerts/flooding-closes-shore-drive-in-virginia-beach/291-734bcda7-fdba-42cd-b922-276dbc7286b8
-  A 13News Now crew reports the road was not closed as of 11:20 a.m. Thursday.
+- From questioning his future in basketball to leading an unbeaten King's Fork team, Melvin Wofford has come a long way
+  Published: 2026-12-25 01:55 UTC
+  Link: https://www.13newsnow.com/article/sports/basketball/from-questioning-his-future-in-basketball-to-leading-an-unbeaten-kings-fork-team-melvin-wofford-has-come-a-long-way/291-03246584-f93c-4544-b872-46df00b864db
+  Once unsure he'd make varsity, King's Fork captain Melvin Wofford is now leading an unbeaten team after years of hard work and personal struggles.
 
-- Three Virginia organizations team up to improve access to maternal healthcare
-  Published: 2026-12-24 15:05 UTC
-  Link: https://www.13newsnow.com/article/news/local/making-a-mark/virginia-maternal-healthcare-access-improvement-midwives-doulas-community-health-workers/291-3b52c285-9b3f-4432-8d3c-a6f2b8fd5861
-  Midwives, doulas, and community health workers are working together to help Virginia families overcome barriers to care during pregnancy and after childbirth.
+- Christmas Eve storm brings flooding to Hampton
+  Published: 2026-12-25 01:32 UTC
+  Link: https://www.13newsnow.com/article/weather/severe-weather/christmas-eve-storm-brings-flooding-to-hampton/291-9a5160c3-a57b-4f86-aa7f-38da78b5a3c6
+  Flooding hit parts of Hampton on Christmas Eve, leaving one driver needing a tow as changing weather conditions disrupted holiday plans.
 
-- Part of NC 12 closed due to suboptimal conditions
-  Published: 2026-12-24 13:32 UTC
-  Link: https://www.13newsnow.com/article/weather/severe-weather/part-of-nc-12-closed-due-to-suboptimal-conditions/291-356f9218-29da-41ae-896d-cf31b40acbc4
-  NDOT has closed part of NC 12 on Ocracoke Island between the NPS Pony Pens and the ferry terminal.
+- Man seriously injured in Thursday shooting in Norfolk
+  Published: 2026-12-25 00:10 UTC
+  Link: https://www.13newsnow.com/article/news/local/mycity/norfolk/robin-hood-and-sewells-point/291-69e26739-11b5-437b-ad2c-3bcae2a6cf0e
+  Police responded to a shooting near Sewells Point Road and Robin Hood Road on Thursday afternoon.
 
-- One south lane reopens on I-664 after crash
-  Published: 2026-12-24 12:09 UTC
-  Link: https://www.13newsnow.com/article/traffic/incidents/south-lanes-closed-on-i-664-after-crash/291-356b456a-e9c7-4cfa-90c4-e23b6ae4369f
-  All south lanes closed on I-664 near Portsmouth Boulevard. One lane has reopened.
+- These stores and restaurants will be open on Christmas Day 2026
+  Published: 2026-12-24 23:40 UTC
+  Link: https://www.13newsnow.com/article/life/holidays/stores-restaurants-open-christmas-day-2026/507-53d5dd8a-76c1-4f02-944f-99a390261b15
+  Many major retailers are closed Christmas Day, but select stores and restaurants will be open. Here's a list of some of the options for Dec. 25.
 
-- 2 injured, 6 displaced in Virginia Beach apartment fire
-  Published: 2026-12-24 01:35 UTC
-  Link: https://www.13newsnow.com/article/news/local/mycity/virginia-beach/2-injured-6-displaced-in-virginia-beach-apartment-fire/291-03242b30-0470-4d24-ad2a-96ccb8c0ab80
-  Six adults were displaced, and two people were injured, in an apartment fire in Virginia Beach on Wednesday night.
+- 'We love them, we stand by them' | Newport News community thanks crews after fighting deadly fire
+  Published: 2026-12-24 21:34 UTC
+  Link: https://www.13newsnow.com/article/news/community/newport-news-community-thanks-firefighters-fighting-deadly-fire/291-48751409-3de4-4acc-b0e9-7f8bcc44ea66
+  Councilman John Eley, who organized the card-writing event, says those who responded are carrying an emotional weight after working to save both children.
 
-- Health officials seek help identifying woman found dead in Norfolk 2 years ago
-  Published: 2026-12-23 23:54 UTC
-  Link: https://www.13newsnow.com/article/news/local/mycity/norfolk/health-officials-seek-help-identifying-woman-found-dead-in-norfolk-2-years-ago/291-3b422f76-29ae-4d05-b9bd-da6cb4e91d7b
-  The Office of the Chief Medical Examiner is looking for help identifying the remains of a woman found two years ago in Norfolk.
+- Trash wrapping paper, gift bags & tissue paper. Why you can't recycle it.
+  Published: 2026-12-24 21:21 UTC
+  Link: https://www.13newsnow.com/article/life/holidays/trash-wrapping-paper-gift-bags-tissue-paper-why-you-cant-recycle-it-no-disposable-plates-utensils-starbucks-cups-no-rechargeable-items-in-trash/83-baaa3733-bebd-453b-8707-8864a7d2a3d0
+  Your Starbucks coffee cups don't go in the recycling bin either.
 
-## WVEC RSS Feed: news (22)
+- Beyond 1776: Reclaiming the African American Story in America’s 250th Year
+  Published: 2026-12-24 20:54 UTC
+  Link: https://www.13newsnow.com/article/entertainment/events/america-250/beyond-1776-reclaiming-african-american-story-america-250/291-c1cac8fa-1790-4a85-8881-aa10ad345d57
+  As America marks its 250th birthday, the commemorations serve as a poignant reminder to African Americans of unfulfilled promises.
 
-- Man arrested in shooting that injured man in Elizabeth City
-  Published: 2026-12-24 19:38 UTC
-  Link: https://www.13newsnow.com/article/news/crime/man-arrested-in-shooting-that-injured-man-in-elizabeth-city/291-70d6d87e-e383-459e-a080-1dae62bf042c
-  John Thomas Bright, 22, was arrested in connection with a shooting on Thursday.
+## WVEC RSS Feed: news (24)
 
-- Is there mail on Christmas Day?
-  Published: 2026-12-24 18:31 UTC
-  Link: https://www.13newsnow.com/article/news/nation-world/is-there-mail-christmas-day-dec-25/507-d0fdda4d-5186-477e-b6c2-fa7519ad733b
-  Expecting some packages over the holidays? Here's what to know about mail delivery on Christmas Day.
+- Storms continue to disrupt travel as the holidays provide no break from winter's grasp
+  Published: 2026-12-25 19:29 UTC
+  Link: https://www.13newsnow.com/article/news/nation-world/winter-storm-east-west-coast-holiday-christmas-travel/507-3364911b-c662-48cc-9a0f-7c637f8877c2
+  Storms that forced hundreds of flight delays and cancellations and disrupted holiday travel plans for thousands of travelers are continuing into the long weekend.
 
-- Average US 30-year mortgage rate inched up this week, remaining a hurdle for homebuyers
-  Published: 2026-12-24 18:29 UTC
-  Link: https://www.13newsnow.com/article/news/nation-world/average-us-30-year-mortgage-rate-up-homebuyers/507-6c5916aa-f3bf-4a1b-8649-b80b43b55790
-  The average long-term U.S. mortgage rate inched up this week, adding to the overall costs for home shoppers.
+- President Trump questions suspected Russian sabotage behind Serbia blasts | 'I wouldn't know'
+  Published: 2026-12-25 18:34 UTC
+  Link: https://www.13newsnow.com/article/news/nation-world/president-donald-trump-russian-serbia/507-2240684d-b559-41b4-adf0-b53e71794896
+  Asked by a reporter if Russia was behind the Dec. 12 blasts in Serbia, Trump said, “I wouldn't know,” and asked, “Why would it be Russia?"
 
-- Trader Joe's bean burritos may contain undeclared egg due to filling mix-up, USDA says
-  Published: 2026-12-24 17:52 UTC
-  Link: https://www.13newsnow.com/article/news/nation-world/trader-joes-bean-rice-and-cheese-burritos-undeclared-allergen/507-03a10790-06fa-4cf9-a5c1-075e04c4ffe6
-  Bean, rice and cheese burritos sold at Trader Joe's may contain an undeclared allergen, according to a public health alert. Here's what to know.
+- Volunteers give up part of their Christmas Day to serve nearly 200 people at JCOC
+  Published: 2026-12-25 18:31 UTC
+  Link: https://www.13newsnow.com/article/life/holidays/judeo-christian-outreach-center-volunteers-christmas-day-jcoc/291-0f4599e8-d79c-443f-86f3-7f525dae0763
+  Virginia Beach volunteers spent Christmas Day preparing a meal for nearly 200 people, continuing a tradition of giving back at the Judeo-Christian Outreach Center.
 
-- Crash causes delays on eastbound I-264 in Norfolk
-  Published: 2026-12-24 16:48 UTC
-  Link: https://www.13newsnow.com/article/traffic/incidents/crash-causes-delays-closes-east-lanes-on-i-264-in-norfolk/291-3a62e515-f2cc-4316-b42f-4a1475c162a7
-  Multiple eastbound lanes are closed on I-264 after a vehicle crash near Ballentine Boulevard.
+- Why is the day after Christmas called Boxing Day?
+  Published: 2026-12-25 18:16 UTC
+  Link: https://www.13newsnow.com/article/life/holidays/why-is-the-day-after-christmas-boxing-day/507-340e3927-9a40-43df-8939-d20e96a826e4
+  Boxing Day is celebrated in the U.K. on Dec. 26 every year. Here's why it's celebrated and why it has nothing to do with boxes or the sport of boxing.
 
-- Flooding reported along Shore Drive in Virginia Beach
-  Published: 2026-12-24 16:35 UTC
-  Link: https://www.13newsnow.com/article/traffic/alerts/flooding-closes-shore-drive-in-virginia-beach/291-734bcda7-fdba-42cd-b922-276dbc7286b8
-  A 13News Now crew reports the road was not closed as of 11:20 a.m. Thursday.
+- Who woke up to a white Christmas on Dec. 25, 2026?
+  Published: 2026-12-25 16:13 UTC
+  Link: https://www.13newsnow.com/article/news/nation-world/white-christmas-december-25-new-york-upstate/507-e9a819a8-5ffa-4d51-9aa4-b402123a5779
+  A dream of a white Christmas came true for some parts of the United States after this week's disruptive storm system.
 
-- Student loan changes coming in 2027
-  Published: 2026-12-24 16:17 UTC
-  Link: https://www.13newsnow.com/article/news/nation-world/student-loan-changes-coming-in-2027/507-af28c766-8773-43bb-889d-f32699307a85
-  Millions of student loan borrowers must switch from the halted SAVE Plan to avoid costlier payments, while a looming default crisis concerns experts.
+- Pope Leo XIV says challenges posed by AI are 'urgent' in Christmas Day message
+  Published: 2026-12-25 14:15 UTC
+  Link: https://www.13newsnow.com/article/news/nation-world/pope-leo-xiv-artificial-christmas-day/507-91894b40-7c03-415a-a191-9c27fa794682
+  Pope Leo XIV called for an awakening of the world's conscience in his Christmas message, lamenting “the darkness and cold” suffered by children in Ukraine and Gaza.
 
-- Hundreds of US flights canceled on Christmas Eve amid storm system
-  Published: 2026-12-24 16:04 UTC
-  Link: https://www.13newsnow.com/article/news/nation-world/storm-system-weather-travel-christmas-eve/507-d305c293-30b2-4978-8ba5-94c14d49f3ab
-  More than 300 flights were canceled and more than 11,000 were delayed Thursday morning as a nationwide storm system continued to complicate holiday travel.
+- Mix and match frozen yogurt flavors at Virginia's first 16 Handles location
+  Published: 2026-12-25 12:22 UTC
+  Link: https://www.13newsnow.com/article/life/food/friday-flavor/mix-and-match-frozen-yogurt-flavors-at-virginias-first-16-handles-location/291-1fb373bf-45d1-4e6b-be5b-cdd0ecc6c192
+  The shop is now open in Jefferson Commons in Newport News.
 
-- Three Virginia organizations team up to improve access to maternal healthcare
-  Published: 2026-12-24 15:05 UTC
-  Link: https://www.13newsnow.com/article/news/local/making-a-mark/virginia-maternal-healthcare-access-improvement-midwives-doulas-community-health-workers/291-3b52c285-9b3f-4432-8d3c-a6f2b8fd5861
-  Midwives, doulas, and community health workers are working together to help Virginia families overcome barriers to care during pregnancy and after childbirth.
+- Portsmouth police search for missing endangered teen
+  Published: 2026-12-25 02:20 UTC
+  Link: https://www.13newsnow.com/article/news/local/mycity/portsmouth/portsmouth-police-search-for-missing-endangered-teen/291-131fba55-d6fd-4fc6-bcdc-8fa2e4460663
+  Portsmouth police are looking for a 17-year-old who has been missing since 4 p.m. on Christmas Eve.
 
-- Part of NC 12 closed due to suboptimal conditions
-  Published: 2026-12-24 13:32 UTC
-  Link: https://www.13newsnow.com/article/weather/severe-weather/part-of-nc-12-closed-due-to-suboptimal-conditions/291-356f9218-29da-41ae-896d-cf31b40acbc4
-  NDOT has closed part of NC 12 on Ocracoke Island between the NPS Pony Pens and the ferry terminal.
+- Retired Meijer greeter feels the love from former customers this Christmas
+  Published: 2026-12-25 02:17 UTC
+  Link: https://www.13newsnow.com/article/news/nation-world/retired-meijer-greeter-feels-the-love-from-former-customers/507-fe593a6b-9fc6-4fe3-bb49-18b5f3946940
+  Patti Bowsher remembers her time as a greeter at Meijer. Now, she's feeling the love from former customers this holiday season.
 
-- One south lane reopens on I-664 after crash
-  Published: 2026-12-24 12:09 UTC
-  Link: https://www.13newsnow.com/article/traffic/incidents/south-lanes-closed-on-i-664-after-crash/291-356b456a-e9c7-4cfa-90c4-e23b6ae4369f
-  All south lanes closed on I-664 near Portsmouth Boulevard. One lane has reopened.
+- From questioning his future in basketball to leading an unbeaten King's Fork team, Melvin Wofford has come a long way
+  Published: 2026-12-25 01:55 UTC
+  Link: https://www.13newsnow.com/article/sports/basketball/from-questioning-his-future-in-basketball-to-leading-an-unbeaten-kings-fork-team-melvin-wofford-has-come-a-long-way/291-03246584-f93c-4544-b872-46df00b864db
+  Once unsure he'd make varsity, King's Fork captain Melvin Wofford is now leading an unbeaten team after years of hard work and personal struggles.
 
-- US and China agree to extend their trade truce for 6 months
-  Published: 2026-12-24 09:32 UTC
-  Link: https://www.13newsnow.com/article/news/nation-world/china-united-states-trade-truce-six-months/507-1fc095e3-aced-4ca0-a07e-b3156c351043
-  A trade truce between the U.S. and China will continue until July 10, 2027, after President Trump's threats of a trade war pushed tariffs as high as 145%.
+- OpenAI CEO warns AI has reached a turning point, urges stronger federal oversight
+  Published: 2026-12-25 01:42 UTC
+  Link: https://www.13newsnow.com/article/news/nation-world/openai-ceo-urges-stronger-federal-oversight-on-ai/507-1b0e87d5-3001-4e89-9ffd-e4ae24d96775
+  OpenAI's CEO is warning that artificial intelligence has reached a turning point and urging stronger federal oversight.
 
-- 'On the naughty list': Man dressed as Santa arrested on suspicion of DUI in Washington
-  Published: 2026-12-24 04:00 UTC
-  Link: https://www.13newsnow.com/article/news/nation-world/man-arrested-dui-in-washington-santa-officials-said/507-fe294f29-e5c1-4166-8214-7c494e64bf2d
-  A man dressed as Santa was arrested on suspicion of driving under the influence while Washington was hit with a years worth of snow in one evening.
+- Christmas Eve storm brings flooding to Hampton
+  Published: 2026-12-25 01:32 UTC
+  Link: https://www.13newsnow.com/article/weather/severe-weather/christmas-eve-storm-brings-flooding-to-hampton/291-9a5160c3-a57b-4f86-aa7f-38da78b5a3c6
+  Flooding hit parts of Hampton on Christmas Eve, leaving one driver needing a tow as changing weather conditions disrupted holiday plans.
 
-- Virginia secures 2-month delay in implementing Medicaid work requirements
-  Published: 2026-12-24 03:49 UTC
-  Link: https://www.13newsnow.com/article/news/health/virginia-secures-2-month-delay-in-implementing-medicaid-work-requirements/291-7caadabe-9007-444b-b5ec-90c7a48e5dc0
-  Certain Medicaid members will have to begin reporting work or other qualifying activities March 1, with coverage losses possible starting July 1.
+- 'Answered prayer': American Airlines pilot comforts exhausted baby in viral moment of kindness
+  Published: 2026-12-25 00:26 UTC
+  Link: https://www.13newsnow.com/article/news/nation-world/american-airlines-pilot-comforts-exhausted-baby-in-viral-moment-of-kindness/507-de9792e8-a6ef-48cc-8d6b-7d7933a64662
+  An off-duty American Airlines pilot helped out a traveling mother to comfort her baby in a viral moment of kindness.
 
-- VDOT expects one westbound I-64 lane on Afton Mountain to reopen in January
-  Published: 2026-12-24 03:09 UTC
-  Link: https://www.13newsnow.com/article/news/community/transportation/vdot-expects-one-westbound-i-64-lane-on-afton-mountain-to-reopen-in-january/291-3dfc74a0-1827-4287-bd5f-6f0e560c6e7f
-  Crews will begin the next phase of slope stabilization Dec. 28, using techniques that will not require blasting.
+- Man seriously injured in Thursday shooting in Norfolk
+  Published: 2026-12-25 00:10 UTC
+  Link: https://www.13newsnow.com/article/news/local/mycity/norfolk/robin-hood-and-sewells-point/291-69e26739-11b5-437b-ad2c-3bcae2a6cf0e
+  Police responded to a shooting near Sewells Point Road and Robin Hood Road on Thursday afternoon.
 
-- 'A Christmas miracle': Texas coat giveaway helps reconnect missing woman with daughter after 18 months
-  Published: 2026-12-24 02:02 UTC
-  Link: https://www.13newsnow.com/article/news/nation-world/houston-coat-giveaway-reconnect-missing-woman-with-family/507-3d6befa9-5059-40ec-9af6-297fd1a72a2d
-  Annie Allen is expected to reach her family Christmas Eve after Houston officers discovered she had been reported missing 18 months ago.
+- These stores and restaurants will be open on Christmas Day 2026
+  Published: 2026-12-24 23:40 UTC
+  Link: https://www.13newsnow.com/article/life/holidays/stores-restaurants-open-christmas-day-2026/507-53d5dd8a-76c1-4f02-944f-99a390261b15
+  Many major retailers are closed Christmas Day, but select stores and restaurants will be open. Here's a list of some of the options for Dec. 25.
 
-- 2 injured, 6 displaced in Virginia Beach apartment fire
-  Published: 2026-12-24 01:35 UTC
-  Link: https://www.13newsnow.com/article/news/local/mycity/virginia-beach/2-injured-6-displaced-in-virginia-beach-apartment-fire/291-03242b30-0470-4d24-ad2a-96ccb8c0ab80
-  Six adults were displaced, and two people were injured, in an apartment fire in Virginia Beach on Wednesday night.
+- Cubans find little to celebrate this holiday season as hardships mount with sanctions and blockade
+  Published: 2026-12-24 22:50 UTC
+  Link: https://www.13newsnow.com/article/syndication/associatedpress/cubans-find-little-to-celebrate-this-holiday-season-as-hardships-mount-with-sanctions-and-blockade/616-0133f97d-8309-4222-bdd9-dabb2646a169
+  Cubans are ending a challenging year, facing shortages and a U.S. energy blockade that affects daily life.
 
-- Health officials seek help identifying woman found dead in Norfolk 2 years ago
-  Published: 2026-12-23 23:54 UTC
-  Link: https://www.13newsnow.com/article/news/local/mycity/norfolk/health-officials-seek-help-identifying-woman-found-dead-in-norfolk-2-years-ago/291-3b422f76-29ae-4d05-b9bd-da6cb4e91d7b
-  The Office of the Chief Medical Examiner is looking for help identifying the remains of a woman found two years ago in Norfolk.
+- US wildlife officials were left in the dark when Trump upended an endangered species law
+  Published: 2026-12-24 22:50 UTC
+  Link: https://www.13newsnow.com/article/syndication/associatedpress/us-wildlife-officials-were-left-in-the-dark-when-trump-upended-an-endangered-species-law/616-5fbebdb9-87b9-4034-8140-77664ce3f664
+  Government documents show wildlife officials charged with overseeing the Endangered Species Act were surprised by a proposal to change how the law was enforced.
 
-- Hampton Roads organizations offer free Christmas meals to those in need
-  Published: 2026-12-23 23:04 UTC
-  Link: https://www.13newsnow.com/article/life/holidays/hampton-roads-organizations-offer-free-christmas-meals-to-those-in-need/291-c5055920-1fec-4d2a-8167-75b95208c973
-  From Virginia Beach to Hampton, community groups are opening their doors this holiday season with free meals and other resources for local families.
+- Russia and Ukraine accuse each other of violating Christmas ceasefire
+  Published: 2026-12-24 22:35 UTC
+  Link: https://www.13newsnow.com/article/syndication/associatedpress/a-us-brokered-christmas-truce-begins-between-russia-and-ukraine/616-eed92338-45b7-4950-8d57-7497b636f287
+  Russia and Ukraine have accused each other of violating a two-day Christmas ceasefire. Ukrainian President Volodymyr Zelenskyy says people have been killed and...
 
-- Former Hampton Roads medical examiner indicted on perjury charge
-  Published: 2026-12-23 22:14 UTC
-  Link: https://www.13newsnow.com/article/news/crime/former-hampton-roads-medical-examiner-indicted-on-perjury-charge/291-735cf3cf-2172-42ed-845d-e2d8ba62ccc5
-  A former assistant chief medical examiner was fired after questions arose about her certification.
+- Michigan faces Christmas Eve outages as crews work to restore power
+  Published: 2026-12-24 22:25 UTC
+  Link: https://www.13newsnow.com/article/weather/severe-weather/west-michigan-neighbors-face-christmas-eve-outages-as-crews-work-to-restore-power/69-3335ad39-742b-42ac-8dea-f46e9afbf5ff
+  Thousands across West Michigan woke up Christmas Eve to no power, but those who spoke to 13 ON YOUR SIDE say this is nothing they hadn't experienced before.
 
-- US and China agree to extend trade truce for 6 months
-  Published: 2026-12-23 21:45 UTC
-  Link: https://www.13newsnow.com/article/news/nation-world/us-china-trade-truce-extended-six-months/507-9a7f4f9d-d8de-4dc4-9777-94732ae997df
-  The Trump administration says the U.S. and China will extend their trade truce by six months until July 10, 2027.
+- Trump says he will sign a bill curbing China's access to advanced US computing chips
+  Published: 2026-12-24 21:59 UTC
+  Link: https://www.13newsnow.com/article/news/nation-world/trump-export-controls-bill-plans-to-sign-advanced-chips-china/507-2a2c32f8-6918-48e0-afc3-f425fccb9e58
+  President Donald Trump plans to sign a bill restricting China's access to advanced computing chips, despite concerns about its impact.
 
-- Rare supermoon will illuminate night skies on Christmas Eve
-  Published: 2026-12-23 20:55 UTC
-  Link: https://www.13newsnow.com/article/news/nation-world/supermoon-christmas-eve-2026-how-to-see/507-9026abe0-7a82-4778-93a6-f14772dd79d8
-  The last supermoon of 2026 will light up the night sky on Christmas Eve. Here's when.
+- 'We love them, we stand by them' | Newport News community thanks crews after fighting deadly fire
+  Published: 2026-12-24 21:34 UTC
+  Link: https://www.13newsnow.com/article/news/community/newport-news-community-thanks-firefighters-fighting-deadly-fire/291-48751409-3de4-4acc-b0e9-7f8bcc44ea66
+  Councilman John Eley, who organized the card-writing event, says those who responded are carrying an emotional weight after working to save both children.
+
+- Trash wrapping paper, gift bags & tissue paper. Why you can't recycle it.
+  Published: 2026-12-24 21:21 UTC
+  Link: https://www.13newsnow.com/article/life/holidays/trash-wrapping-paper-gift-bags-tissue-paper-why-you-cant-recycle-it-no-disposable-plates-utensils-starbucks-cups-no-rechargeable-items-in-trash/83-baaa3733-bebd-453b-8707-8864a7d2a3d0
+  Your Starbucks coffee cups don't go in the recycling bin either.
+
+- Beyond 1776: Reclaiming the African American Story in America’s 250th Year
+  Published: 2026-12-24 20:54 UTC
+  Link: https://www.13newsnow.com/article/entertainment/events/america-250/beyond-1776-reclaiming-african-american-story-america-250/291-c1cac8fa-1790-4a85-8881-aa10ad345d57
+  As America marks its 250th birthday, the commemorations serve as a poignant reminder to African Americans of unfulfilled promises.
+
+- Ford Motor advises drivers with recalled Broncos, Escapes to seek medical help if they feel faint
+  Published: 2026-12-24 20:17 UTC
+  Link: https://www.13newsnow.com/article/news/nation-world/ford-bronco-sport-escape-recall-driver-warning/507-4d6c16e7-83e6-4916-b535-5e12092048a4
+  Ford recalled at least 700,000 SUVs in December over the risk of toxic fumes entering the cabin. Now, they are urging drivers to seek medical help if feeling faint.
