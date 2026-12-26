@@ -1,225 +1,190 @@
-# RSS digest 2026-12-25 (42 new)
+# RSS digest 2026-12-26 (35 new)
 
-Generated 2026-12-25 16:00 EST
+Generated 2026-12-26 16:00 EST
 
-## BleepingComputer (2)
+## BleepingComputer (3)
 
-- Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux
-  Published: 2026-12-25 15:21 UTC
-  Link: https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/
-  Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]
+- Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack
+  Published: 2026-12-26 16:49 UTC
+  Link: https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/
+  Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]
 
-- Singapore healthcare data breach impacts 1.1 million people
-  Published: 2026-12-24 20:35 UTC
-  Link: https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/
-  Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]
+- Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals
+  Published: 2026-12-26 15:32 UTC
+  Link: https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/
+  Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]
 
-## Radio Free Asia (2)
+- Kali Linux 2026.4 released with 5 new tools, GNOME 51
+  Published: 2026-12-26 14:31 UTC
+  Link: https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/
+  Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches. [...]
 
-- Christmas celebrations face growing pressure in China amid nationalist push
-  Published: 2026-12-25 07:25 UTC
-  Link: https://rfa.org/english/china/2026/12/25/china-christans-face-growing-pressure/
-  Read a version of this story in Mandarin . Christmas celebrations are facing growing pressure in China, with members of underground Christian churches reporting tighter restrictions on religious gatherings amid a broader nationalist campaign to discourage the observance of Western holidays. Pastors and Christian worshippers interviewed by Radio Free Asia said unofficial churches faced restriction…
+## Defense News (1)
 
-- Chinese rights lawyer freed after detention amid Christmas church restrictions
-  Published: 2026-12-24 20:36 UTC
-  Link: https://rfa.org/english/china/2026/12/24/china-arrests-lawyer-church-christmas/
-  A prominent Chinese human rights lawyer who served seven years in prison following a nationwide crackdown on legal activists was released on Thursday after being held by police for more than a day, his daughter told Radio Free Asia, as authorities tightened restrictions on independent Christian churches ahead of Christmas. Zhou Shifeng, the former director of Beijing’s Fengrui Law Firm, may have…
+- US Navy ship spotted off Cuba as fears of military strike mount
+  Published: 2026-12-26 18:58 UTC
+  Link: https://www.defensenews.com/news/2026/12/26/us-navy-ship-spotted-off-cuba-as-fears-of-military-strike-mount/
+  The U.S. Navy expeditionary mobile base USS Hershel “Woody” Williams was spotted over the Christmas holiday off the coast of Cuba by passengers on a cruise ship as fears of a possible U.S. military strike grip the communist-run island. A video shared on social media and verified by Reuters, filmed on Dec. 24, showed the warship located 12 kilometers from Playa Covarrubias, about a 10-hour drive t…
 
 ## Russia Invades Ukraine - Radio Free Europe / Radio Liberty (2)
 
-- Ukrainian Soldiers Find A Piece Of Home Near The Front Line
-  Published: 2026-12-25 14:28 UTC
-  Link: https://www.rferl.org/a/ukrainian-soldiers-find-a-piece-of-home-near-the-front-line/33925684.html
-  Ukrainian soldiers have turned an abandoned patch of land near the front line into a small farm with animals and a vegetable garden. Amid the war, caring for the animals gives them a respite from the fighting and to chance to reconnect with everyday life.
+- Nowhere To Run: How Russia Squeezed Central Asian Migrants In 2026
+  Published: 2026-12-26 07:35 UTC
+  Link: https://www.rferl.org/a/russia-central-asia-migrants-ukraine-war/33926538.html
+  In 2026, Central Asian migrants in Russia faced digital surveillance, workplace bans, mass police raids, and relentless pressure to fight in Ukraine. And the worst is yet to come, as harsher restrictions threaten workers and their families in 2027.
 
-- Russia-Ukraine Cease-Fire Mostly Holding As Kremlin Rebuffs Calls For Extension
-  Published: 2026-12-25 02:47 UTC
-  Link: https://www.rferl.org/a/ukraine-russia--putin-zelenskyy-ceasefire-christmas-kyiv/33927380.html
-  A Christmas truce between Ukraine and Russia was mostly holding early on December 25 despite claims of some violations along the front line over the first day of the US-brokered cease-fire.
+- Russian Attacks Kill 2, Injure At Least 19 Across Ukraine After Christmas Truce Expires
+  Published: 2026-12-25 23:07 UTC
+  Link: https://www.rferl.org/a/russia-ukraine-ceasefire-finland-airspace-violation-nato/33927967.html
+  Russian attacks killed two people and injured at least 19 others across Ukraine overnight, Ukrainian authorities said on December 26, as Moscow resumed its strikes shortly after a US-brokered 48-hour Christmas cease-fire expired.
 
 ## WVEC RSS Feed: crime (2)
 
-- Portsmouth police search for missing endangered teen
-  Published: 2026-12-25 02:20 UTC
-  Link: https://www.13newsnow.com/article/news/local/mycity/portsmouth/portsmouth-police-search-for-missing-endangered-teen/291-131fba55-d6fd-4fc6-bcdc-8fa2e4460663
-  Portsmouth police are looking for a 17-year-old who has been missing since 4 p.m. on Christmas Eve.
+- The death of JonBenét Ramsey: 30 years later
+  Published: 2026-12-26 01:00 UTC
+  Link: https://www.13newsnow.com/article/news/investigations/jonbenet-ramsey-death-murder-case-30-years/73-92bcc517-6126-423f-a4cf-5d23299447f2
+  The body of 6-year-old JonBenét Ramsey was found on Dec. 26, 1996, in the basement of her family's home. Her murder is still unsolved.
 
-- Man seriously injured in Thursday shooting in Norfolk
-  Published: 2026-12-25 00:10 UTC
-  Link: https://www.13newsnow.com/article/news/local/mycity/norfolk/robin-hood-and-sewells-point/291-69e26739-11b5-437b-ad2c-3bcae2a6cf0e
-  Police responded to a shooting near Sewells Point Road and Robin Hood Road on Thursday afternoon.
+- Key figures from the JonBenét Ramsey investigation who have died or are out of the public spotlight
+  Published: 2026-12-26 00:59 UTC
+  Link: https://www.13newsnow.com/article/news/investigations/key-figures-jonbenet-ramsey-investigation/73-7631b0c7-a478-46cc-9fd1-03a7b87f36e0
+  JonBenét Ramsey was found dead on Dec. 26, 1996, in her Boulder home. In the 30 years since the murder, the case is no closer to being solved.
 
-## WVEC RSS Feed: local (10)
+## WVEC RSS Feed: local (5)
 
-- Volunteers give up part of their Christmas Day to serve nearly 200 people at JCOC
-  Published: 2026-12-25 18:31 UTC
-  Link: https://www.13newsnow.com/article/life/holidays/judeo-christian-outreach-center-volunteers-christmas-day-jcoc/291-0f4599e8-d79c-443f-86f3-7f525dae0763
-  Virginia Beach volunteers spent Christmas Day preparing a meal for nearly 200 people, continuing a tradition of giving back at the Judeo-Christian Outreach Center.
+- Keeping his friend’s memory alive through Christmas giving
+  Published: 2026-12-26 03:19 UTC
+  Link: https://www.13newsnow.com/article/news/local/mycity/hampton/remembering-bobby-walters-peninsula-town-center-shooting-victim-christmas-giving/291-33e7a32e-0140-461e-ba30-a1feadd0fda0
+  A longtime friend remembers 41-year-old Bobby Walters after his life was cut short in a shooting at Peninsula Town Center.
 
-- Mix and match frozen yogurt flavors at Virginia's first 16 Handles location
-  Published: 2026-12-25 12:22 UTC
-  Link: https://www.13newsnow.com/article/life/food/friday-flavor/mix-and-match-frozen-yogurt-flavors-at-virginias-first-16-handles-location/291-1fb373bf-45d1-4e6b-be5b-cdd0ecc6c192
-  The shop is now open in Jefferson Commons in Newport News.
+- Walking the Underground Railroad: 750 miles, two journeys and the enduring pursuit of freedom
+  Published: 2026-12-26 01:25 UTC
+  Link: https://www.13newsnow.com/article/news/local/black-history/walking-the-underground-railroad-with-tony-cohen/65-021d265f-121f-4aee-b3b9-1f1ae70927e4
+  Thirty years after retracing the Underground Railroad from Maryland to Canada, historian Tony Cohen returns to the route as America marks its 250th anniversary.
 
-- Portsmouth police search for missing endangered teen
-  Published: 2026-12-25 02:20 UTC
-  Link: https://www.13newsnow.com/article/news/local/mycity/portsmouth/portsmouth-police-search-for-missing-endangered-teen/291-131fba55-d6fd-4fc6-bcdc-8fa2e4460663
-  Portsmouth police are looking for a 17-year-old who has been missing since 4 p.m. on Christmas Eve.
+- Another coastal storm to bring heavy rain, gusty winds, additional flooding
+  Published: 2026-12-26 00:45 UTC
+  Link: https://www.13newsnow.com/article/weather/weather-impact/coastal-storm-to-bring-heavy-rain-gusty-winds-additional-flooding/291-a8281dbf-26f2-4b89-8723-925c1dd02363
+  The 13News Now Weather Impact Team has declared a Weather Impact Alert for Sunday due to the potential for heavy rain, gusty winds, and additional flooding.
 
-- From questioning his future in basketball to leading an unbeaten King's Fork team, Melvin Wofford has come a long way
-  Published: 2026-12-25 01:55 UTC
-  Link: https://www.13newsnow.com/article/sports/basketball/from-questioning-his-future-in-basketball-to-leading-an-unbeaten-kings-fork-team-melvin-wofford-has-come-a-long-way/291-03246584-f93c-4544-b872-46df00b864db
-  Once unsure he'd make varsity, King's Fork captain Melvin Wofford is now leading an unbeaten team after years of hard work and personal struggles.
+- Hampton Do-Gooders bring Christmas cheer to families during annual giveaway
+  Published: 2026-12-25 23:34 UTC
+  Link: https://www.13newsnow.com/article/life/holidays/hampton-do-gooders-christmas-annual-giveaway-boys-and-girls-club/291-84385c58-fe8b-484b-b806-4bffd361a790
+  The Hampton Do-Gooders celebrated 12 years of giving back with gifts, meals, clothing and holiday activities for families on Christmas Day.
 
-- Christmas Eve storm brings flooding to Hampton
-  Published: 2026-12-25 01:32 UTC
-  Link: https://www.13newsnow.com/article/weather/severe-weather/christmas-eve-storm-brings-flooding-to-hampton/291-9a5160c3-a57b-4f86-aa7f-38da78b5a3c6
-  Flooding hit parts of Hampton on Christmas Eve, leaving one driver needing a tow as changing weather conditions disrupted holiday plans.
+- Driver pinned by overturned vehicle in Suffolk crash
+  Published: 2026-12-25 21:35 UTC
+  Link: https://www.13newsnow.com/article/news/local/mycity/suffolk/driver-pinned-overturned-vehicle-crash-suffolk-va/291-c1dbd8e3-022b-49dd-9073-66935e42328a
+  Police and firefighters were called to the 1000 block of Cherry Grove N. where they found the vehicle on its side, and the occupant ejected and trapped underneath.
 
-- Man seriously injured in Thursday shooting in Norfolk
-  Published: 2026-12-25 00:10 UTC
-  Link: https://www.13newsnow.com/article/news/local/mycity/norfolk/robin-hood-and-sewells-point/291-69e26739-11b5-437b-ad2c-3bcae2a6cf0e
-  Police responded to a shooting near Sewells Point Road and Robin Hood Road on Thursday afternoon.
+## WVEC RSS Feed: news (22)
 
-- These stores and restaurants will be open on Christmas Day 2026
-  Published: 2026-12-24 23:40 UTC
-  Link: https://www.13newsnow.com/article/life/holidays/stores-restaurants-open-christmas-day-2026/507-53d5dd8a-76c1-4f02-944f-99a390261b15
-  Many major retailers are closed Christmas Day, but select stores and restaurants will be open. Here's a list of some of the options for Dec. 25.
+- Kwanzaa 2026: What to know about the holiday
+  Published: 2026-12-26 19:04 UTC
+  Link: https://www.13newsnow.com/article/news/nation-world/kwanzaa-2026-what-to-know/507-72348bac-47c9-463d-bd47-7a7a507e2c30
+  Kwanzaa begins Dec. 26, marking seven days of celebrations honoring African heritage and culture. Here's a look at the holiday's history, principles and traditions.
 
-- 'We love them, we stand by them' | Newport News community thanks crews after fighting deadly fire
-  Published: 2026-12-24 21:34 UTC
-  Link: https://www.13newsnow.com/article/news/community/newport-news-community-thanks-firefighters-fighting-deadly-fire/291-48751409-3de4-4acc-b0e9-7f8bcc44ea66
-  Councilman John Eley, who organized the card-writing event, says those who responded are carrying an emotional weight after working to save both children.
+- Weekend pause in violent storms as skies reload for early week impact on East and West coasts
+  Published: 2026-12-26 16:06 UTC
+  Link: https://www.13newsnow.com/article/news/nation-world/east-west-coast-storms-christmas-holiday-travel/507-969eb33b-ee0d-4bb1-ac3a-b30e7b8cdfaa
+  Severe weather that ravaged holiday travel for days is largely taking a weekend breather, giving some communities time to recover before new storms arrive.
 
-- Trash wrapping paper, gift bags & tissue paper. Why you can't recycle it.
-  Published: 2026-12-24 21:21 UTC
-  Link: https://www.13newsnow.com/article/life/holidays/trash-wrapping-paper-gift-bags-tissue-paper-why-you-cant-recycle-it-no-disposable-plates-utensils-starbucks-cups-no-rechargeable-items-in-trash/83-baaa3733-bebd-453b-8707-8864a7d2a3d0
-  Your Starbucks coffee cups don't go in the recycling bin either.
+- Can you recycle Christmas wrapping paper? What to know before tossing holiday gift wrap
+  Published: 2026-12-26 15:44 UTC
+  Link: https://www.13newsnow.com/article/news/nation-world/can-you-recycle-christmas-wrapping-paper/507-f7204ed9-b00e-46da-9710-492574442f3c
+  Not all Christmas wrapping paper belongs in the recycling bin. The EPA explains which gift wrap materials can be recycled and which should go in the trash.
 
-- Beyond 1776: Reclaiming the African American Story in America’s 250th Year
-  Published: 2026-12-24 20:54 UTC
-  Link: https://www.13newsnow.com/article/entertainment/events/america-250/beyond-1776-reclaiming-african-american-story-america-250/291-c1cac8fa-1790-4a85-8881-aa10ad345d57
-  As America marks its 250th birthday, the commemorations serve as a poignant reminder to African Americans of unfulfilled promises.
+- Tiny babies, big holiday spirit: NICU babies across the US celebrate Christmas
+  Published: 2026-12-26 14:52 UTC
+  Link: https://www.13newsnow.com/article/news/nation-world/nicu-babies-celebrate-christmas/507-6eb1340c-c58a-42e0-9097-ac9f1fccaa36
+  From tiny Christmas outfits to holiday photo shoots, hospital nurses nationwide help families celebrate their babies' first Christmases while they receive NICU care.
 
-## WVEC RSS Feed: news (24)
+- Police: 1 adult, 3 children killed in stabbing at apartment complex in St. Petersburg, Florida
+  Published: 2026-12-26 14:31 UTC
+  Link: https://www.13newsnow.com/article/news/nation-world/deadly-stabbing-attack-apartment-complex-st-petersburg-florida/507-1dbafc97-6fc6-4df5-a338-16bf95c9eb3e
+  A woman and three children died in an apparent stabbing at an apartment complex in St. Petersburg, Florida, according to police.
 
-- Storms continue to disrupt travel as the holidays provide no break from winter's grasp
-  Published: 2026-12-25 19:29 UTC
-  Link: https://www.13newsnow.com/article/news/nation-world/winter-storm-east-west-coast-holiday-christmas-travel/507-3364911b-c662-48cc-9a0f-7c637f8877c2
-  Storms that forced hundreds of flight delays and cancellations and disrupted holiday travel plans for thousands of travelers are continuing into the long weekend.
+- Russia hits Kyiv with missiles after Christmas truce ends
+  Published: 2026-12-26 13:52 UTC
+  Link: https://www.13newsnow.com/article/news/nation-world/russia-hits-kyiv-missiles-christmas-truce-ends/507-0e517788-a31a-4fc2-98ba-80567db03c68
+  Russian missile strikes on Kyiv have killed one person and wounded over a dozen, according to Ukrainian authorities.
 
-- President Trump questions suspected Russian sabotage behind Serbia blasts | 'I wouldn't know'
-  Published: 2026-12-25 18:34 UTC
-  Link: https://www.13newsnow.com/article/news/nation-world/president-donald-trump-russian-serbia/507-2240684d-b559-41b4-adf0-b53e71794896
-  Asked by a reporter if Russia was behind the Dec. 12 blasts in Serbia, Trump said, “I wouldn't know,” and asked, “Why would it be Russia?"
+- Early-morning fire damages IHOP in Norfolk
+  Published: 2026-12-26 13:51 UTC
+  Link: https://www.13newsnow.com/article/news/early-morning-fire-damages-ihop-in-norfolk/291-50803488-f008-4184-a320-b64e24b93f0d
+  Firefighters say no one was hurt by the flames on North Military Highway
 
-- Volunteers give up part of their Christmas Day to serve nearly 200 people at JCOC
-  Published: 2026-12-25 18:31 UTC
-  Link: https://www.13newsnow.com/article/life/holidays/judeo-christian-outreach-center-volunteers-christmas-day-jcoc/291-0f4599e8-d79c-443f-86f3-7f525dae0763
-  Virginia Beach volunteers spent Christmas Day preparing a meal for nearly 200 people, continuing a tradition of giving back at the Judeo-Christian Outreach Center.
+- This pizza shop in Ohio does something special for strangers on Christmas Day
+  Published: 2026-12-26 12:38 UTC
+  Link: https://www.13newsnow.com/article/news/nation-world/ohio-pizza-shop-christmas-day-giveaway-community-tradition/507-bc777e96-f007-4308-9928-99741d622bc7
+  In northeast Ohio, there's a pizza shop that does something special for strangers on Christmas Day. Here's a closer look at the community tradition.
 
-- Why is the day after Christmas called Boxing Day?
-  Published: 2026-12-25 18:16 UTC
-  Link: https://www.13newsnow.com/article/life/holidays/why-is-the-day-after-christmas-boxing-day/507-340e3927-9a40-43df-8939-d20e96a826e4
-  Boxing Day is celebrated in the U.K. on Dec. 26 every year. Here's why it's celebrated and why it has nothing to do with boxes or the sport of boxing.
+- Mark your calendar for these skywatching events in 2027
+  Published: 2026-12-26 11:30 UTC
+  Link: https://www.13newsnow.com/article/news/nation-world/skywatching-events-2027-solar-eclipse-meteor-shower-supermoon/507-dabe72da-b3f4-4b97-9431-8b7d835271ae
+  Whether you're an avid stargazer or just looking for a reason to spend more time under the night sky, here are dates to mark on your calendar for 2027.
 
-- Who woke up to a white Christmas on Dec. 25, 2026?
-  Published: 2026-12-25 16:13 UTC
-  Link: https://www.13newsnow.com/article/news/nation-world/white-christmas-december-25-new-york-upstate/507-e9a819a8-5ffa-4d51-9aa4-b402123a5779
-  A dream of a white Christmas came true for some parts of the United States after this week's disruptive storm system.
+- Returning gifts? Some stores may charge a fee for returns
+  Published: 2026-12-26 10:48 UTC
+  Link: https://www.13newsnow.com/article/news/nation-world/return-policy-holiday-amazon-target-best-buy-fees/507-6d989cd6-5b4b-4d86-862a-3e4157ddd555
+  Here's everything you need to know before you make your returns this holiday season.
 
-- Pope Leo XIV says challenges posed by AI are 'urgent' in Christmas Day message
-  Published: 2026-12-25 14:15 UTC
-  Link: https://www.13newsnow.com/article/news/nation-world/pope-leo-xiv-artificial-christmas-day/507-91894b40-7c03-415a-a191-9c27fa794682
-  Pope Leo XIV called for an awakening of the world's conscience in his Christmas message, lamenting “the darkness and cold” suffered by children in Ukraine and Gaza.
+- Keeping his friend’s memory alive through Christmas giving
+  Published: 2026-12-26 03:19 UTC
+  Link: https://www.13newsnow.com/article/news/local/mycity/hampton/remembering-bobby-walters-peninsula-town-center-shooting-victim-christmas-giving/291-33e7a32e-0140-461e-ba30-a1feadd0fda0
+  A longtime friend remembers 41-year-old Bobby Walters after his life was cut short in a shooting at Peninsula Town Center.
 
-- Mix and match frozen yogurt flavors at Virginia's first 16 Handles location
-  Published: 2026-12-25 12:22 UTC
-  Link: https://www.13newsnow.com/article/life/food/friday-flavor/mix-and-match-frozen-yogurt-flavors-at-virginias-first-16-handles-location/291-1fb373bf-45d1-4e6b-be5b-cdd0ecc6c192
-  The shop is now open in Jefferson Commons in Newport News.
+- Minnesota couple's front yard golf green brings joy to neighborhood
+  Published: 2026-12-26 01:39 UTC
+  Link: https://www.13newsnow.com/article/news/nation-world/minnesota-couple-front-yard-golf-green-brings-joy-to-neighborhood/507-6cfe4b3a-4066-4a52-acb2-2e7b7b43df70
+  A Minnesota man's Alzheimer's diagnosis has made it harder to go golfing. So his wife found a way to bring the golf course to him.
 
-- Portsmouth police search for missing endangered teen
-  Published: 2026-12-25 02:20 UTC
-  Link: https://www.13newsnow.com/article/news/local/mycity/portsmouth/portsmouth-police-search-for-missing-endangered-teen/291-131fba55-d6fd-4fc6-bcdc-8fa2e4460663
-  Portsmouth police are looking for a 17-year-old who has been missing since 4 p.m. on Christmas Eve.
+- Walking the Underground Railroad: 750 miles, two journeys and the enduring pursuit of freedom
+  Published: 2026-12-26 01:25 UTC
+  Link: https://www.13newsnow.com/article/news/local/black-history/walking-the-underground-railroad-with-tony-cohen/65-021d265f-121f-4aee-b3b9-1f1ae70927e4
+  Thirty years after retracing the Underground Railroad from Maryland to Canada, historian Tony Cohen returns to the route as America marks its 250th anniversary.
 
-- Retired Meijer greeter feels the love from former customers this Christmas
-  Published: 2026-12-25 02:17 UTC
-  Link: https://www.13newsnow.com/article/news/nation-world/retired-meijer-greeter-feels-the-love-from-former-customers/507-fe593a6b-9fc6-4fe3-bb49-18b5f3946940
-  Patti Bowsher remembers her time as a greeter at Meijer. Now, she's feeling the love from former customers this holiday season.
+- The death of JonBenét Ramsey: 30 years later
+  Published: 2026-12-26 01:00 UTC
+  Link: https://www.13newsnow.com/article/news/investigations/jonbenet-ramsey-death-murder-case-30-years/73-92bcc517-6126-423f-a4cf-5d23299447f2
+  The body of 6-year-old JonBenét Ramsey was found on Dec. 26, 1996, in the basement of her family's home. Her murder is still unsolved.
 
-- From questioning his future in basketball to leading an unbeaten King's Fork team, Melvin Wofford has come a long way
-  Published: 2026-12-25 01:55 UTC
-  Link: https://www.13newsnow.com/article/sports/basketball/from-questioning-his-future-in-basketball-to-leading-an-unbeaten-kings-fork-team-melvin-wofford-has-come-a-long-way/291-03246584-f93c-4544-b872-46df00b864db
-  Once unsure he'd make varsity, King's Fork captain Melvin Wofford is now leading an unbeaten team after years of hard work and personal struggles.
+- Key figures from the JonBenét Ramsey investigation who have died or are out of the public spotlight
+  Published: 2026-12-26 00:59 UTC
+  Link: https://www.13newsnow.com/article/news/investigations/key-figures-jonbenet-ramsey-investigation/73-7631b0c7-a478-46cc-9fd1-03a7b87f36e0
+  JonBenét Ramsey was found dead on Dec. 26, 1996, in her Boulder home. In the 30 years since the murder, the case is no closer to being solved.
 
-- OpenAI CEO warns AI has reached a turning point, urges stronger federal oversight
-  Published: 2026-12-25 01:42 UTC
-  Link: https://www.13newsnow.com/article/news/nation-world/openai-ceo-urges-stronger-federal-oversight-on-ai/507-1b0e87d5-3001-4e89-9ffd-e4ae24d96775
-  OpenAI's CEO is warning that artificial intelligence has reached a turning point and urging stronger federal oversight.
+- Another coastal storm to bring heavy rain, gusty winds, additional flooding
+  Published: 2026-12-26 00:45 UTC
+  Link: https://www.13newsnow.com/article/weather/weather-impact/coastal-storm-to-bring-heavy-rain-gusty-winds-additional-flooding/291-a8281dbf-26f2-4b89-8723-925c1dd02363
+  The 13News Now Weather Impact Team has declared a Weather Impact Alert for Sunday due to the potential for heavy rain, gusty winds, and additional flooding.
 
-- Christmas Eve storm brings flooding to Hampton
-  Published: 2026-12-25 01:32 UTC
-  Link: https://www.13newsnow.com/article/weather/severe-weather/christmas-eve-storm-brings-flooding-to-hampton/291-9a5160c3-a57b-4f86-aa7f-38da78b5a3c6
-  Flooding hit parts of Hampton on Christmas Eve, leaving one driver needing a tow as changing weather conditions disrupted holiday plans.
+- Remembering notable figures of 2026: Influencers, leaders and trailblazers who died
+  Published: 2026-12-26 00:37 UTC
+  Link: https://www.13newsnow.com/article/news/nation-world/remembering-notable-figures-2026-influencers-leaders-trailblazers/507-da1b028a-3e2b-48ca-be31-d50ab1f9d8a8
+  The world said goodbye to these notable names in 2026.
 
-- 'Answered prayer': American Airlines pilot comforts exhausted baby in viral moment of kindness
-  Published: 2026-12-25 00:26 UTC
-  Link: https://www.13newsnow.com/article/news/nation-world/american-airlines-pilot-comforts-exhausted-baby-in-viral-moment-of-kindness/507-de9792e8-a6ef-48cc-8d6b-7d7933a64662
-  An off-duty American Airlines pilot helped out a traveling mother to comfort her baby in a viral moment of kindness.
+- Hampton Do-Gooders bring Christmas cheer to families during annual giveaway
+  Published: 2026-12-25 23:34 UTC
+  Link: https://www.13newsnow.com/article/life/holidays/hampton-do-gooders-christmas-annual-giveaway-boys-and-girls-club/291-84385c58-fe8b-484b-b806-4bffd361a790
+  The Hampton Do-Gooders celebrated 12 years of giving back with gifts, meals, clothing and holiday activities for families on Christmas Day.
 
-- Man seriously injured in Thursday shooting in Norfolk
-  Published: 2026-12-25 00:10 UTC
-  Link: https://www.13newsnow.com/article/news/local/mycity/norfolk/robin-hood-and-sewells-point/291-69e26739-11b5-437b-ad2c-3bcae2a6cf0e
-  Police responded to a shooting near Sewells Point Road and Robin Hood Road on Thursday afternoon.
+- 'Best Christmas Gift Ever': Hilary Swank welcomes third child
+  Published: 2026-12-25 23:17 UTC
+  Link: https://www.13newsnow.com/article/news/nation-world/hilary-swank-welcomes-third-child/507-84cc431e-7bf3-4974-9e38-718e5b0dd67f
+  Oscar-winning actor Hilary Swank has welcomed her third child. She shared the news on Christmas Day.
 
-- These stores and restaurants will be open on Christmas Day 2026
-  Published: 2026-12-24 23:40 UTC
-  Link: https://www.13newsnow.com/article/life/holidays/stores-restaurants-open-christmas-day-2026/507-53d5dd8a-76c1-4f02-944f-99a390261b15
-  Many major retailers are closed Christmas Day, but select stores and restaurants will be open. Here's a list of some of the options for Dec. 25.
+- Service member returns from deployment to find South Carolina home burglarized days before Christmas
+  Published: 2026-12-25 22:55 UTC
+  Link: https://www.13newsnow.com/article/news/nation-world/south-carolina-home-burglarized-days-before-christmas-service-member-deployment/507-38f1e250-79c4-486a-b92a-a6bdfe99eab5
+  Community groups are helping Chase Szoke rebuild after he returned home from deployment to a stolen truck and a ransacked house just days before Christmas.
 
-- Cubans find little to celebrate this holiday season as hardships mount with sanctions and blockade
-  Published: 2026-12-24 22:50 UTC
-  Link: https://www.13newsnow.com/article/syndication/associatedpress/cubans-find-little-to-celebrate-this-holiday-season-as-hardships-mount-with-sanctions-and-blockade/616-0133f97d-8309-4222-bdd9-dabb2646a169
-  Cubans are ending a challenging year, facing shortages and a U.S. energy blockade that affects daily life.
+- Driver pinned by overturned vehicle in Suffolk crash
+  Published: 2026-12-25 21:35 UTC
+  Link: https://www.13newsnow.com/article/news/local/mycity/suffolk/driver-pinned-overturned-vehicle-crash-suffolk-va/291-c1dbd8e3-022b-49dd-9073-66935e42328a
+  Police and firefighters were called to the 1000 block of Cherry Grove N. where they found the vehicle on its side, and the occupant ejected and trapped underneath.
 
-- US wildlife officials were left in the dark when Trump upended an endangered species law
-  Published: 2026-12-24 22:50 UTC
-  Link: https://www.13newsnow.com/article/syndication/associatedpress/us-wildlife-officials-were-left-in-the-dark-when-trump-upended-an-endangered-species-law/616-5fbebdb9-87b9-4034-8140-77664ce3f664
-  Government documents show wildlife officials charged with overseeing the Endangered Species Act were surprised by a proposal to change how the law was enforced.
-
-- Russia and Ukraine accuse each other of violating Christmas ceasefire
-  Published: 2026-12-24 22:35 UTC
-  Link: https://www.13newsnow.com/article/syndication/associatedpress/a-us-brokered-christmas-truce-begins-between-russia-and-ukraine/616-eed92338-45b7-4950-8d57-7497b636f287
-  Russia and Ukraine have accused each other of violating a two-day Christmas ceasefire. Ukrainian President Volodymyr Zelenskyy says people have been killed and...
-
-- Michigan faces Christmas Eve outages as crews work to restore power
-  Published: 2026-12-24 22:25 UTC
-  Link: https://www.13newsnow.com/article/weather/severe-weather/west-michigan-neighbors-face-christmas-eve-outages-as-crews-work-to-restore-power/69-3335ad39-742b-42ac-8dea-f46e9afbf5ff
-  Thousands across West Michigan woke up Christmas Eve to no power, but those who spoke to 13 ON YOUR SIDE say this is nothing they hadn't experienced before.
-
-- Trump says he will sign a bill curbing China's access to advanced US computing chips
-  Published: 2026-12-24 21:59 UTC
-  Link: https://www.13newsnow.com/article/news/nation-world/trump-export-controls-bill-plans-to-sign-advanced-chips-china/507-2a2c32f8-6918-48e0-afc3-f425fccb9e58
-  President Donald Trump plans to sign a bill restricting China's access to advanced computing chips, despite concerns about its impact.
-
-- 'We love them, we stand by them' | Newport News community thanks crews after fighting deadly fire
-  Published: 2026-12-24 21:34 UTC
-  Link: https://www.13newsnow.com/article/news/community/newport-news-community-thanks-firefighters-fighting-deadly-fire/291-48751409-3de4-4acc-b0e9-7f8bcc44ea66
-  Councilman John Eley, who organized the card-writing event, says those who responded are carrying an emotional weight after working to save both children.
-
-- Trash wrapping paper, gift bags & tissue paper. Why you can't recycle it.
-  Published: 2026-12-24 21:21 UTC
-  Link: https://www.13newsnow.com/article/life/holidays/trash-wrapping-paper-gift-bags-tissue-paper-why-you-cant-recycle-it-no-disposable-plates-utensils-starbucks-cups-no-rechargeable-items-in-trash/83-baaa3733-bebd-453b-8707-8864a7d2a3d0
-  Your Starbucks coffee cups don't go in the recycling bin either.
-
-- Beyond 1776: Reclaiming the African American Story in America’s 250th Year
-  Published: 2026-12-24 20:54 UTC
-  Link: https://www.13newsnow.com/article/entertainment/events/america-250/beyond-1776-reclaiming-african-american-story-america-250/291-c1cac8fa-1790-4a85-8881-aa10ad345d57
-  As America marks its 250th birthday, the commemorations serve as a poignant reminder to African Americans of unfulfilled promises.
-
-- Ford Motor advises drivers with recalled Broncos, Escapes to seek medical help if they feel faint
-  Published: 2026-12-24 20:17 UTC
-  Link: https://www.13newsnow.com/article/news/nation-world/ford-bronco-sport-escape-recall-driver-warning/507-4d6c16e7-83e6-4916-b535-5e12092048a4
-  Ford recalled at least 700,000 SUVs in December over the risk of toxic fumes entering the cabin. Now, they are urging drivers to seek medical help if feeling faint.
+- 'It's a blessing' | Kentucky family to use holiday scratch-off winnings for down payment on a new home
+  Published: 2026-12-25 21:29 UTC
+  Link: https://www.13newsnow.com/article/news/nation-world/kentucky-family-holiday-scratch-off-winnings-down-payment-new-home/507-46e1c081-3f19-4895-bbba-fd112a1fbb1d
+  A Kentucky family won $200,000 on a scratch-off ticket ahead of the holidays and plans to use the money to buy a house.
